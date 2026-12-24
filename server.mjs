@@ -1,3 +1,4 @@
+import {createLotteryRoutes} from './src/loteria-live.js';
 import http from 'node:http';
 import { randomBytes, randomInt, randomUUID, timingSafeEqual } from 'node:crypto';
 import { readFile } from 'node:fs/promises';
@@ -12,8 +13,8 @@ const GLOBAL_IMAGE_LIMIT = 640 * 1024 * 1024;
 const TTL = 6 * 60 * 60 * 1000;
 const MAX_CARDS = 3000;
 const secret = process.env.HOST_ACCESS_KEY || '';
-const publicFiles = new Map([['/','index.html'],['/index.html','index.html'],['/app.js','app.js'],['/style.css','style.css'],['/loteria','loteria.html'],['/loteria.js','loteria.js'],['/loteria.css','loteria.css']]);
-const contentTypes = { 'index.html':'text/html; charset=utf-8','app.js':'text/javascript; charset=utf-8','style.css':'text/css; charset=utf-8','loteria.html':'text/html; charset=utf-8','loteria.js':'text/javascript; charset=utf-8','loteria.css':'text/css; charset=utf-8' };
+const publicFiles = new Map([['/','index.html'],['/index.html','index.html'],['/app.js','app.js'],['/style.css','style.css'],['/loteria','loteria-live.html'],['/loteria-v2.js','loteria-v2.js'],['/loteria.js','loteria.js'],['/loteria.css','loteria.css']]);
+const contentTypes = { 'loteria-live.html':'text/html; charset=utf-8','loteria-v2.js':'text/javascript; charset=utf-8', 'index.html':'text/html; charset=utf-8','app.js':'text/javascript; charset=utf-8','style.css':'text/css; charset=utf-8','loteria.html':'text/html; charset=utf-8','loteria.js':'text/javascript; charset=utf-8','loteria.css':'text/css; charset=utf-8' };
 const demo = [
  ['Aurora','🌌','Explora posibilidades.','#7459c9',4],['Brújula','🧭','Marca tu próximo destino.','#128e87',4],
  ['Cometa','☄️','Una señal inesperada.','#d57b42',4],['Jardín lunar','🌙','Un rincón de tranquilidad.','#5673b8',4],
@@ -111,12 +112,14 @@ function same(a,b){const x=Buffer.from(a),y=Buffer.from(b);return x.length===y.l
 async function body(req){const chunks=[];let size=0;for await(const c of req){size+=c.length;if(size>LIMIT)fail(413,'Archivo demasiado grande.');chunks.push(c);}try{return JSON.parse(Buffer.concat(chunks).toString('utf8'));}catch{fail(400,'JSON inválido.');}}
 function bearer(req){return req.headers.authorization?.match(/^Bearer ([a-f0-9]{64})$/)?.[1];}
 function cardVisible(r,p,id){return p.hand.find(c=>c.id===id)||r.reserve.find(c=>c.id===id)||r.discard.find(c=>c.id===id)||r.players.flatMap(q=>q.table.filter(c=>q.id===p.id||c.face)).find(c=>c.id===id);}
+const lotteryRoute=createLotteryRoutes(JSON.parse(await readFile(new URL('./collections/loteria-v2.json',import.meta.url),'utf8')),{send,body,bearer,fail,same,secret});
 export const server=http.createServer(async(req,res)=>{
  res.setHeader('X-Content-Type-Options','nosniff');res.setHeader('Referrer-Policy','no-referrer');res.setHeader('X-Frame-Options','DENY');res.setHeader('Content-Security-Policy',"default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self'; connect-src 'self'; base-uri 'none'; frame-ancestors 'none'");
  try{
  const url=new URL(req.url,'http://localhost');const path=url.pathname;
+ if(await lotteryRoute(req,res,path))return;
  if(req.method==='GET'&&publicFiles.has(path)){const f=publicFiles.get(path);res.writeHead(200,{'Content-Type':contentTypes[f],'Cache-Control':'no-store'});return res.end(await readFile(new URL('./public/'+f,import.meta.url)));}
- if(req.method==='GET'&&path==='/api/health')return send(res,200,{ok:true,version:'0.3.0',hostKeyRequired:!!secret});
+ if(req.method==='GET'&&path==='/api/health')return send(res,200,{ok:true,version:'0.5.0',hostKeyRequired:!!secret});
  if(req.method==='POST'&&path==='/api/create'){
   const a=await body(req);if(secret&&!same(String(a.hostKey??''),secret))fail(403,'Clave de anfitrión incorrecta.');if(rooms.size>=30)fail(503,'Servidor ocupado.');
   const p=player(a.name,true);const r={code:code(),players:[p],deck:[],reserve:[],discard:[],types:new Map(),collections:new Map(),batches:new Set(),total:0,bytes:0,rev:1,updated:Date.now(),started:false,locked:false,turn:0,log:[]};

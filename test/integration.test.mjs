@@ -146,3 +146,26 @@ test('Jotacornia puede añadirse a un megamazo manual sin forzar reglas',async()
 test('recursos de Lotería Jotera disponibles desde el servidor',async()=>{
  for(const path of ['/loteria','/loteria.js','/loteria.css'])assert.equal((await fetch(base+path)).status,200);
 });
+
+test('lotería en sala: mismas reglas, privacidad, control del anfitrión, ganador y reinicio',async()=>{
+ const h=await call('/api/loteria/create',{name:'A',config:{size:3,boards:3,pattern:'corners',pace:0}});assert.equal(h.status,201);const room=h.data.state.room,route='/api/loteria/room/'+room+'/';
+ const j=await call('/api/loteria/join',{name:'B',code:room});assert.equal(j.status,200);
+ const action=(t,a)=>call(route+'action',{action:a},t);
+ assert.equal((await action(j.data.token,'start')).status,403);
+ let g=(await action(h.data.token,'start')).data;assert.equal(g.players.find(p=>p.id===g.me).boards.length,3);assert.equal(g.players.find(p=>p.id!==g.me).boards,undefined);assert.equal(g.deck,undefined);
+ const other=(await call(route+'state',undefined,j.data.token)).data;assert.equal(other.players.find(p=>p.id===other.me).boards.length,3);assert.equal(other.players.find(p=>p.id!==other.me).boards,undefined);
+ assert.equal((await action(j.data.token,'next')).status,403);
+ for(let i=0;i<108&&!g.winners.length;i++)g=(await action(h.data.token,'next')).data;
+ assert.equal(g.phase,'finished');assert.ok(g.winners.length);assert.equal(g.called.length,new Set(g.called).size);
+ const otherEnd=(await call(route+'state',undefined,j.data.token)).data;assert.deepEqual(otherEnd.winners,g.winners);assert.deepEqual(otherEnd.called,g.called);
+ const reset=(await action(h.data.token,'reset')).data;assert.equal(reset.called.length,0);assert.equal(reset.winners.length,0);assert.equal(reset.phase,'paused');
+});
+
+test('cantado remoto automático, reloj del servidor, pausa y sincronización',async()=>{
+ const h=await call('/api/loteria/create',{name:'A',config:{pace:3,size:4,boards:1,pattern:'full'}});const route='/api/loteria/room/'+h.data.state.room+'/';
+ const j=await call('/api/loteria/join',{name:'B',code:h.data.state.room});
+ const action=a=>call(route+'action',{action:a},h.data.token);
+ await action('start');const started=await action('play');assert.equal(started.data.phase,'running');
+ await new Promise(r=>setTimeout(r,3400));const state=(await call(route+'state',undefined,j.data.token)).data;assert.equal(state.called.length,1);
+ const stopped=(await action('pause')).data;assert.equal(stopped.phase,'paused');assert.equal(stopped.nextAt,0);assert.deepEqual(stopped.called,state.called);
+});

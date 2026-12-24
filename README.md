@@ -1,4 +1,4 @@
-# Mesa Nexo — v0.4 · Jotacornia + Lotería Jotera
+# Mesa Nexo — v0.5 · Jotacornia + Lotería Jotera
 
 Mesa virtual genérica para 2–8 amigos. Código original y mazo abstracto de demostración y dos juegos mexicanos originales, sin cartas comerciales, reglas específicas de terceros ni material extraído de archivos de juegos.
 
@@ -27,7 +27,9 @@ La versión inicial usa símbolos emoji como arte provisional; todas las cartas 
 
 ## Lotería Jotera (18+)
 
-Abre /loteria desde el servidor o utiliza el archivo HTML independiente de la entrega. Incluye 54 cartas con pregones originales, tablas 4×4 para 1–8 jugadores, cantado aleatorio sin repetición, historial, marcado y verificación de línea, cuatro esquinas o tabla completa. Puedes activar lectura de pregones si el navegador admite síntesis de voz. Por ahora es una edición local: los jugadores alternan sus tablas en una misma pantalla o usan tablas físicas y la pantalla como cantor. La sincronización remota, impresión y arte ilustrado no están implementados.
+Abre [Lotería Jotera](https://hectortolmon.github.io/mesa-nexo/loteria.html) para jugar localmente en un dispositivo, incluso sin conexión si guardas el HTML. 108 cartas originales, de 1 a 8 participantes, de 1 a 4 tablas por persona, tamaños 3×3, 4×4 o 5×5, seis patrones (línea, esquinas, X, marco, dos líneas, tabla llena), cantado automático 3/5/8/12 segundos o manual, y marcado automático. Cada ronda usa reparto aleatorio uniforme, tablas distintas y un mazo barajado sin reposición; todas las personas tienen la misma cantidad y tipo de tablas. Una misma carta puede dar la victoria a varias personas: se reconoce el empate y se detiene el cantado. La nueva ronda regenera todas las tablas y baraja el mazo.
+
+En el servidor Node, abre /loteria, elige “Cada quien en su celular” y crea una sala; comparte el enlace de invitación. Se necesitan 2–8 personas conectadas al mismo servidor. El servidor controla el mazo, el reloj, la privacidad y la victoria; los clientes reciben los resultados. Para jugar fuera de una misma red hace falta hospedar el servidor Node en un servicio accesible por HTTPS; GitHub Pages no ejecuta el servidor. Las salas viven en memoria y caducan después de seis horas. El arte es provisional y los pregones se muestran en texto.
 
 ## 1. Jugar en la misma Wi-Fi
 
@@ -90,7 +92,7 @@ Opcional: `image` con una URL de datos local (`data:image/png;base64,...`), no e
 
 Este repositorio público contiene exclusivamente código y cartas originales. **No publiques mazos personales o de terceros**, secretos ni datos de la partida. Las partidas del servidor están protegidas mediante invitaciones; no se almacenan en el repositorio.
 
-El portal está en `docs/`: Lotería Jotera para 1–8 tablas locales, y Jotacornia para 2–8 personas alternando un solo dispositivo. Ambos funcionan sin el servidor. Configura Pages en Settings → Pages → Deploy from a branch → main → /docs. La URL prevista es https://hectortolmon.github.io/mesa-nexo/ una vez activado Pages. En modo local, la partida se pierde al recargar y las manos se ocultan entre turnos, sin protección contra la inspección del dispositivo.
+El portal está en `docs/`: Lotería Jotera para 1–8 jugadores locales con 1–4 tablas por persona, y Jotacornia para 2–8 personas alternando un solo dispositivo. Ambos funcionan sin el servidor. Configura Pages en Settings → Pages → Deploy from a branch → main → /docs. La URL prevista es https://hectortolmon.github.io/mesa-nexo/ una vez activado Pages. En modo local, la partida se pierde al recargar y las manos se ocultan entre turnos, sin protección contra la inspección del dispositivo.
 
 Para jugar con un dispositivo por persona hay que ejecutar el servidor Node. GitHub Pages es alojamiento estático y no aloja ese servidor. Comparte solo la URL HTTPS de tu instancia y el enlace privado de cada sala.
 

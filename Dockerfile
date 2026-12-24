@@ -3,6 +3,7 @@ WORKDIR /app
 COPY package.json server.mjs ./
 COPY public ./public
 COPY collections ./collections
+COPY src ./src
 USER node
 ENV PORT=3000
 EXPOSE 3000
