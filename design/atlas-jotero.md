@@ -116,6 +116,7 @@ La Más Draga y Drag Race México permiten estudiar diseño de vestuario, comedi
 - Cabaret: reto creativo opcional; jurado con votación por turnos y resultado agregado.
 - Archivo digital: nostalgia, recursos y cartas adicionales.
 - Desmadre: efectos colectivos, ayuda a rezagados y cambios de recursos.
+- After sin filtro: 24 cartas adicionales de doble sentido y humor adulto ficticio, activables por separado.
 - Gira Nacional: 32 plazas inventadas, una por entidad federativa, con ocho modificadores; no son locales reales ni una afirmación sobre hábitos de sus habitantes.
 
 ## Criterio editorial

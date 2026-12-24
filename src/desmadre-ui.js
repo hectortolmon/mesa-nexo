@@ -4,7 +4,7 @@ const el=(tag,txt='',cls='')=>{const n=document.createElement(tag);n.textContent
 function btn(text,fn,secondary=false){const b=el('button',text,secondary?'secondary':'primary');b.onclick=()=>run(fn);return b;}
 function run(fn){try{fn();$('errors').textContent='';render();}catch(e){$('errors').textContent=e.message;}}
 function nameFields(){const old=[...$('names').querySelectorAll('input')].map(n=>n.value);$('names').replaceChildren(...Array.from({length:Number($('count').value)},(_,i)=>{const n=el('input');n.value=old[i]||'';n.placeholder='Comadre '+(i+1);n.maxLength=24;n.setAttribute('aria-label','Jugador '+(i+1));return n;}));}
-function card(c,fn){const box=el(fn?'button':'div','','card');box.style.backgroundColor=c.color||'#584279';box.append(el('div',c.category||'Original','tag'),el('span',c.icon||'✨','icon'),el('strong',c.name),el('small',c.description||''));if(fn)box.onclick=()=>run(fn);return box;}
+function card(c,fn){const box=el(fn?'button':'div','','card');box.style.backgroundColor=c.color||'#584279';box.append(el('div',(c.category||'Original')+(c.region?' · '+c.region:''),'tag'),el('span',c.icon||'✨','icon'),el('strong',c.name),el('small',c.description||''));if(c.region&&c.flavor)box.append(el('small',c.flavor,'flavor'));if(fn)box.onclick=()=>run(fn);return box;}
 function pane(title,txt,buttons){$('action').append(el('h2',title),el('p',txt),...buttons);}
 function render(){
  $('setup').hidden=!!s;$('game').hidden=!s;if(!s)return;
