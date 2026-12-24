@@ -1,0 +1,1671 @@
+{
+  "title": "Jotacornia · Pecado Original",
+  "version": "0.1.0",
+  "age": "18+",
+  "cards": [
+    {
+      "id": "J001",
+      "name": "El Heterounicornio Pasivo",
+      "icon": "🦄",
+      "description": "+2 fama · +1 fama si ibas por debajo del líder. «Yo nada más vine a ver».",
+      "color": "#783e91",
+      "copies": 1,
+      "pile": "deck",
+      "category": "Personaje",
+      "kind": "display",
+      "effect": {
+        "fame": 2,
+        "bonus": 1
+      },
+      "flavor": "«Yo nada más vine a ver»."
+    },
+    {
+      "id": "J002",
+      "name": "El Acticornio de Apariencia",
+      "icon": "😎",
+      "description": "+2 fama · roba 1 carta. Mucho gym, poca disponibilidad.",
+      "color": "#783e91",
+      "copies": 1,
+      "pile": "deck",
+      "category": "Personaje",
+      "kind": "display",
+      "effect": {
+        "fame": 2,
+        "draw": 1
+      },
+      "flavor": "Mucho gym, poca disponibilidad."
+    },
+    {
+      "id": "J003",
+      "name": "Versacornia Oficial",
+      "icon": "🔄",
+      "description": "+3 fama. Se adapta al ambiente sin perder el glamour.",
+      "color": "#783e91",
+      "copies": 1,
+      "pile": "deck",
+      "category": "Personaje",
+      "kind": "display",
+      "effect": {
+        "fame": 3
+      },
+      "flavor": "Se adapta al ambiente sin perder el glamour."
+    },
+    {
+      "id": "J004",
+      "name": "La Pasiva Ejecutiva",
+      "icon": "💼",
+      "description": "+2 fama · +1 fama si ya tenías 2 cartas en tu escaparate. Agenda llena y uñas impecables.",
+      "color": "#783e91",
+      "copies": 1,
+      "pile": "deck",
+      "category": "Personaje",
+      "kind": "display",
+      "effect": {
+        "fame": 2,
+        "tableBonus": 1
+      },
+      "flavor": "Agenda llena y uñas impecables."
+    },
+    {
+      "id": "J005",
+      "name": "El Joticornio de Clóset",
+      "icon": "🚪",
+      "description": "+2 fama · roba 1 carta. Su coartada: reunión de trabajo.",
+      "color": "#783e91",
+      "copies": 1,
+      "pile": "deck",
+      "category": "Personaje",
+      "kind": "display",
+      "effect": {
+        "fame": 2,
+        "draw": 1
+      },
+      "flavor": "Su coartada: reunión de trabajo."
+    },
+    {
+      "id": "J006",
+      "name": "La Bicicornia del Pueblo",
+      "icon": "💜",
+      "description": "+3 fama. La ambigüedad es parte del espectáculo.",
+      "color": "#783e91",
+      "copies": 1,
+      "pile": "deck",
+      "category": "Personaje",
+      "kind": "display",
+      "effect": {
+        "fame": 3
+      },
+      "flavor": "La ambigüedad es parte del espectáculo."
+    },
+    {
+      "id": "J007",
+      "name": "El Osicornio Tapatío",
+      "icon": "🐻",
+      "description": "+3 fama · el rival con menos fama gana 1 fama. Abrazo de oso y corazón de tequila.",
+      "color": "#783e91",
+      "copies": 1,
+      "pile": "deck",
+      "category": "Personaje",
+      "kind": "display",
+      "effect": {
+        "fame": 3,
+        "gift": 1
+      },
+      "flavor": "Abrazo de oso y corazón de tequila."
+    },
+    {
+      "id": "J008",
+      "name": "La Unicornia Gymbro",
+      "icon": "🏋️",
+      "description": "+2 fama · +1 fama si ya tenías 2 cartas en tu escaparate. No se saltó el día de pierna.",
+      "color": "#783e91",
+      "copies": 1,
+      "pile": "deck",
+      "category": "Personaje",
+      "kind": "display",
+      "effect": {
+        "fame": 2,
+        "tableBonus": 1
+      },
+      "flavor": "No se saltó el día de pierna."
+    },
+    {
+      "id": "J009",
+      "name": "El Twinkicornio del Antro",
+      "icon": "✨",
+      "description": "+2 fama · roba 1 carta. Aparece justo cuando entra el coro.",
+      "color": "#783e91",
+      "copies": 1,
+      "pile": "deck",
+      "category": "Personaje",
+      "kind": "display",
+      "effect": {
+        "fame": 2,
+        "draw": 1
+      },
+      "flavor": "Aparece justo cuando entra el coro."
+    },
+    {
+      "id": "J010",
+      "name": "La Unicornia Daddy",
+      "icon": "🕶️",
+      "description": "+3 fama. Tiene experiencia, paciencia y protector solar.",
+      "color": "#783e91",
+      "copies": 1,
+      "pile": "deck",
+      "category": "Personaje",
+      "kind": "display",
+      "effect": {
+        "fame": 3
+      },
+      "flavor": "Tiene experiencia, paciencia y protector solar."
+    },
+    {
+      "id": "J011",
+      "name": "El Vaquericornio de Jalisco",
+      "icon": "🤠",
+      "description": "+2 fama · +1 fama si ibas por debajo del líder. Botas, hebilla y actitud de protagonista.",
+      "color": "#783e91",
+      "copies": 1,
+      "pile": "deck",
+      "category": "Personaje",
+      "kind": "display",
+      "effect": {
+        "fame": 2,
+        "bonus": 1
+      },
+      "flavor": "Botas, hebilla y actitud de protagonista."
+    },
+    {
+      "id": "J012",
+      "name": "La Unicornia de Chisme",
+      "icon": "👀",
+      "description": "+1 fama · roba 2 cartas. Lo sabe todo antes que el grupo.",
+      "color": "#783e91",
+      "copies": 1,
+      "pile": "deck",
+      "category": "Personaje",
+      "kind": "display",
+      "effect": {
+        "fame": 1,
+        "draw": 2
+      },
+      "flavor": "Lo sabe todo antes que el grupo."
+    },
+    {
+      "id": "J013",
+      "name": "El Unicornio Sin Etiquetas",
+      "icon": "🏳️‍🌈",
+      "description": "+3 fama. No necesita explicarle nada a nadie.",
+      "color": "#783e91",
+      "copies": 1,
+      "pile": "deck",
+      "category": "Personaje",
+      "kind": "display",
+      "effect": {
+        "fame": 3
+      },
+      "flavor": "No necesita explicarle nada a nadie."
+    },
+    {
+      "id": "J014",
+      "name": "La Soltericornia Exigente",
+      "icon": "💅",
+      "description": "+2 fama · quien tenga más fama (excepto tú) pierde hasta 1 fama. No baja sus estándares ni en temporada baja.",
+      "color": "#783e91",
+      "copies": 1,
+      "pile": "deck",
+      "category": "Personaje",
+      "kind": "display",
+      "effect": {
+        "fame": 2,
+        "loss": 1
+      },
+      "flavor": "No baja sus estándares ni en temporada baja."
+    },
+    {
+      "id": "J015",
+      "name": "El Unicornio de Perfil Anónimo",
+      "icon": "👤",
+      "description": "+1 fama · roba 2 cartas. Foto de paisaje. Biografía: pregunta.",
+      "color": "#783e91",
+      "copies": 1,
+      "pile": "deck",
+      "category": "Personaje",
+      "kind": "display",
+      "effect": {
+        "fame": 1,
+        "draw": 2
+      },
+      "flavor": "Foto de paisaje. Biografía: pregunta."
+    },
+    {
+      "id": "J016",
+      "name": "La Unicornia del Último Seen",
+      "icon": "📱",
+      "description": "+2 fama · quien tenga más fama (excepto tú) pierde hasta 1 fama. En línea desde hace tres horas.",
+      "color": "#783e91",
+      "copies": 1,
+      "pile": "deck",
+      "category": "Personaje",
+      "kind": "display",
+      "effect": {
+        "fame": 2,
+        "loss": 1
+      },
+      "flavor": "En línea desde hace tres horas."
+    },
+    {
+      "id": "J017",
+      "name": "El Unicornio del Cuerpo Completo",
+      "icon": "📸",
+      "description": "+2 fama · +1 fama si ya tenías 2 cartas en tu escaparate. Aquí sí hubo buena iluminación.",
+      "color": "#783e91",
+      "copies": 1,
+      "pile": "deck",
+      "category": "Personaje",
+      "kind": "display",
+      "effect": {
+        "fame": 2,
+        "tableBonus": 1
+      },
+      "flavor": "Aquí sí hubo buena iluminación."
+    },
+    {
+      "id": "J018",
+      "name": "La Unicornia de Zona Rosa",
+      "icon": "🌃",
+      "description": "+3 fama. Sabe dónde sigue la noche.",
+      "color": "#783e91",
+      "copies": 1,
+      "pile": "deck",
+      "category": "Personaje",
+      "kind": "display",
+      "effect": {
+        "fame": 3
+      },
+      "flavor": "Sabe dónde sigue la noche."
+    },
+    {
+      "id": "J019",
+      "name": "El Unicornio de Playa Los Muertos",
+      "icon": "🌴",
+      "description": "+2 fama · roba 1 carta. Fue por el bronceado; volvió con historias.",
+      "color": "#783e91",
+      "copies": 1,
+      "pile": "deck",
+      "category": "Personaje",
+      "kind": "display",
+      "effect": {
+        "fame": 2,
+        "draw": 1
+      },
+      "flavor": "Fue por el bronceado; volvió con historias."
+    },
+    {
+      "id": "J020",
+      "name": "La Unicornia del After",
+      "icon": "🪩",
+      "description": "+2 fama · +1 fama si ibas por debajo del líder. El desayuno es a las cuatro de la tarde.",
+      "color": "#783e91",
+      "copies": 1,
+      "pile": "deck",
+      "category": "Personaje",
+      "kind": "display",
+      "effect": {
+        "fame": 2,
+        "bonus": 1
+      },
+      "flavor": "El desayuno es a las cuatro de la tarde."
+    },
+    {
+      "id": "J021",
+      "name": "El Unicornio del Oxxo",
+      "icon": "🛒",
+      "description": "+1 fama · roba 2 cartas. Se escapó con un electrolito y el chisme.",
+      "color": "#783e91",
+      "copies": 1,
+      "pile": "deck",
+      "category": "Personaje",
+      "kind": "display",
+      "effect": {
+        "fame": 1,
+        "draw": 2
+      },
+      "flavor": "Se escapó con un electrolito y el chisme."
+    },
+    {
+      "id": "J022",
+      "name": "La Unicornia del Tianguis",
+      "icon": "👜",
+      "description": "+2 fama · +1 fama si ya tenías 2 cartas en tu escaparate. Regateó una bolsa y consiguió dos.",
+      "color": "#783e91",
+      "copies": 1,
+      "pile": "deck",
+      "category": "Personaje",
+      "kind": "display",
+      "effect": {
+        "fame": 2,
+        "tableBonus": 1
+      },
+      "flavor": "Regateó una bolsa y consiguió dos."
+    },
+    {
+      "id": "J023",
+      "name": "El Unicornio de Barrio",
+      "icon": "🌵",
+      "description": "+3 fama · el rival con menos fama gana 1 fama. Mucho barrio y mucho corazón.",
+      "color": "#783e91",
+      "copies": 1,
+      "pile": "deck",
+      "category": "Personaje",
+      "kind": "display",
+      "effect": {
+        "fame": 3,
+        "gift": 1
+      },
+      "flavor": "Mucho barrio y mucho corazón."
+    },
+    {
+      "id": "J024",
+      "name": "La Comadricornia",
+      "icon": "🫖",
+      "description": "+1 fama · roba 2 cartas. Tiene el té y no lo sirve solo.",
+      "color": "#783e91",
+      "copies": 1,
+      "pile": "deck",
+      "category": "Personaje",
+      "kind": "display",
+      "effect": {
+        "fame": 1,
+        "draw": 2
+      },
+      "flavor": "Tiene el té y no lo sirve solo."
+    },
+    {
+      "id": "J025",
+      "name": "El Tíocornio de la Familia Elegida",
+      "icon": "🫂",
+      "description": "+3 fama · el rival con menos fama gana 1 fama. Siempre trae botana para todos.",
+      "color": "#783e91",
+      "copies": 1,
+      "pile": "deck",
+      "category": "Personaje",
+      "kind": "display",
+      "effect": {
+        "fame": 3,
+        "gift": 1
+      },
+      "flavor": "Siempre trae botana para todos."
+    },
+    {
+      "id": "J026",
+      "name": "La Unicornia Dramática",
+      "icon": "🎭",
+      "description": "+2 fama · quien tenga más fama (excepto tú) pierde hasta 1 fama. Una mirada le basta para hacer telenovela.",
+      "color": "#783e91",
+      "copies": 1,
+      "pile": "deck",
+      "category": "Personaje",
+      "kind": "display",
+      "effect": {
+        "fame": 2,
+        "loss": 1
+      },
+      "flavor": "Una mirada le basta para hacer telenovela."
+    },
+    {
+      "id": "J027",
+      "name": "El Unicornio Intensito",
+      "icon": "💌",
+      "description": "+2 fama · roba 1 carta. Ya nombró la playlist compartida.",
+      "color": "#783e91",
+      "copies": 1,
+      "pile": "deck",
+      "category": "Personaje",
+      "kind": "display",
+      "effect": {
+        "fame": 2,
+        "draw": 1
+      },
+      "flavor": "Ya nombró la playlist compartida."
+    },
+    {
+      "id": "J028",
+      "name": "La Unicornia del Contacto Guardado",
+      "icon": "☎️",
+      "description": "+2 fama · +1 fama si ibas por debajo del líder. Nombre: plomero. Contexto: ninguno.",
+      "color": "#783e91",
+      "copies": 1,
+      "pile": "deck",
+      "category": "Personaje",
+      "kind": "display",
+      "effect": {
+        "fame": 2,
+        "bonus": 1
+      },
+      "flavor": "Nombre: plomero. Contexto: ninguno."
+    },
+    {
+      "id": "J029",
+      "name": "El Unicornio de Ahí Vemos",
+      "icon": "🗓️",
+      "description": "+2 fama · quien tenga más fama (excepto tú) pierde hasta 1 fama. Promete planes desde el año pasado.",
+      "color": "#783e91",
+      "copies": 1,
+      "pile": "deck",
+      "category": "Personaje",
+      "kind": "display",
+      "effect": {
+        "fame": 2,
+        "loss": 1
+      },
+      "flavor": "Promete planes desde el año pasado."
+    },
+    {
+      "id": "J030",
+      "name": "La Unicornia Altanera",
+      "icon": "👠",
+      "description": "+2 fama · quita hasta 1 fama a quien tenga más fama (excepto tú) y súmala a la tuya. Saluda a todos, mira a pocos.",
+      "color": "#783e91",
+      "copies": 1,
+      "pile": "deck",
+      "category": "Personaje",
+      "kind": "display",
+      "effect": {
+        "fame": 2,
+        "steal": 1
+      },
+      "flavor": "Saluda a todos, mira a pocos."
+    },
+    {
+      "id": "J031",
+      "name": "El Unicornio Experimental",
+      "icon": "🧪",
+      "description": "+2 fama · roba 1 carta. El gusto por descubrir es suyo.",
+      "color": "#783e91",
+      "copies": 1,
+      "pile": "deck",
+      "category": "Personaje",
+      "kind": "display",
+      "effect": {
+        "fame": 2,
+        "draw": 1
+      },
+      "flavor": "El gusto por descubrir es suyo."
+    },
+    {
+      "id": "J032",
+      "name": "La Unicornia de la Uña Perdida",
+      "icon": "💅",
+      "description": "+2 fama · +1 fama si ibas por debajo del líder. Quedaron nueve y muchísima dignidad.",
+      "color": "#783e91",
+      "copies": 1,
+      "pile": "deck",
+      "category": "Personaje",
+      "kind": "display",
+      "effect": {
+        "fame": 2,
+        "bonus": 1
+      },
+      "flavor": "Quedaron nueve y muchísima dignidad."
+    },
+    {
+      "id": "J033",
+      "name": "El Unicornio de la Marcha",
+      "icon": "🏳️‍🌈",
+      "description": "+3 fama · el rival con menos fama gana 1 fama. Orgullo todo el año, no solo en junio.",
+      "color": "#783e91",
+      "copies": 1,
+      "pile": "deck",
+      "category": "Personaje",
+      "kind": "display",
+      "effect": {
+        "fame": 3,
+        "gift": 1
+      },
+      "flavor": "Orgullo todo el año, no solo en junio."
+    },
+    {
+      "id": "J034",
+      "name": "La Unicornia de Antro VIP",
+      "icon": "🎟️",
+      "description": "+2 fama · +1 fama si ya tenías 2 cartas en tu escaparate. Su lista de invitados es su superpoder.",
+      "color": "#783e91",
+      "copies": 1,
+      "pile": "deck",
+      "category": "Personaje",
+      "kind": "display",
+      "effect": {
+        "fame": 2,
+        "tableBonus": 1
+      },
+      "flavor": "Su lista de invitados es su superpoder."
+    },
+    {
+      "id": "J035",
+      "name": "El Unicornio Godín de Día",
+      "icon": "🖇️",
+      "description": "+2 fama · roba 1 carta. Excel de día, lentejuelas de noche.",
+      "color": "#783e91",
+      "copies": 1,
+      "pile": "deck",
+      "category": "Personaje",
+      "kind": "display",
+      "effect": {
+        "fame": 2,
+        "draw": 1
+      },
+      "flavor": "Excel de día, lentejuelas de noche."
+    },
+    {
+      "id": "J036",
+      "name": "La Unicornia de la Doble Vida",
+      "icon": "🌗",
+      "description": "+3 fama. Dos modos de brillo, una sola identidad.",
+      "color": "#783e91",
+      "copies": 1,
+      "pile": "deck",
+      "category": "Personaje",
+      "kind": "display",
+      "effect": {
+        "fame": 3
+      },
+      "flavor": "Dos modos de brillo, una sola identidad."
+    },
+    {
+      "id": "J037",
+      "name": "Conchicornito",
+      "icon": "🥐",
+      "description": "Mascota decorativa. Una conchita de colores con patitas y cuerno.",
+      "color": "#267b7d",
+      "copies": 1,
+      "pile": "reserve",
+      "category": "Mini mascota",
+      "kind": "mascot",
+      "effect": {},
+      "flavor": "Una conchita de colores con patitas y cuerno."
+    },
+    {
+      "id": "J038",
+      "name": "Tacocornito",
+      "icon": "🌮",
+      "description": "Mascota decorativa. Su cobijita parece una tortilla.",
+      "color": "#267b7d",
+      "copies": 1,
+      "pile": "reserve",
+      "category": "Mini mascota",
+      "kind": "mascot",
+      "effect": {},
+      "flavor": "Su cobijita parece una tortilla."
+    },
+    {
+      "id": "J039",
+      "name": "Brillocornito",
+      "icon": "🌟",
+      "description": "Mascota decorativa. Colecciona estrellitas de papel.",
+      "color": "#267b7d",
+      "copies": 1,
+      "pile": "reserve",
+      "category": "Mini mascota",
+      "kind": "mascot",
+      "effect": {},
+      "flavor": "Colecciona estrellitas de papel."
+    },
+    {
+      "id": "J040",
+      "name": "Luchicornito",
+      "icon": "🤼",
+      "description": "Mascota decorativa. Su máscara de luchador tiene orejitas.",
+      "color": "#267b7d",
+      "copies": 1,
+      "pile": "reserve",
+      "category": "Mini mascota",
+      "kind": "mascot",
+      "effect": {},
+      "flavor": "Su máscara de luchador tiene orejitas."
+    },
+    {
+      "id": "J041",
+      "name": "Ajolocornito",
+      "icon": "🫧",
+      "description": "Mascota decorativa. Flota feliz en un estanque de flores.",
+      "color": "#267b7d",
+      "copies": 1,
+      "pile": "reserve",
+      "category": "Mini mascota",
+      "kind": "mascot",
+      "effect": {},
+      "flavor": "Flota feliz en un estanque de flores."
+    },
+    {
+      "id": "J042",
+      "name": "Pachicornito",
+      "icon": "🌸",
+      "description": "Mascota decorativa. Duerme entre pétalos de bugambilia.",
+      "color": "#267b7d",
+      "copies": 1,
+      "pile": "reserve",
+      "category": "Mini mascota",
+      "kind": "mascot",
+      "effect": {},
+      "flavor": "Duerme entre pétalos de bugambilia."
+    },
+    {
+      "id": "J043",
+      "name": "Piñaticornito",
+      "icon": "🎊",
+      "description": "Mascota decorativa. Su crin parece papel de colores.",
+      "color": "#267b7d",
+      "copies": 1,
+      "pile": "reserve",
+      "category": "Mini mascota",
+      "kind": "mascot",
+      "effect": {},
+      "flavor": "Su crin parece papel de colores."
+    },
+    {
+      "id": "J044",
+      "name": "Gotiquicornito",
+      "icon": "🦇",
+      "description": "Mascota decorativa. Una ternurita que ama la luna.",
+      "color": "#267b7d",
+      "copies": 1,
+      "pile": "reserve",
+      "category": "Mini mascota",
+      "kind": "mascot",
+      "effect": {},
+      "flavor": "Una ternurita que ama la luna."
+    },
+    {
+      "id": "J045",
+      "name": "Tamalicornito",
+      "icon": "🌽",
+      "description": "Mascota decorativa. Arropado en su hojita de maíz.",
+      "color": "#267b7d",
+      "copies": 1,
+      "pile": "reserve",
+      "category": "Mini mascota",
+      "kind": "mascot",
+      "effect": {},
+      "flavor": "Arropado en su hojita de maíz."
+    },
+    {
+      "id": "J046",
+      "name": "Churrocornito",
+      "icon": "🍩",
+      "description": "Mascota decorativa. Un remolino de azúcar y alegría.",
+      "color": "#267b7d",
+      "copies": 1,
+      "pile": "reserve",
+      "category": "Mini mascota",
+      "kind": "mascot",
+      "effect": {},
+      "flavor": "Un remolino de azúcar y alegría."
+    },
+    {
+      "id": "J047",
+      "name": "Cactucornito",
+      "icon": "🌵",
+      "description": "Mascota decorativa. Una criaturita del desierto con flores.",
+      "color": "#267b7d",
+      "copies": 1,
+      "pile": "reserve",
+      "category": "Mini mascota",
+      "kind": "mascot",
+      "effect": {},
+      "flavor": "Una criaturita del desierto con flores."
+    },
+    {
+      "id": "J048",
+      "name": "Nubecornito",
+      "icon": "☁️",
+      "description": "Mascota decorativa. Le gusta contar nubes de algodón.",
+      "color": "#267b7d",
+      "copies": 1,
+      "pile": "reserve",
+      "category": "Mini mascota",
+      "kind": "mascot",
+      "effect": {},
+      "flavor": "Le gusta contar nubes de algodón."
+    },
+    {
+      "id": "J049",
+      "name": "Grid de Medianoche",
+      "icon": "📲",
+      "description": "Roba 2 cartas. Aparecieron veinte perfiles y tres conocidos.",
+      "color": "#b52b68",
+      "copies": 1,
+      "pile": "deck",
+      "category": "Ligue",
+      "kind": "event",
+      "effect": {
+        "draw": 2
+      },
+      "flavor": "Aparecieron veinte perfiles y tres conocidos."
+    },
+    {
+      "id": "J050",
+      "name": "El Tap Misterioso",
+      "icon": "👆",
+      "description": "+1 fama · roba 1 carta. Mucho toque, cero conversación.",
+      "color": "#b52b68",
+      "copies": 1,
+      "pile": "deck",
+      "category": "Ligue",
+      "kind": "event",
+      "effect": {
+        "fame": 1,
+        "draw": 1
+      },
+      "flavor": "Mucho toque, cero conversación."
+    },
+    {
+      "id": "J051",
+      "name": "¿Activo, Pasivo o Versátil?",
+      "icon": "🔀",
+      "description": "Roba 2 cartas. La primera entrevista del día.",
+      "color": "#b52b68",
+      "copies": 1,
+      "pile": "deck",
+      "category": "Ligue",
+      "kind": "event",
+      "effect": {
+        "draw": 2
+      },
+      "flavor": "La primera entrevista del día."
+    },
+    {
+      "id": "J052",
+      "name": "¿A Qué Distancia?",
+      "icon": "📍",
+      "description": "+2 fama. La ubicación cambia todo el plan.",
+      "color": "#b52b68",
+      "copies": 1,
+      "pile": "deck",
+      "category": "Ligue",
+      "kind": "event",
+      "effect": {
+        "fame": 2
+      },
+      "flavor": "La ubicación cambia todo el plan."
+    },
+    {
+      "id": "J053",
+      "name": "Sin Foto No Respondo",
+      "icon": "📵",
+      "description": "+2 fama · quien tenga más fama (excepto tú) pierde hasta 1 fama. Con dignidad y sin excepciones.",
+      "color": "#b52b68",
+      "copies": 1,
+      "pile": "deck",
+      "category": "Ligue",
+      "kind": "event",
+      "effect": {
+        "fame": 2,
+        "loss": 1
+      },
+      "flavor": "Con dignidad y sin excepciones."
+    },
+    {
+      "id": "J054",
+      "name": "Cita con Doble Intención",
+      "icon": "🍸",
+      "description": "+3 fama. Se empezó con un café y mucho coqueteo.",
+      "color": "#b52b68",
+      "copies": 1,
+      "pile": "deck",
+      "category": "Ligue",
+      "kind": "event",
+      "effect": {
+        "fame": 3
+      },
+      "flavor": "Se empezó con un café y mucho coqueteo."
+    },
+    {
+      "id": "J055",
+      "name": "La Cachondería del Sábado",
+      "icon": "🔥",
+      "description": "+2 fama · +1 fama si ibas por debajo del líder. Cada quien sabe sus intenciones.",
+      "color": "#b52b68",
+      "copies": 1,
+      "pile": "deck",
+      "category": "Ligue",
+      "kind": "event",
+      "effect": {
+        "fame": 2,
+        "bonus": 1
+      },
+      "flavor": "Cada quien sabe sus intenciones."
+    },
+    {
+      "id": "J056",
+      "name": "El Match de las 2 AM",
+      "icon": "🌙",
+      "description": "+2 fama · roba 1 carta. La luna también estaba en línea.",
+      "color": "#b52b68",
+      "copies": 1,
+      "pile": "deck",
+      "category": "Ligue",
+      "kind": "event",
+      "effect": {
+        "fame": 2,
+        "draw": 1
+      },
+      "flavor": "La luna también estaba en línea."
+    },
+    {
+      "id": "J057",
+      "name": "Intercambio de Miradas",
+      "icon": "👁️",
+      "description": "+2 fama. Entendieron todo sin decir nada.",
+      "color": "#b52b68",
+      "copies": 1,
+      "pile": "deck",
+      "category": "Ligue",
+      "kind": "event",
+      "effect": {
+        "fame": 2
+      },
+      "flavor": "Entendieron todo sin decir nada."
+    },
+    {
+      "id": "J058",
+      "name": "El Grupo de Tres",
+      "icon": "👥",
+      "description": "+2 fama · roba 1 carta. Organizar horarios es el verdadero reto.",
+      "color": "#b52b68",
+      "copies": 1,
+      "pile": "deck",
+      "category": "Ligue",
+      "kind": "event",
+      "effect": {
+        "fame": 2,
+        "draw": 1
+      },
+      "flavor": "Organizar horarios es el verdadero reto."
+    },
+    {
+      "id": "J059",
+      "name": "Consentimiento, Mija",
+      "icon": "🤝",
+      "description": "+3 fama · el rival con menos fama gana 1 fama. Sin presión, sin dramas y con acuerdo.",
+      "color": "#b52b68",
+      "copies": 1,
+      "pile": "deck",
+      "category": "Ligue",
+      "kind": "event",
+      "effect": {
+        "fame": 3,
+        "gift": 1
+      },
+      "flavor": "Sin presión, sin dramas y con acuerdo."
+    },
+    {
+      "id": "J060",
+      "name": "En Modo Discreto",
+      "icon": "🕵️",
+      "description": "Quita hasta 2 fama a quien tenga más fama (excepto tú) y súmala a la tuya. La discreción duró hasta el primer sticker.",
+      "color": "#b52b68",
+      "copies": 1,
+      "pile": "deck",
+      "category": "Ligue",
+      "kind": "event",
+      "effect": {
+        "steal": 2
+      },
+      "flavor": "La discreción duró hasta el primer sticker."
+    },
+    {
+      "id": "J061",
+      "name": "Cruce de Piernas",
+      "icon": "🦵",
+      "description": "+2 fama · +1 fama si ya tenías 2 cartas en tu escaparate. La pose de la reina del coqueteo.",
+      "color": "#b52b68",
+      "copies": 1,
+      "pile": "deck",
+      "category": "Ligue",
+      "kind": "event",
+      "effect": {
+        "fame": 2,
+        "tableBonus": 1
+      },
+      "flavor": "La pose de la reina del coqueteo."
+    },
+    {
+      "id": "J062",
+      "name": "¿Tienes Lugar?",
+      "icon": "🏠",
+      "description": "Roba 2 cartas. La logística va primero.",
+      "color": "#b52b68",
+      "copies": 1,
+      "pile": "deck",
+      "category": "Ligue",
+      "kind": "event",
+      "effect": {
+        "draw": 2
+      },
+      "flavor": "La logística va primero."
+    },
+    {
+      "id": "J063",
+      "name": "Cita en el Jacuzzi",
+      "icon": "🫧",
+      "description": "+2 fama. El chisme flotó entre las burbujas.",
+      "color": "#b52b68",
+      "copies": 1,
+      "pile": "deck",
+      "category": "Ligue",
+      "kind": "event",
+      "effect": {
+        "fame": 2
+      },
+      "flavor": "El chisme flotó entre las burbujas."
+    },
+    {
+      "id": "J064",
+      "name": "La Cita con el Ex",
+      "icon": "💔",
+      "description": "+1 fama · quita hasta 1 fama a quien tenga más fama (excepto tú) y súmala a la tuya. La recaída no estaba en el calendario.",
+      "color": "#b52b68",
+      "copies": 1,
+      "pile": "deck",
+      "category": "Ligue",
+      "kind": "event",
+      "effect": {
+        "fame": 1,
+        "steal": 1
+      },
+      "flavor": "La recaída no estaba en el calendario."
+    },
+    {
+      "id": "J065",
+      "name": "El Perfil de Pareja",
+      "icon": "💞",
+      "description": "+2 fama · roba 1 carta. Dos nombres y una sola bio enigmática.",
+      "color": "#b52b68",
+      "copies": 1,
+      "pile": "deck",
+      "category": "Ligue",
+      "kind": "event",
+      "effect": {
+        "fame": 2,
+        "draw": 1
+      },
+      "flavor": "Dos nombres y una sola bio enigmática."
+    },
+    {
+      "id": "J066",
+      "name": "No Era Mi Tipo",
+      "icon": "🙃",
+      "description": "+2 fama · +1 fama si ibas por debajo del líder. Dijo antes de pedirle su Instagram.",
+      "color": "#b52b68",
+      "copies": 1,
+      "pile": "deck",
+      "category": "Ligue",
+      "kind": "event",
+      "effect": {
+        "fame": 2,
+        "bonus": 1
+      },
+      "flavor": "Dijo antes de pedirle su Instagram."
+    },
+    {
+      "id": "J067",
+      "name": "Abanico Matachismes",
+      "icon": "🪭",
+      "description": "+2 fama · +1 fama si ya tenías 2 cartas en tu escaparate. Un golpe de aire con categoría.",
+      "color": "#936016",
+      "copies": 1,
+      "pile": "deck",
+      "category": "Accesorio",
+      "kind": "display",
+      "effect": {
+        "fame": 2,
+        "tableBonus": 1
+      },
+      "flavor": "Un golpe de aire con categoría."
+    },
+    {
+      "id": "J068",
+      "name": "Peluca de Emergencia",
+      "icon": "👑",
+      "description": "+2 fama · roba 1 carta. Ni un apagón detiene el look.",
+      "color": "#936016",
+      "copies": 1,
+      "pile": "deck",
+      "category": "Accesorio",
+      "kind": "display",
+      "effect": {
+        "fame": 2,
+        "draw": 1
+      },
+      "flavor": "Ni un apagón detiene el look."
+    },
+    {
+      "id": "J069",
+      "name": "Botas de Pasarela",
+      "icon": "👢",
+      "description": "+3 fama. Llegaste para dominar la tarima.",
+      "color": "#936016",
+      "copies": 1,
+      "pile": "deck",
+      "category": "Accesorio",
+      "kind": "display",
+      "effect": {
+        "fame": 3
+      },
+      "flavor": "Llegaste para dominar la tarima."
+    },
+    {
+      "id": "J070",
+      "name": "Lubricante con Glamour",
+      "icon": "💧",
+      "description": "+2 fama. Responsabilidad y discreción en el neceser.",
+      "color": "#936016",
+      "copies": 1,
+      "pile": "deck",
+      "category": "Accesorio",
+      "kind": "display",
+      "effect": {
+        "fame": 2
+      },
+      "flavor": "Responsabilidad y discreción en el neceser."
+    },
+    {
+      "id": "J071",
+      "name": "Condón de la Suerte",
+      "icon": "🛡️",
+      "description": "+3 fama · el rival con menos fama gana 1 fama. El cuidado también merece brillo.",
+      "color": "#936016",
+      "copies": 1,
+      "pile": "deck",
+      "category": "Accesorio",
+      "kind": "display",
+      "effect": {
+        "fame": 3,
+        "gift": 1
+      },
+      "flavor": "El cuidado también merece brillo."
+    },
+    {
+      "id": "J072",
+      "name": "Frasquito de Poppers",
+      "icon": "🫙",
+      "description": "+1 fama · roba 1 carta. El accesorio polémico del chisme nocturno.",
+      "color": "#936016",
+      "copies": 1,
+      "pile": "deck",
+      "category": "Accesorio",
+      "kind": "display",
+      "effect": {
+        "fame": 1,
+        "draw": 1
+      },
+      "flavor": "El accesorio polémico del chisme nocturno."
+    },
+    {
+      "id": "J073",
+      "name": "Perfume de Antro",
+      "icon": "🌺",
+      "description": "+2 fama. Una nube de aroma inolvidable.",
+      "color": "#936016",
+      "copies": 1,
+      "pile": "deck",
+      "category": "Accesorio",
+      "kind": "display",
+      "effect": {
+        "fame": 2
+      },
+      "flavor": "Una nube de aroma inolvidable."
+    },
+    {
+      "id": "J074",
+      "name": "Lentes de la Resaca",
+      "icon": "🕶️",
+      "description": "+2 fama · +1 fama si ibas por debajo del líder. El sol no estaba en el contrato.",
+      "color": "#936016",
+      "copies": 1,
+      "pile": "deck",
+      "category": "Accesorio",
+      "kind": "display",
+      "effect": {
+        "fame": 2,
+        "bonus": 1
+      },
+      "flavor": "El sol no estaba en el contrato."
+    },
+    {
+      "id": "J075",
+      "name": "Arnés de Pasarela",
+      "icon": "🖤",
+      "description": "+2 fama · +1 fama si ya tenías 2 cartas en tu escaparate. Cuero y actitud, versión editorial.",
+      "color": "#936016",
+      "copies": 1,
+      "pile": "deck",
+      "category": "Accesorio",
+      "kind": "display",
+      "effect": {
+        "fame": 2,
+        "tableBonus": 1
+      },
+      "flavor": "Cuero y actitud, versión editorial."
+    },
+    {
+      "id": "J076",
+      "name": "Uñas con Pedrería",
+      "icon": "💎",
+      "description": "+3 fama. No hay forma de escribir rápido.",
+      "color": "#936016",
+      "copies": 1,
+      "pile": "deck",
+      "category": "Accesorio",
+      "kind": "display",
+      "effect": {
+        "fame": 3
+      },
+      "flavor": "No hay forma de escribir rápido."
+    },
+    {
+      "id": "J077",
+      "name": "Bolsa del Chisme",
+      "icon": "👜",
+      "description": "+1 fama · roba 2 cartas. Cabe el celular y toda la evidencia.",
+      "color": "#936016",
+      "copies": 1,
+      "pile": "deck",
+      "category": "Accesorio",
+      "kind": "display",
+      "effect": {
+        "fame": 1,
+        "draw": 2
+      },
+      "flavor": "Cabe el celular y toda la evidencia."
+    },
+    {
+      "id": "J078",
+      "name": "Corona de Mercado",
+      "icon": "👑",
+      "description": "+2 fama · +1 fama si ya tenías 2 cartas en tu escaparate. Costó poco, lució muchísimo.",
+      "color": "#936016",
+      "copies": 1,
+      "pile": "deck",
+      "category": "Accesorio",
+      "kind": "display",
+      "effect": {
+        "fame": 2,
+        "tableBonus": 1
+      },
+      "flavor": "Costó poco, lució muchísimo."
+    },
+    {
+      "id": "J079",
+      "name": "Se Tenía Que Decir",
+      "icon": "📢",
+      "description": "+2 fama · quien tenga más fama (excepto tú) pierde hasta 1 fama. Y la comadre lo dijo.",
+      "color": "#295993",
+      "copies": 1,
+      "pile": "deck",
+      "category": "Memes",
+      "kind": "event",
+      "effect": {
+        "fame": 2,
+        "loss": 1
+      },
+      "flavor": "Y la comadre lo dijo."
+    },
+    {
+      "id": "J080",
+      "name": "Jotear Es Mi Cardio",
+      "icon": "🏃",
+      "description": "+2 fama · roba 1 carta. Cinco canciones, cero descanso.",
+      "color": "#295993",
+      "copies": 1,
+      "pile": "deck",
+      "category": "Memes",
+      "kind": "event",
+      "effect": {
+        "fame": 2,
+        "draw": 1
+      },
+      "flavor": "Cinco canciones, cero descanso."
+    },
+    {
+      "id": "J081",
+      "name": "No Soy Tu Comadre",
+      "icon": "🙅",
+      "description": "+1 fama · roba 2 cartas. Pero cuéntame todo.",
+      "color": "#295993",
+      "copies": 1,
+      "pile": "deck",
+      "category": "Memes",
+      "kind": "event",
+      "effect": {
+        "fame": 1,
+        "draw": 2
+      },
+      "flavor": "Pero cuéntame todo."
+    },
+    {
+      "id": "J082",
+      "name": "La Captura de Pantalla",
+      "icon": "📸",
+      "description": "Quien tenga más fama (excepto tú) pierde hasta 2 fama. Los archivos nunca olvidan.",
+      "color": "#295993",
+      "copies": 1,
+      "pile": "deck",
+      "category": "Memes",
+      "kind": "event",
+      "effect": {
+        "loss": 2
+      },
+      "flavor": "Los archivos nunca olvidan."
+    },
+    {
+      "id": "J083",
+      "name": "Dios Me Libre del Grupo",
+      "icon": "🙏",
+      "description": "+2 fama · +1 fama si ibas por debajo del líder. Silenciadas las notificaciones, no el drama.",
+      "color": "#295993",
+      "copies": 1,
+      "pile": "deck",
+      "category": "Memes",
+      "kind": "event",
+      "effect": {
+        "fame": 2,
+        "bonus": 1
+      },
+      "flavor": "Silenciadas las notificaciones, no el drama."
+    },
+    {
+      "id": "J084",
+      "name": "Llegué, Vi y Joteé",
+      "icon": "🌈",
+      "description": "+3 fama. El recorrido cultural de la noche.",
+      "color": "#295993",
+      "copies": 1,
+      "pile": "deck",
+      "category": "Memes",
+      "kind": "event",
+      "effect": {
+        "fame": 3
+      },
+      "flavor": "El recorrido cultural de la noche."
+    },
+    {
+      "id": "J085",
+      "name": "La Tía Preguntona",
+      "icon": "🫖",
+      "description": "Roba 2 cartas. ¿Y el novio? ¿Y la boda? ¿Y el trabajo?",
+      "color": "#295993",
+      "copies": 1,
+      "pile": "deck",
+      "category": "Memes",
+      "kind": "event",
+      "effect": {
+        "draw": 2
+      },
+      "flavor": "¿Y el novio? ¿Y la boda? ¿Y el trabajo?"
+    },
+    {
+      "id": "J086",
+      "name": "Yo No Fui, Fue el Algoritmo",
+      "icon": "🤖",
+      "description": "+2 fama · roba 1 carta. Ese perfil se abrió solito.",
+      "color": "#295993",
+      "copies": 1,
+      "pile": "deck",
+      "category": "Memes",
+      "kind": "event",
+      "effect": {
+        "fame": 2,
+        "draw": 1
+      },
+      "flavor": "Ese perfil se abrió solito."
+    },
+    {
+      "id": "J087",
+      "name": "La de Confiar Te La Sabes",
+      "icon": "🤨",
+      "description": "Quita hasta 2 fama a quien tenga más fama (excepto tú) y súmala a la tuya. Duda razonable con uñas largas.",
+      "color": "#295993",
+      "copies": 1,
+      "pile": "deck",
+      "category": "Memes",
+      "kind": "event",
+      "effect": {
+        "steal": 2
+      },
+      "flavor": "Duda razonable con uñas largas."
+    },
+    {
+      "id": "J088",
+      "name": "La Bendición de la Amiga",
+      "icon": "💖",
+      "description": "+3 fama · el rival con menos fama gana 1 fama. Que te vaya bonito, pero manda ubicación.",
+      "color": "#295993",
+      "copies": 1,
+      "pile": "deck",
+      "category": "Memes",
+      "kind": "event",
+      "effect": {
+        "fame": 3,
+        "gift": 1
+      },
+      "flavor": "Que te vaya bonito, pero manda ubicación."
+    },
+    {
+      "id": "J089",
+      "name": "Cancelada Por el Comité",
+      "icon": "📋",
+      "description": "Cada rival pierde hasta 1 fama. Reunión urgente de la comadrería.",
+      "color": "#295993",
+      "copies": 1,
+      "pile": "deck",
+      "category": "Memes",
+      "kind": "event",
+      "effect": {
+        "all": 1
+      },
+      "flavor": "Reunión urgente de la comadrería."
+    },
+    {
+      "id": "J090",
+      "name": "Puro Brillo, Cero Presupuesto",
+      "icon": "💸",
+      "description": "+2 fama · +1 fama si ibas por debajo del líder. La renta se paga después del show.",
+      "color": "#295993",
+      "copies": 1,
+      "pile": "deck",
+      "category": "Memes",
+      "kind": "event",
+      "effect": {
+        "fame": 2,
+        "bonus": 1
+      },
+      "flavor": "La renta se paga después del show."
+    },
+    {
+      "id": "J091",
+      "name": "La Eliminación Inesperada",
+      "icon": "💔",
+      "description": "Quien tenga más fama (excepto tú) pierde hasta 3 fama. El jurado hizo de las suyas.",
+      "color": "#923848",
+      "copies": 1,
+      "pile": "deck",
+      "category": "Escándalo",
+      "kind": "event",
+      "effect": {
+        "loss": 3
+      },
+      "flavor": "El jurado hizo de las suyas."
+    },
+    {
+      "id": "J092",
+      "name": "Lectura de la Temporada",
+      "icon": "📚",
+      "description": "Quita hasta 2 fama a quien tenga más fama (excepto tú) y súmala a la tuya. Una indirecta perfectamente dirigida.",
+      "color": "#923848",
+      "copies": 1,
+      "pile": "deck",
+      "category": "Escándalo",
+      "kind": "event",
+      "effect": {
+        "steal": 2
+      },
+      "flavor": "Una indirecta perfectamente dirigida."
+    },
+    {
+      "id": "J093",
+      "name": "El Audífono Desconectado",
+      "icon": "🎧",
+      "description": "+1 fama · cada rival pierde hasta 1 fama. Toda la mesa escuchó el audio.",
+      "color": "#923848",
+      "copies": 1,
+      "pile": "deck",
+      "category": "Escándalo",
+      "kind": "event",
+      "effect": {
+        "all": 1,
+        "fame": 1
+      },
+      "flavor": "Toda la mesa escuchó el audio."
+    },
+    {
+      "id": "J094",
+      "name": "Unfollow Estratégico",
+      "icon": "📴",
+      "description": "+1 fama · quien tenga más fama (excepto tú) pierde hasta 2 fama. Elegantemente lejos del drama.",
+      "color": "#923848",
+      "copies": 1,
+      "pile": "deck",
+      "category": "Escándalo",
+      "kind": "event",
+      "effect": {
+        "loss": 2,
+        "fame": 1
+      },
+      "flavor": "Elegantemente lejos del drama."
+    },
+    {
+      "id": "J095",
+      "name": "Salseo en Close Friends",
+      "icon": "🟢",
+      "description": "+1 fama · roba 2 cartas. Ese círculo verde tiene historias.",
+      "color": "#923848",
+      "copies": 1,
+      "pile": "deck",
+      "category": "Escándalo",
+      "kind": "event",
+      "effect": {
+        "draw": 2,
+        "fame": 1
+      },
+      "flavor": "Ese círculo verde tiene historias."
+    },
+    {
+      "id": "J096",
+      "name": "La Coronación Saboteada",
+      "icon": "🗡️",
+      "description": "Quita hasta 2 fama a quien tenga más fama (excepto tú) y súmala a la tuya. La corona cambió de cabeza.",
+      "color": "#923848",
+      "copies": 1,
+      "pile": "deck",
+      "category": "Escándalo",
+      "kind": "event",
+      "effect": {
+        "steal": 2
+      },
+      "flavor": "La corona cambió de cabeza."
+    },
+    {
+      "id": "J097",
+      "name": "Se Cayó el Tacón",
+      "icon": "👠",
+      "description": "Quien tenga más fama (excepto tú) pierde hasta 2 fama. La caída fue parte de la coreografía.",
+      "color": "#923848",
+      "copies": 1,
+      "pile": "deck",
+      "category": "Escándalo",
+      "kind": "event",
+      "effect": {
+        "loss": 2
+      },
+      "flavor": "La caída fue parte de la coreografía."
+    },
+    {
+      "id": "J098",
+      "name": "Pelea de Pelucas",
+      "icon": "⚡",
+      "description": "Cada rival pierde hasta 1 fama · +2 fama si ibas por debajo del líder. Ganó quien conservó la compostura.",
+      "color": "#923848",
+      "copies": 1,
+      "pile": "deck",
+      "category": "Escándalo",
+      "kind": "event",
+      "effect": {
+        "all": 1,
+        "bonus": 2
+      },
+      "flavor": "Ganó quien conservó la compostura."
+    },
+    {
+      "id": "J099",
+      "name": "Había Otra Captura",
+      "icon": "🧾",
+      "description": "Roba 1 carta · quien tenga más fama (excepto tú) pierde hasta 2 fama. Esta vez sí se vio el contexto.",
+      "color": "#923848",
+      "copies": 1,
+      "pile": "deck",
+      "category": "Escándalo",
+      "kind": "event",
+      "effect": {
+        "loss": 2,
+        "draw": 1
+      },
+      "flavor": "Esta vez sí se vio el contexto."
+    },
+    {
+      "id": "J100",
+      "name": "La Ex que Regresó",
+      "icon": "🎬",
+      "description": "+1 fama · quita hasta 1 fama a quien tenga más fama (excepto tú) y súmala a la tuya. La secuela que nadie pidió.",
+      "color": "#923848",
+      "copies": 1,
+      "pile": "deck",
+      "category": "Escándalo",
+      "kind": "event",
+      "effect": {
+        "steal": 1,
+        "fame": 1
+      },
+      "flavor": "La secuela que nadie pidió."
+    },
+    {
+      "id": "J101",
+      "name": "El Screenshot del Screenshot",
+      "icon": "📱",
+      "description": "+1 fama · cada rival pierde hasta 1 fama. El duplicado llegó al grupo equivocado.",
+      "color": "#923848",
+      "copies": 1,
+      "pile": "deck",
+      "category": "Escándalo",
+      "kind": "event",
+      "effect": {
+        "all": 1,
+        "fame": 1
+      },
+      "flavor": "El duplicado llegó al grupo equivocado."
+    },
+    {
+      "id": "J102",
+      "name": "Silencio de Producción",
+      "icon": "🎙️",
+      "description": "+3 fama. Por primera vez se acabó el chisme.",
+      "color": "#923848",
+      "copies": 1,
+      "pile": "deck",
+      "category": "Escándalo",
+      "kind": "event",
+      "effect": {
+        "fame": 3
+      },
+      "flavor": "Por primera vez se acabó el chisme."
+    },
+    {
+      "id": "J103",
+      "name": "Reina Bugambilia",
+      "icon": "🌺",
+      "description": "+4 fama · el rival con menos fama gana 1 fama. Una tormenta de flores y lentejuelas.",
+      "color": "#59429c",
+      "copies": 1,
+      "pile": "deck",
+      "category": "Diva",
+      "kind": "display",
+      "effect": {
+        "fame": 4,
+        "gift": 1
+      },
+      "flavor": "Una tormenta de flores y lentejuelas."
+    },
+    {
+      "id": "J104",
+      "name": "Doña Infame",
+      "icon": "🪭",
+      "description": "+2 fama · quita hasta 2 fama a quien tenga más fama (excepto tú) y súmala a la tuya. Domina la lectura y el remate.",
+      "color": "#59429c",
+      "copies": 1,
+      "pile": "deck",
+      "category": "Diva",
+      "kind": "display",
+      "effect": {
+        "fame": 2,
+        "steal": 2
+      },
+      "flavor": "Domina la lectura y el remate."
+    },
+    {
+      "id": "J105",
+      "name": "Santa Jotería",
+      "icon": "🌟",
+      "description": "+4 fama · el rival con menos fama gana 1 fama. Patrona ficticia de las comadres.",
+      "color": "#59429c",
+      "copies": 1,
+      "pile": "deck",
+      "category": "Diva",
+      "kind": "display",
+      "effect": {
+        "fame": 4,
+        "gift": 1
+      },
+      "flavor": "Patrona ficticia de las comadres."
+    },
+    {
+      "id": "J106",
+      "name": "La Diamanta del Pacífico",
+      "icon": "💎",
+      "description": "+3 fama · +2 fama si ya tenías 2 cartas en tu escaparate. La marea sube cuando entra a la sala.",
+      "color": "#59429c",
+      "copies": 1,
+      "pile": "deck",
+      "category": "Diva",
+      "kind": "display",
+      "effect": {
+        "fame": 3,
+        "tableBonus": 2
+      },
+      "flavor": "La marea sube cuando entra a la sala."
+    },
+    {
+      "id": "J107",
+      "name": "Mamacita Maguey",
+      "icon": "🌵",
+      "description": "+3 fama · roba 1 carta. Una reina de cabaret con alma de agave.",
+      "color": "#59429c",
+      "copies": 1,
+      "pile": "deck",
+      "category": "Diva",
+      "kind": "display",
+      "effect": {
+        "fame": 3,
+        "draw": 1
+      },
+      "flavor": "Una reina de cabaret con alma de agave."
+    },
+    {
+      "id": "J108",
+      "name": "La Emperatriz del Neón",
+      "icon": "🪩",
+      "description": "+3 fama · +2 fama si ibas por debajo del líder. Su última salida fue un espectáculo.",
+      "color": "#59429c",
+      "copies": 1,
+      "pile": "deck",
+      "category": "Diva",
+      "kind": "display",
+      "effect": {
+        "fame": 3,
+        "bonus": 2
+      },
+      "flavor": "Su última salida fue un espectáculo."
+    }
+  ]
+}

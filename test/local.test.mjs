@@ -1,0 +1,5 @@
+import {test} from 'node:test';import assert from 'node:assert/strict';import {readFile} from 'node:fs/promises';import {start,reveal,draw,play,next,mascot} from '../docs/jotacornia-engine.js';
+const data=JSON.parse(await readFile(new URL('../docs/jotacornia.json',import.meta.url),'utf8')).cards;
+test('Jotacornia local: turnos, privacidad de paso, victoria y conservación',()=>{
+ for(const n of [2,4,8]){const s=start(data,Array.from({length:n},(_,i)=>'P'+i));assert.equal(s.reserve.length,12);assert.equal(s.deck.length,96-4*n);assert.throws(()=>draw(s));reveal(s);mascot(s,s.reserve[0].id);assert.throws(()=>mascot(s,s.reserve[0].id));draw(s);assert.throws(()=>draw(s));play(s,s.players[0].hand[0].id);next(s);assert.equal(s.phase,'pass');for(let i=0;i<150&&s.winner===null;i++){reveal(s);draw(s);if(s.phase==='play')play(s,s.players[s.turn].hand[0].id);if(s.phase==='end')next(s);}assert.notEqual(s.winner,null);assert.ok(s.players[s.winner].score>=18);assert.equal(s.deck.length+s.reserve.length+s.discard.length+s.players.reduce((x,p)=>x+p.hand.length+p.table.length+(p.mascot?1:0),0),108);}
+});

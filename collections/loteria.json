@@ -1,0 +1,326 @@
+[
+  {
+    "id": 1,
+    "name": "La Jota Cósmica",
+    "icon": "🌈",
+    "pregon": "Del cielo cayó el brillo, ¡y abajo armó el mitote!"
+  },
+  {
+    "id": 2,
+    "name": "El Machito Misterioso",
+    "icon": "🕶️",
+    "pregon": "Dice que no, pero guarda el perfil."
+  },
+  {
+    "id": 3,
+    "name": "La Pasiva Ejecutiva",
+    "icon": "💼",
+    "pregon": "Agenda primero; el chisme después."
+  },
+  {
+    "id": 4,
+    "name": "El Versátil",
+    "icon": "🔄",
+    "pregon": "Si cambia el plan, cambia la pose."
+  },
+  {
+    "id": 5,
+    "name": "La Comadre",
+    "icon": "🫂",
+    "pregon": "La que te salva y te pide el chisme."
+  },
+  {
+    "id": 6,
+    "name": "El Abanico",
+    "icon": "🪭",
+    "pregon": "Un solo golpe y se calló el salón."
+  },
+  {
+    "id": 7,
+    "name": "La Peluca Voladora",
+    "icon": "💇",
+    "pregon": "Salió sin permiso durante el show."
+  },
+  {
+    "id": 8,
+    "name": "El Tacón Roto",
+    "icon": "👠",
+    "pregon": "Si el zapato falla, la actitud no."
+  },
+  {
+    "id": 9,
+    "name": "La Lentejuela",
+    "icon": "✨",
+    "pregon": "Una para cada deuda pendiente."
+  },
+  {
+    "id": 10,
+    "name": "El Labial Indeleble",
+    "icon": "💄",
+    "pregon": "Ni el after lo pudo borrar."
+  },
+  {
+    "id": 11,
+    "name": "La Reina del Baño",
+    "icon": "🪞",
+    "pregon": "El mejor espejo, la mejor comadre."
+  },
+  {
+    "id": 12,
+    "name": "El Oso Tapatío",
+    "icon": "🐻",
+    "pregon": "Grande el abrazo, más grande el corazón."
+  },
+  {
+    "id": 13,
+    "name": "La Gymbro",
+    "icon": "🏋️",
+    "pregon": "Primero la pierna, luego la perreada."
+  },
+  {
+    "id": 14,
+    "name": "El Perfil sin Foto",
+    "icon": "👤",
+    "pregon": "Atrás de ese paisaje hay un misterio."
+  },
+  {
+    "id": 15,
+    "name": "La Cuadrícula",
+    "icon": "📱",
+    "pregon": "Uno en línea, otro sin contestar."
+  },
+  {
+    "id": 16,
+    "name": "El Tap",
+    "icon": "👆",
+    "pregon": "Tocó la pantalla; no mandó saludo."
+  },
+  {
+    "id": 17,
+    "name": "La Distancia",
+    "icon": "📍",
+    "pregon": "Doscientos metros y cero coincidencias."
+  },
+  {
+    "id": 18,
+    "name": "El Último Visto",
+    "icon": "👀",
+    "pregon": "Sigue en línea, sigue sin responder."
+  },
+  {
+    "id": 19,
+    "name": "La Foto Equivocada",
+    "icon": "📸",
+    "pregon": "La mandó al grupo de la familia."
+  },
+  {
+    "id": 20,
+    "name": "El Audio de Ocho Minutos",
+    "icon": "🎙️",
+    "pregon": "Ponle velocidad doble, comadre."
+  },
+  {
+    "id": 21,
+    "name": "El Close Friends",
+    "icon": "🟢",
+    "pregon": "El círculo verde nunca perdona."
+  },
+  {
+    "id": 22,
+    "name": "La Captura",
+    "icon": "🧾",
+    "pregon": "Aquí están las pruebas, su señoría."
+  },
+  {
+    "id": 23,
+    "name": "El Casi Algo",
+    "icon": "💔",
+    "pregon": "No era nada, pero dolió todo."
+  },
+  {
+    "id": 24,
+    "name": "La Ex Recurrente",
+    "icon": "🔁",
+    "pregon": "Ni el bloqueo detuvo la secuela."
+  },
+  {
+    "id": 25,
+    "name": "La Cita Fantasma",
+    "icon": "👻",
+    "pregon": "Era a las nueve y desapareció."
+  },
+  {
+    "id": 26,
+    "name": "La Red Flag",
+    "icon": "🚩",
+    "pregon": "La vio clarita y le pareció decoración."
+  },
+  {
+    "id": 27,
+    "name": "El Corazón Coqueto",
+    "icon": "💘",
+    "pregon": "Se enamoró con una mirada."
+  },
+  {
+    "id": 28,
+    "name": "El Condón",
+    "icon": "🛡️",
+    "pregon": "El cuidado es la mejor coquetería."
+  },
+  {
+    "id": 29,
+    "name": "El Lubricante",
+    "icon": "💧",
+    "pregon": "Siempre en el neceser, nunca en el olvido."
+  },
+  {
+    "id": 30,
+    "name": "El Frasquito",
+    "icon": "🫙",
+    "pregon": "Ese frasco polémico del chisme de antro."
+  },
+  {
+    "id": 31,
+    "name": "El Arnés",
+    "icon": "🖤",
+    "pregon": "Hasta la pasarela se quedó muda."
+  },
+  {
+    "id": 32,
+    "name": "La Tanga de Gala",
+    "icon": "🎀",
+    "pregon": "Alta costura para noches de confianza."
+  },
+  {
+    "id": 33,
+    "name": "El Jacuzzi",
+    "icon": "🫧",
+    "pregon": "Entre burbujas quedaron los secretos."
+  },
+  {
+    "id": 34,
+    "name": "La Marcha",
+    "icon": "🏳️‍🌈",
+    "pregon": "Orgullo en cada esquina de la ciudad."
+  },
+  {
+    "id": 35,
+    "name": "La Familia Elegida",
+    "icon": "🏡",
+    "pregon": "La mesa tiene espacio para otra comadre."
+  },
+  {
+    "id": 36,
+    "name": "La Calle de los Chismes",
+    "icon": "🌃",
+    "pregon": "Saliste por un café y volviste con historias."
+  },
+  {
+    "id": 37,
+    "name": "El Vaquero de Jalisco",
+    "icon": "🤠",
+    "pregon": "Botas, hebilla y porte de estrella."
+  },
+  {
+    "id": 38,
+    "name": "La Playa de Vallarta",
+    "icon": "🏖️",
+    "pregon": "Bronceado, sal y demasiados pendientes."
+  },
+  {
+    "id": 39,
+    "name": "La Bugambilia",
+    "icon": "🌺",
+    "pregon": "Floreció en rosa sobre el barrio."
+  },
+  {
+    "id": 40,
+    "name": "El Taco de Madrugada",
+    "icon": "🌮",
+    "pregon": "Después del drama, con todo y salsa."
+  },
+  {
+    "id": 41,
+    "name": "La Torta Ahogada",
+    "icon": "🥖",
+    "pregon": "Así se ahogan también las penas."
+  },
+  {
+    "id": 42,
+    "name": "El Electrolito",
+    "icon": "🥤",
+    "pregon": "El sol salió antes que la dignidad."
+  },
+  {
+    "id": 43,
+    "name": "La Cumbia Jotera",
+    "icon": "🎶",
+    "pregon": "Que nadie se quede sentado."
+  },
+  {
+    "id": 44,
+    "name": "La Entrada Triunfal",
+    "icon": "🪩",
+    "pregon": "Se tardó dos horas, pero llegó icónica."
+  },
+  {
+    "id": 45,
+    "name": "La Lista VIP",
+    "icon": "🎟️",
+    "pregon": "Si no estás en lista, estás en el chisme."
+  },
+  {
+    "id": 46,
+    "name": "El After Eterno",
+    "icon": "🌙",
+    "pregon": "Domingo amaneció y nadie se enteró."
+  },
+  {
+    "id": 47,
+    "name": "La Lectura",
+    "icon": "📚",
+    "pregon": "No fue insulto, fue literatura."
+  },
+  {
+    "id": 48,
+    "name": "El Jurado Implacable",
+    "icon": "⚖️",
+    "pregon": "Ni una sonrisa le sacó a la reina."
+  },
+  {
+    "id": 49,
+    "name": "La Corona de Plástico",
+    "icon": "👑",
+    "pregon": "Cuesta veinte pesos, vale una temporada."
+  },
+  {
+    "id": 50,
+    "name": "El Show de Cabaret",
+    "icon": "🎭",
+    "pregon": "De la tragedia al glamour en un minuto."
+  },
+  {
+    "id": 51,
+    "name": "La Santa Comadrita",
+    "icon": "🌟",
+    "pregon": "Patrona ficticia de la noche alegre."
+  },
+  {
+    "id": 52,
+    "name": "La Chismosa de Oro",
+    "icon": "🏆",
+    "pregon": "Le concede el premio a su propio audio."
+  },
+  {
+    "id": 53,
+    "name": "El Amor Propio",
+    "icon": "💖",
+    "pregon": "Se escogió a sí misma y ganó el concurso."
+  },
+  {
+    "id": 54,
+    "name": "El Último Brindis",
+    "icon": "🥂",
+    "pregon": "Por la amistad, la risa y el próximo plan."
+  }
+]
