@@ -862,5 +862,437 @@
     "pregon": "Cuando el último tacón dejó de sonar, todas las comadres se fueron a cenar.",
     "edition": "Desmadre Nacional",
     "category": "Fiesta"
+  },
+  {
+    "id": "L109",
+    "name": "Madre Letal",
+    "icon": "💎",
+    "pregon": "Que se abra el escenario, la madre ya pidió silencio.",
+    "edition": "Cabaret de Reinas",
+    "category": "Drag"
+  },
+  {
+    "id": "L110",
+    "name": "Mamá RuPaul",
+    "icon": "👑",
+    "pregon": "Pasarela, brillo y actitud: que la mejor energía gane.",
+    "edition": "Cabaret de Reinas",
+    "category": "Drag"
+  },
+  {
+    "id": "L111",
+    "name": "La Gavi Gavi",
+    "icon": "🪽",
+    "pregon": "Abre el abanico, comadre, que aquí se viene a volar.",
+    "edition": "Cabaret de Reinas",
+    "category": "Referencias"
+  },
+  {
+    "id": "L112",
+    "name": "Lilit Cush",
+    "icon": "🌙",
+    "pregon": "Luna, delineador y misterio: llegó la noche de fantasía.",
+    "edition": "Cabaret de Reinas",
+    "category": "Referencias"
+  },
+  {
+    "id": "L113",
+    "name": "Belladona",
+    "icon": "🥀",
+    "pregon": "Del volcán a la pasarela, la belleza trae su propia espina.",
+    "edition": "Cabaret de Reinas",
+    "category": "Referencias"
+  },
+  {
+    "id": "L114",
+    "name": "La Draga de Rancho",
+    "icon": "🐎",
+    "pregon": "Botas de charro y pestaña de metro, se llevó la feria sin pedir permiso.",
+    "edition": "Cabaret de Reinas",
+    "category": "Drag"
+  },
+  {
+    "id": "L115",
+    "name": "El Tuck",
+    "icon": "🩰",
+    "pregon": "Todo en su lugar, menos el presupuesto del vestuario.",
+    "edition": "Cabaret de Reinas",
+    "category": "Backstage"
+  },
+  {
+    "id": "L116",
+    "name": "El Mug",
+    "icon": "🪞",
+    "pregon": "La cara quedó tan divina que hasta el espejo pidió selfie.",
+    "edition": "Cabaret de Reinas",
+    "category": "Backstage"
+  },
+  {
+    "id": "L117",
+    "name": "La Lace Front",
+    "icon": "🧵",
+    "pregon": "Pégame esa peluca, que la humedad no perdona.",
+    "edition": "Cabaret de Reinas",
+    "category": "Backstage"
+  },
+  {
+    "id": "L118",
+    "name": "La Haus",
+    "icon": "🏠",
+    "pregon": "No hay hipoteca, pero sí quince hijas y un montón de vestuario.",
+    "edition": "Cabaret de Reinas",
+    "category": "Drag"
+  },
+  {
+    "id": "L119",
+    "name": "El Lip Sync",
+    "icon": "🎤",
+    "pregon": "No te sabes la letra, pero eso sí: te sabes el drama.",
+    "edition": "Cabaret de Reinas",
+    "category": "Drag"
+  },
+  {
+    "id": "L120",
+    "name": "El Death Drop",
+    "icon": "💥",
+    "pregon": "Al suelo la diva, al cielo el aplauso.",
+    "edition": "Cabaret de Reinas",
+    "category": "Drag"
+  },
+  {
+    "id": "L121",
+    "name": "La Reveal",
+    "icon": "🎁",
+    "pregon": "Quítale otra capa, comadre: todavía trae un mejor vestido.",
+    "edition": "Cabaret de Reinas",
+    "category": "Drag"
+  },
+  {
+    "id": "L122",
+    "name": "El Relleno",
+    "icon": "🧵",
+    "pregon": "Espuma, cadera y corazón: arquitectura de alta costura.",
+    "edition": "Cabaret de Reinas",
+    "category": "Backstage"
+  },
+  {
+    "id": "L123",
+    "name": "La Leída",
+    "icon": "📖",
+    "pregon": "No estudió la tarea, pero leyó a toda la mesa.",
+    "edition": "Cabaret de Reinas",
+    "category": "Léxico"
+  },
+  {
+    "id": "L124",
+    "name": "La Devora",
+    "icon": "🍽️",
+    "pregon": "Llegó, posó, se comió el escenario y no dejó ni migajas.",
+    "edition": "Cabaret de Reinas",
+    "category": "Léxico"
+  },
+  {
+    "id": "L125",
+    "name": "La Sirve",
+    "icon": "🍸",
+    "pregon": "Sirve cara, sirve looks, pero nunca lava los platos.",
+    "edition": "Cabaret de Reinas",
+    "category": "Léxico"
+  },
+  {
+    "id": "L126",
+    "name": "La Soporta",
+    "icon": "🪭",
+    "pregon": "Si no te gusta mi brillo, pues soporta, mi ciela.",
+    "edition": "Cabaret de Reinas",
+    "category": "Léxico"
+  },
+  {
+    "id": "L127",
+    "name": "La Que Tea",
+    "icon": "🫖",
+    "pregon": "Sirve el té despacito, que la noticia está hirviendo.",
+    "edition": "Cabaret de Reinas",
+    "category": "Léxico"
+  },
+  {
+    "id": "L128",
+    "name": "La Deconstruida",
+    "icon": "🧶",
+    "pregon": "Trae terapia y vocabulario, pero no supera al ex.",
+    "edition": "Cabaret de Reinas",
+    "category": "Léxico"
+  },
+  {
+    "id": "L129",
+    "name": "La Íntima",
+    "icon": "🤝",
+    "pregon": "Nuestra confianza es absoluta; el chisme tiene otras condiciones.",
+    "edition": "Cabaret de Reinas",
+    "category": "Léxico"
+  },
+  {
+    "id": "L130",
+    "name": "La Hermanada",
+    "icon": "🫂",
+    "pregon": "Ni la quincena ni el drama separan a estas hermanas.",
+    "edition": "Cabaret de Reinas",
+    "category": "Léxico"
+  },
+  {
+    "id": "L131",
+    "name": "La Cuerpa",
+    "icon": "💃",
+    "pregon": "No necesita permiso para ocupar toda la pista.",
+    "edition": "Cabaret de Reinas",
+    "category": "Léxico"
+  },
+  {
+    "id": "L132",
+    "name": "La Perreada",
+    "icon": "🎶",
+    "pregon": "Se acabó el DJ, pero ella todavía quiere otra.",
+    "edition": "Cabaret de Reinas",
+    "category": "Fiesta"
+  },
+  {
+    "id": "L133",
+    "name": "La Montadísima",
+    "icon": "👗",
+    "pregon": "Tardó seis horas en arreglarse para ir al Oxxo.",
+    "edition": "Cabaret de Reinas",
+    "category": "Drag"
+  },
+  {
+    "id": "L134",
+    "name": "La Desmontada",
+    "icon": "🧖",
+    "pregon": "El glamour al cajón y la comadre al puesto de tacos.",
+    "edition": "Cabaret de Reinas",
+    "category": "Drag"
+  },
+  {
+    "id": "L135",
+    "name": "El Espejo del Backstage",
+    "icon": "🪞",
+    "pregon": "Aquí se arreglan rostros y se desarreglan amistades.",
+    "edition": "Cabaret de Reinas",
+    "category": "Backstage"
+  },
+  {
+    "id": "L136",
+    "name": "La Pestaña de Aba",
+    "icon": "👁️",
+    "pregon": "Le falló el pegamento, no la personalidad.",
+    "edition": "Cabaret de Reinas",
+    "category": "Backstage"
+  },
+  {
+    "id": "L137",
+    "name": "La Peluca de Tres Quincenas",
+    "icon": "💇",
+    "pregon": "Ni renta ni ahorro, pero qué fabulosa salió la greña.",
+    "edition": "Cabaret de Reinas",
+    "category": "Backstage"
+  },
+  {
+    "id": "L138",
+    "name": "La Cuenta del Antro",
+    "icon": "🧾",
+    "pregon": "Todas pidieron botellas, ninguna trae cambio.",
+    "edition": "Cabaret de Reinas",
+    "category": "Fiesta"
+  },
+  {
+    "id": "L139",
+    "name": "El Punto de Encuentro",
+    "icon": "📍",
+    "pregon": "Quedaron a las nueve, llegaron todas a las doce.",
+    "edition": "Cabaret de Reinas",
+    "category": "Fiesta"
+  },
+  {
+    "id": "L140",
+    "name": "La Chona del Pride",
+    "icon": "🕺",
+    "pregon": "Con botas, diamantes y bandera, bailó hasta que salió el sol.",
+    "edition": "Cabaret de Reinas",
+    "category": "Fiesta"
+  },
+  {
+    "id": "L141",
+    "name": "La Reina de la Banqueta",
+    "icon": "👠",
+    "pregon": "No necesita escenario cuando la calle es su pasarela.",
+    "edition": "Cabaret de Reinas",
+    "category": "Drag"
+  },
+  {
+    "id": "L142",
+    "name": "El Arcoíris de Balcón",
+    "icon": "🏳️‍🌈",
+    "pregon": "Que se entere la colonia: aquí vive la alegría.",
+    "edition": "Cabaret de Reinas",
+    "category": "Orgullo"
+  },
+  {
+    "id": "L143",
+    "name": "La Jota del Tianguis",
+    "icon": "🛍️",
+    "pregon": "Con veinte pesitos armó un look de pasarela.",
+    "edition": "Cabaret de Reinas",
+    "category": "México"
+  },
+  {
+    "id": "L144",
+    "name": "El Molcajete del Venenito",
+    "icon": "🌶️",
+    "pregon": "Muele el chisme tantito y sírvelo con mucho limón.",
+    "edition": "Cabaret de Reinas",
+    "category": "México"
+  },
+  {
+    "id": "L145",
+    "name": "La Nopalera con Glitter",
+    "icon": "🌵",
+    "pregon": "A prueba de espinas, a prueba de haters.",
+    "edition": "Cabaret de Reinas",
+    "category": "México"
+  },
+  {
+    "id": "L146",
+    "name": "La Madrina del Pueblo",
+    "icon": "🌺",
+    "pregon": "La conoce el municipio, la quiere hasta la señora del pan.",
+    "edition": "Cabaret de Reinas",
+    "category": "México"
+  },
+  {
+    "id": "L147",
+    "name": "El Mariachi de Dos Tonos",
+    "icon": "🎺",
+    "pregon": "Que suenen las trompetas: hoy cantamos con orgullo.",
+    "edition": "Cabaret de Reinas",
+    "category": "México"
+  },
+  {
+    "id": "L148",
+    "name": "La Adelita del After",
+    "icon": "🌹",
+    "pregon": "Con su rebozo y su brillo, llegó la última al desayuno.",
+    "edition": "Cabaret de Reinas",
+    "category": "México"
+  },
+  {
+    "id": "L149",
+    "name": "La Chancla de Cristal",
+    "icon": "🩴",
+    "pregon": "Se perdió en la pista y apareció debajo de la mesa.",
+    "edition": "Cabaret de Reinas",
+    "category": "México"
+  },
+  {
+    "id": "L150",
+    "name": "La Tamalera de las Doce",
+    "icon": "🫔",
+    "pregon": "Rajas, dulce y dos chismes: todo calientito.",
+    "edition": "Cabaret de Reinas",
+    "category": "México"
+  },
+  {
+    "id": "L151",
+    "name": "El Chilango de Glitter",
+    "icon": "🚇",
+    "pregon": "Tres transbordos para llegar a la pasarela.",
+    "edition": "Cabaret de Reinas",
+    "category": "México"
+  },
+  {
+    "id": "L152",
+    "name": "La Jarocha de la Pasarela",
+    "icon": "🪭",
+    "pregon": "Viento del puerto, tacón bien firme.",
+    "edition": "Cabaret de Reinas",
+    "category": "México"
+  },
+  {
+    "id": "L153",
+    "name": "La Regia del Cowgirl",
+    "icon": "🤠",
+    "pregon": "Trae la bota brillando y no comparte la playlist.",
+    "edition": "Cabaret de Reinas",
+    "category": "México"
+  },
+  {
+    "id": "L154",
+    "name": "La Tapatía de la Pestaña",
+    "icon": "🌸",
+    "pregon": "Con perfume de bugambilia y una bolsa de tortas.",
+    "edition": "Cabaret de Reinas",
+    "category": "México"
+  },
+  {
+    "id": "L155",
+    "name": "La Reina del Sureste",
+    "icon": "🌴",
+    "pregon": "Calor, humedad y un maquillaje que ni el clima vence.",
+    "edition": "Cabaret de Reinas",
+    "category": "México"
+  },
+  {
+    "id": "L156",
+    "name": "El Crush del Gym",
+    "icon": "🏋️",
+    "pregon": "Hasta el que no levanta pesas levantó la ceja.",
+    "edition": "Cabaret de Reinas",
+    "category": "Coqueteo"
+  },
+  {
+    "id": "L157",
+    "name": "El Match a Medianoche",
+    "icon": "🌙",
+    "pregon": "Dijo hola en la app y desapareció al amanecer.",
+    "edition": "Cabaret de Reinas",
+    "category": "Coqueteo"
+  },
+  {
+    "id": "L158",
+    "name": "La Comadre sin Batería",
+    "icon": "🔋",
+    "pregon": "Tuvo energía para el drama, no para cargar el cel.",
+    "edition": "Cabaret de Reinas",
+    "category": "Léxico"
+  },
+  {
+    "id": "L159",
+    "name": "La Que Trae Datos",
+    "icon": "📶",
+    "pregon": "Cuando nadie tiene señal, ella sostiene al grupo.",
+    "edition": "Cabaret de Reinas",
+    "category": "Léxico"
+  },
+  {
+    "id": "L160",
+    "name": "La Bicha del Brillo",
+    "icon": "✨",
+    "pregon": "Peinó a toda la fiesta con una sola mirada.",
+    "edition": "Cabaret de Reinas",
+    "category": "Léxico"
+  },
+  {
+    "id": "L161",
+    "name": "La Diva del Tianguis Digital",
+    "icon": "📲",
+    "pregon": "Vendió tres pelucas y compró siete abanicos.",
+    "edition": "Cabaret de Reinas",
+    "category": "Léxico"
+  },
+  {
+    "id": "L162",
+    "name": "La Aplausada",
+    "icon": "👏",
+    "pregon": "No se llevó la corona, se llevó a todo el público.",
+    "edition": "Cabaret de Reinas",
+    "category": "Drag"
   }
 ]

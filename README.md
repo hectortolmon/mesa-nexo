@@ -1,4 +1,4 @@
-# Mesa Nexo — v0.5 · Jotacornia + Lotería Jotera
+# Mesa Nexo — v0.6 · Jotacornia + Lotería Jotera
 
 Mesa virtual genérica para 2–8 amigos. Código original y mazo abstracto de demostración y dos juegos mexicanos originales, sin cartas comerciales, reglas específicas de terceros ni material extraído de archivos de juegos.
 
@@ -27,9 +27,11 @@ La versión inicial usa símbolos emoji como arte provisional; todas las cartas 
 
 ## Lotería Jotera (18+)
 
-Abre [Lotería Jotera](https://hectortolmon.github.io/mesa-nexo/loteria.html) para jugar localmente en un dispositivo, incluso sin conexión si guardas el HTML. 108 cartas originales, de 1 a 8 participantes, de 1 a 4 tablas por persona, tamaños 3×3, 4×4 o 5×5, seis patrones (línea, esquinas, X, marco, dos líneas, tabla llena), cantado automático 3/5/8/12 segundos o manual, y marcado automático. Cada ronda usa reparto aleatorio uniforme, tablas distintas y un mazo barajado sin reposición; todas las personas tienen la misma cantidad y tipo de tablas. Una misma carta puede dar la victoria a varias personas: se reconoce el empate y se detiene el cantado. La nueva ronda regenera todas las tablas y baraja el mazo.
+Abre [Lotería Jotera](https://hectortolmon.github.io/mesa-nexo/loteria.html) para jugar localmente en un dispositivo, incluso sin conexión si guardas el HTML. 162 cartas originales en tres ediciones, de 1 a 8 participantes, de 1 a 4 tablas por persona, tamaños 3×3, 4×4 o 5×5, seis patrones (línea, esquinas, X, marco, dos líneas, tabla llena), cantado automático 3/5/8/12 segundos o manual, y marcado automático. Cada ronda usa reparto aleatorio uniforme, tablas distintas y un mazo barajado sin reposición; todas las personas tienen la misma cantidad y tipo de tablas. Una misma carta puede dar la victoria a varias personas: se reconoce el empate y se detiene el cantado. La nueva ronda regenera todas las tablas y baraja el mazo.
 
-En el servidor Node, abre /loteria, elige “Cada quien en su celular” y crea una sala; comparte el enlace de invitación. Se necesitan 2–8 personas conectadas al mismo servidor. El servidor controla el mazo, el reloj, la privacidad y la victoria; los clientes reciben los resultados. Para jugar fuera de una misma red hace falta hospedar el servidor Node en un servicio accesible por HTTPS; GitHub Pages no ejecuta el servidor. Las salas viven en memoria y caducan después de seis horas. El arte es provisional y los pregones se muestran en texto.
+En GitHub Pages, elige “Fiesta en celulares”: configura 2–8 jugadores, reparte los enlaces individuales y deja el dispositivo anfitrión como pantalla grande. Todos reproducen el reparto y cantado programado por semilla y tiempo, sin servidor. Se debe tener hora automática; los enlaces contienen la configuración/semilla (no es un protocolo antitrampas) y no hay pausa global, ni lobby con confirmación de conexión. Para una nueva ronda, vuelve a compartir enlaces.
+
+En el servidor Node, abre /loteria, elige “Cada quien en su celular” y crea una sala; comparte el enlace de invitación. Se necesitan 2–8 personas conectadas al mismo servidor. El servidor controla el mazo, el reloj, la privacidad y la victoria; los clientes reciben los resultados. Para jugar fuera de una misma red hace falta hospedar el servidor Node en un servicio accesible por HTTPS; GitHub Pages no ejecuta el servidor. Las salas viven en memoria y caducan después de seis horas. La ilustración de portada es original; los iconos de cartas son provisionales y los pregones se muestran en texto.
 
 ## 1. Jugar en la misma Wi-Fi
 

@@ -119,7 +119,7 @@ export const server=http.createServer(async(req,res)=>{
  const url=new URL(req.url,'http://localhost');const path=url.pathname;
  if(await lotteryRoute(req,res,path))return;
  if(req.method==='GET'&&publicFiles.has(path)){const f=publicFiles.get(path);res.writeHead(200,{'Content-Type':contentTypes[f],'Cache-Control':'no-store'});return res.end(await readFile(new URL('./public/'+f,import.meta.url)));}
- if(req.method==='GET'&&path==='/api/health')return send(res,200,{ok:true,version:'0.5.0',hostKeyRequired:!!secret});
+ if(req.method==='GET'&&path==='/api/health')return send(res,200,{ok:true,version:'0.6.0',hostKeyRequired:!!secret});
  if(req.method==='POST'&&path==='/api/create'){
   const a=await body(req);if(secret&&!same(String(a.hostKey??''),secret))fail(403,'Clave de anfitrión incorrecta.');if(rooms.size>=30)fail(503,'Servidor ocupado.');
   const p=player(a.name,true);const r={code:code(),players:[p],deck:[],reserve:[],discard:[],types:new Map(),collections:new Map(),batches:new Set(),total:0,bytes:0,rev:1,updated:Date.now(),started:false,locked:false,turn:0,log:[]};

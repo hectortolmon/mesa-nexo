@@ -155,7 +155,7 @@ test('lotería en sala: mismas reglas, privacidad, control del anfitrión, ganad
  let g=(await action(h.data.token,'start')).data;assert.equal(g.players.find(p=>p.id===g.me).boards.length,3);assert.equal(g.players.find(p=>p.id!==g.me).boards,undefined);assert.equal(g.deck,undefined);
  const other=(await call(route+'state',undefined,j.data.token)).data;assert.equal(other.players.find(p=>p.id===other.me).boards.length,3);assert.equal(other.players.find(p=>p.id!==other.me).boards,undefined);
  assert.equal((await action(j.data.token,'next')).status,403);
- for(let i=0;i<108&&!g.winners.length;i++)g=(await action(h.data.token,'next')).data;
+ for(let i=0;i<162&&!g.winners.length;i++)g=(await action(h.data.token,'next')).data;
  assert.equal(g.phase,'finished');assert.ok(g.winners.length);assert.equal(g.called.length,new Set(g.called).size);
  const otherEnd=(await call(route+'state',undefined,j.data.token)).data;assert.deepEqual(otherEnd.winners,g.winners);assert.deepEqual(otherEnd.called,g.called);
  const reset=(await action(h.data.token,'reset')).data;assert.equal(reset.called.length,0);assert.equal(reset.winners.length,0);assert.equal(reset.phase,'paused');
