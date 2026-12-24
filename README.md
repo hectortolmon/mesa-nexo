@@ -1,7 +1,13 @@
-# Mesa Nexo — v0.3 · Jotacornia + Lotería Jotera
+# Mesa Nexo — v0.4 · Jotacornia + Lotería Jotera
 
 Mesa virtual genérica para 2–8 amigos. Código original y mazo abstracto de demostración y dos juegos mexicanos originales, sin cartas comerciales, reglas específicas de terceros ni material extraído de archivos de juegos.
 
+
+## Jotacornia · Desmadre Nacional (18+)
+
+Nueva modalidad local: 72 cartas principales + 24 cartas opcionales After sin filtro (204 al mezclar Pecado Original, de las cuales 12 son mini mascotas). El turno roba una carta y juega una. El objetivo es 24 fama o la mayor fama tras 16 rondas; desempate por fichas de chisme y orden de entrada. El chisme es un recurso limitado a seis; dos fichas protegen de las nuevas cartas de leída. Los matches son propuestas de alianza ficticia que el rival acepta o declina sin perder puntos por decir no. Los retos de cabaret son opcionales y se resuelven con votación local de los rivales, sin mostrar el voto individual durante la partida. Las mascotas siguen siendo decorativas. Se incluye Gira Nacional con 32 plazas ficticias (una por entidad federativa) y ocho modificadores; cambia de plaza cada ronda, sin repetición. Las plazas son fichas de escenario separadas del mazo.
+
+La expansión incluye escenas imaginarias por región, humor de apps de ligue, argot camp, nostalgia de Metroflog/MSN y actuaciones de cabaret. No representa la vida íntima de artistas reales. El archivo estático `docs/desmadre.html` funciona directamente en el navegador sin red (también puede abrirse como archivo descargado). Código fuente en `src/`, cartas en `collections/desmadre.json` y el paquete After en `collections/after.json`; plazas en `collections/plazas.json`. Ejecuta `node src/build-desmadre.mjs` para regenerarlo. La modalidad nueva es por turnos en un solo dispositivo; aún no implementada en el servidor. Consulta `design/atlas-jotero.md` para el contexto y `design/indice-fuentes.csv` para el índice de búsqueda.
 
 ## Jotacornia · Pecado Original (18+)
 

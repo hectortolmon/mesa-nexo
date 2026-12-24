@@ -1,0 +1,13 @@
+import {readFile,writeFile} from 'node:fs/promises';
+const at=f=>new URL('../'+f,import.meta.url);
+const a=JSON.parse(await readFile(at('collections/jotacornia.json'),'utf8')).cards;
+const b=JSON.parse(await readFile(at('collections/desmadre.json'),'utf8')).cards;
+const after=JSON.parse(await readFile(at('collections/after.json'),'utf8')).cards;
+const plazas=JSON.parse(await readFile(at('collections/plazas.json'),'utf8'));
+const template=await readFile(at('src/desmadre-template.html'),'utf8');
+const engine=(await readFile(at('src/desmadre-engine.js'),'utf8')).replace(/^export /gm,'');
+const ui=await readFile(at('src/desmadre-ui.js'),'utf8');
+const payload='const PLAZAS='+JSON.stringify(plazas).replace(/</g,'\\u003c')+';\nconst ALL_CARDS='+JSON.stringify([...a,...b,...after]).replace(/</g,'\\u003c')+';\n'+engine+'\n'+ui;
+if(payload.includes('</script'))throw Error('Unexpected closing script');
+await writeFile(at('docs/desmadre.html'),template.replace('/* ENGINE */',()=>payload));
+console.log('Standalone Desmadre Nacional: '+(a.length+b.length+after.length)+' cartas.');

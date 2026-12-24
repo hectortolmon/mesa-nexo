@@ -1,0 +1,425 @@
+{
+  "title": "Jotacornia · After sin filtro",
+  "age": "18+",
+  "cards": [
+    {
+      "id": "A001",
+      "name": "El Sextuiticornio de Incógnito",
+      "region": "Nacional / after",
+      "category": "After sin filtro",
+      "kind": "retro",
+      "pile": "deck",
+      "copies": 1,
+      "icon": "📱",
+      "color": "#82335b",
+      "description": "+2 fama, +2 chisme, roba 1.",
+      "flavor": "Publica puro doble sentido y borra el borrador tres veces.",
+      "effect": {
+        "fame": 2,
+        "chisme": 2,
+        "draw": 1
+      }
+    },
+    {
+      "id": "A002",
+      "name": "La Pasicornia 24/7",
+      "region": "Nacional / after",
+      "category": "After sin filtro",
+      "kind": "match",
+      "pile": "deck",
+      "copies": 1,
+      "icon": "💋",
+      "color": "#82335b",
+      "description": "Elige un rival: si acepta el match ficticio tú +3 fama, rival +2; si no, tú +1 chisme.",
+      "flavor": "Disponibilidad ficticia: según batería y nivel de dignidad.",
+      "effect": {
+        "own": 3,
+        "other": 2
+      }
+    },
+    {
+      "id": "A003",
+      "name": "El Hetero de los Sábados",
+      "region": "Nacional / after",
+      "category": "After sin filtro",
+      "kind": "match",
+      "pile": "deck",
+      "copies": 1,
+      "icon": "🕶️",
+      "color": "#82335b",
+      "description": "Si acepta el match ficticio tú +3 fama, rival +2; si no, tú +1 chisme.",
+      "flavor": "De lunes a viernes, misterios; el fin de semana, glitter.",
+      "effect": {
+        "own": 3,
+        "other": 2
+      }
+    },
+    {
+      "id": "A004",
+      "name": "El 69 de la Suerte",
+      "region": "Nacional / after",
+      "category": "After sin filtro",
+      "kind": "show",
+      "pile": "deck",
+      "copies": 1,
+      "icon": "🎲",
+      "color": "#82335b",
+      "description": "+3 fama, +1 chisme; +2 fama si vas detrás.",
+      "flavor": "Un número perfectamente normal, comadre. Bájale a la risa.",
+      "effect": {
+        "fame": 3,
+        "chisme": 1,
+        "condition": "behind",
+        "extra": 2
+      }
+    },
+    {
+      "id": "A005",
+      "name": "La Misionera de la Jotería",
+      "region": "Nacional / after",
+      "category": "After sin filtro",
+      "kind": "show",
+      "pile": "deck",
+      "copies": 1,
+      "icon": "✨",
+      "color": "#82335b",
+      "description": "+3 fama, +1 chisme; +1 fama si ya tienes 2 looks.",
+      "flavor": "Predica la fabulousidad con una entrega dramática.",
+      "effect": {
+        "fame": 3,
+        "chisme": 1,
+        "condition": "table",
+        "extra": 1
+      }
+    },
+    {
+      "id": "A006",
+      "name": "La Cucharita Reversa",
+      "region": "Nacional / after",
+      "category": "After sin filtro",
+      "kind": "match",
+      "pile": "deck",
+      "copies": 1,
+      "icon": "🥄",
+      "color": "#82335b",
+      "description": "Si acepta, tú +2 fama y rival +3; si no, tú +1 chisme.",
+      "flavor": "Ternura en cualquier orientación del sofá.",
+      "effect": {
+        "own": 2,
+        "other": 3
+      }
+    },
+    {
+      "id": "A007",
+      "name": "La Cachonda de la Quincena",
+      "region": "Nacional / after",
+      "category": "After sin filtro",
+      "kind": "retro",
+      "pile": "deck",
+      "copies": 1,
+      "icon": "💸",
+      "color": "#82335b",
+      "description": "+2 fama, +3 chisme.",
+      "flavor": "La tarjeta tiembla más que el abanico.",
+      "effect": {
+        "fame": 2,
+        "chisme": 3,
+        "draw": 0
+      }
+    },
+    {
+      "id": "A008",
+      "name": "El Cuerno de la Tentación",
+      "region": "Nacional / after",
+      "category": "After sin filtro",
+      "kind": "show",
+      "pile": "deck",
+      "copies": 1,
+      "icon": "🦄",
+      "color": "#82335b",
+      "description": "+3 fama y +2 chisme.",
+      "flavor": "Doble sentido y cero explicaciones.",
+      "effect": {
+        "fame": 3,
+        "chisme": 2,
+        "condition": "none",
+        "extra": 0
+      }
+    },
+    {
+      "id": "A009",
+      "name": "La Activa de Perfil Premium",
+      "region": "Nacional / after",
+      "category": "After sin filtro",
+      "kind": "match",
+      "pile": "deck",
+      "copies": 1,
+      "icon": "👠",
+      "color": "#82335b",
+      "description": "Si acepta el match, tú +4 fama y rival +1; si no, tú +1 chisme.",
+      "flavor": "Todo incluido, excepto disponibilidad emocional.",
+      "effect": {
+        "own": 4,
+        "other": 1
+      }
+    },
+    {
+      "id": "A010",
+      "name": "La Versacornia del Semáforo",
+      "region": "Nacional / after",
+      "category": "After sin filtro",
+      "kind": "match",
+      "pile": "deck",
+      "copies": 1,
+      "icon": "🚦",
+      "color": "#82335b",
+      "description": "Si acepta el match, tú +2 fama y rival +3; si no, tú +1 chisme.",
+      "flavor": "Verde, amarillo o rojo: aquí se respetan los límites.",
+      "effect": {
+        "own": 2,
+        "other": 3
+      }
+    },
+    {
+      "id": "A011",
+      "name": "El Condón de Oro",
+      "region": "Nacional / after",
+      "category": "After sin filtro",
+      "kind": "show",
+      "pile": "deck",
+      "copies": 1,
+      "icon": "🛡️",
+      "color": "#82335b",
+      "description": "+2 fama, +3 chisme.",
+      "flavor": "El glamour responsable nunca pasa de moda.",
+      "effect": {
+        "fame": 2,
+        "chisme": 3,
+        "condition": "none",
+        "extra": 0
+      }
+    },
+    {
+      "id": "A012",
+      "name": "El Lubricante de Lujo",
+      "region": "Nacional / after",
+      "category": "After sin filtro",
+      "kind": "retro",
+      "pile": "deck",
+      "copies": 1,
+      "icon": "💧",
+      "color": "#82335b",
+      "description": "+1 fama, +3 chisme y roba 1.",
+      "flavor": "Frasco de utilería: cuesta más que el cover.",
+      "effect": {
+        "fame": 1,
+        "chisme": 3,
+        "draw": 1
+      }
+    },
+    {
+      "id": "A013",
+      "name": "El Arnesito del Ego",
+      "region": "Nacional / after",
+      "category": "After sin filtro",
+      "kind": "shade",
+      "pile": "deck",
+      "copies": 1,
+      "icon": "🖤",
+      "color": "#82335b",
+      "description": "Elige rival: pierde 2 fama si no se defiende. Tú +1 fama, +2 chisme.",
+      "flavor": "El look aguantó; el ego no.",
+      "effect": {
+        "loss": 2,
+        "gain": 2
+      }
+    },
+    {
+      "id": "A014",
+      "name": "Puta, Qué Química",
+      "region": "Nacional / after",
+      "category": "After sin filtro",
+      "kind": "match",
+      "pile": "deck",
+      "copies": 1,
+      "icon": "⚡",
+      "color": "#82335b",
+      "description": "Si acepta el match ficticio, tú +3 fama, rival +2; si no, tú +1 chisme.",
+      "flavor": "Diez minutos coqueteando con una idea pésima.",
+      "effect": {
+        "own": 3,
+        "other": 2
+      }
+    },
+    {
+      "id": "A015",
+      "name": "La Cuñada del Cuarto Oscuro",
+      "region": "Nacional / after",
+      "category": "After sin filtro",
+      "kind": "shade",
+      "pile": "deck",
+      "copies": 1,
+      "icon": "🌙",
+      "color": "#82335b",
+      "description": "Elige rival: pierde 3 fama si no se defiende. Tú +1 fama.",
+      "flavor": "Se sabe el chisme imaginario del otro lado del antro.",
+      "effect": {
+        "loss": 3,
+        "gain": 0
+      }
+    },
+    {
+      "id": "A016",
+      "name": "La Más Hambrienta de Cariño",
+      "region": "Nacional / after",
+      "category": "After sin filtro",
+      "kind": "vote",
+      "pile": "deck",
+      "copies": 1,
+      "icon": "💅",
+      "color": "#82335b",
+      "description": "Reto opcional, votación: aprobación +4 fama; no +1 fama; pasar +1 chisme.",
+      "flavor": "Inventa un anuncio exagerado de una cita ficticia que exige cinco filtros y cero dramas.",
+      "effect": {
+        "prompt": "Inventa un anuncio exagerado de una cita ficticia que exige cinco filtros y cero dramas."
+      }
+    },
+    {
+      "id": "A017",
+      "name": "El Chacal de la Madrugada",
+      "region": "Nacional / after",
+      "category": "After sin filtro",
+      "kind": "match",
+      "pile": "deck",
+      "copies": 1,
+      "icon": "🌃",
+      "color": "#82335b",
+      "description": "Si acepta el match ficticio, tú +3 fama, rival +2; si no, tú +1 chisme.",
+      "flavor": "La seguridad en sí mismo le llegó a las 3:00 de la mañana.",
+      "effect": {
+        "own": 3,
+        "other": 2
+      }
+    },
+    {
+      "id": "A018",
+      "name": "La Bio Sin Compromiso",
+      "region": "Nacional / after",
+      "category": "After sin filtro",
+      "kind": "retro",
+      "pile": "deck",
+      "copies": 1,
+      "icon": "📲",
+      "color": "#82335b",
+      "description": "+2 fama, +2 chisme, roba 1.",
+      "flavor": "No sé qué quiero, pero sí sé qué foto subir.",
+      "effect": {
+        "fame": 2,
+        "chisme": 2,
+        "draw": 1
+      }
+    },
+    {
+      "id": "A019",
+      "name": "El Godín Calenturiento",
+      "region": "Nacional / after",
+      "category": "After sin filtro",
+      "kind": "show",
+      "pile": "deck",
+      "copies": 1,
+      "icon": "💼",
+      "color": "#82335b",
+      "description": "+3 fama, +1 chisme; +1 fama si tenías 3 fichas.",
+      "flavor": "En la junta de las nueve: productividad. En la de las once: drama.",
+      "effect": {
+        "fame": 3,
+        "chisme": 1,
+        "condition": "chisme",
+        "extra": 1
+      }
+    },
+    {
+      "id": "A020",
+      "name": "La Drag de la Ropa Interior de Gala",
+      "region": "Nacional / after",
+      "category": "After sin filtro",
+      "kind": "vote",
+      "pile": "deck",
+      "copies": 1,
+      "icon": "🎭",
+      "color": "#82335b",
+      "description": "Reto opcional, voto: aprobación +4 fama; no +1 fama; pasar +1 chisme.",
+      "flavor": "Describe un conjunto de revista con tres materiales inverosímiles, sin desvestirte.",
+      "effect": {
+        "prompt": "Describe un conjunto de revista con tres materiales inverosímiles, sin desvestirte."
+      }
+    },
+    {
+      "id": "A021",
+      "name": "Se Le Cayó la App",
+      "region": "Nacional / after",
+      "category": "After sin filtro",
+      "kind": "chaos",
+      "pile": "deck",
+      "copies": 1,
+      "icon": "📵",
+      "color": "#82335b",
+      "description": "Quien tenga menos fama +3; tú +1 chisme.",
+      "flavor": "El algoritmo también se fue de after.",
+      "effect": {
+        "event": "comeback",
+        "amount": 3
+      }
+    },
+    {
+      "id": "A022",
+      "name": "El Bloqueo Post-Cita",
+      "region": "Nacional / after",
+      "category": "After sin filtro",
+      "kind": "shade",
+      "pile": "deck",
+      "copies": 1,
+      "icon": "🚫",
+      "color": "#82335b",
+      "description": "Elige rival: pierde 2 fama si no se defiende. Tú +1 fama, +1 chisme.",
+      "flavor": "Se acabó la telenovela antes del capítulo piloto.",
+      "effect": {
+        "loss": 2,
+        "gain": 1
+      }
+    },
+    {
+      "id": "A023",
+      "name": "La Mamada del Grupo de Chat",
+      "region": "Nacional / after",
+      "category": "After sin filtro",
+      "kind": "chaos",
+      "pile": "deck",
+      "copies": 1,
+      "icon": "🤭",
+      "color": "#82335b",
+      "description": "Todos +2 chisme; tú +1 fama.",
+      "flavor": "La tontería era tan grande que merecía comité.",
+      "effect": {
+        "event": "allChisme",
+        "amount": 2
+      }
+    },
+    {
+      "id": "A024",
+      "name": "La Matriarca del After",
+      "region": "Nacional / after",
+      "category": "After sin filtro",
+      "kind": "vote",
+      "pile": "deck",
+      "copies": 1,
+      "icon": "👑",
+      "color": "#82335b",
+      "description": "Reto opcional: aprobación +4 fama; no +1 fama; pasar +1 chisme.",
+      "flavor": "Improvisa tres reglas ridículas de una fiesta ficticia, sin pedir a nadie hacer algo sexual.",
+      "effect": {
+        "prompt": "Improvisa tres reglas ridículas de una fiesta ficticia, sin pedir a nadie hacer algo sexual."
+      }
+    }
+  ]
+}

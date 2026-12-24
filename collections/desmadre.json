@@ -1,0 +1,1255 @@
+{
+  "title": "Jotacornia · Desmadre Nacional",
+  "age": "18+",
+  "version": "0.4.0",
+  "cards": [
+    {
+      "id": "D001",
+      "name": "La Chihuahuense de los Mil Tacones",
+      "region": "Chihuahua",
+      "category": "Escenario",
+      "kind": "show",
+      "pile": "deck",
+      "copies": 1,
+      "icon": "🎭",
+      "color": "#793b80",
+      "description": "+3 fama y +1 chisme. +1 fama si vas detrás.",
+      "flavor": "Tacón, pestaña y norte: la peluca no cabe por la puerta.",
+      "effect": {
+        "fame": 3,
+        "chisme": 1,
+        "condition": "behind",
+        "extra": 1
+      }
+    },
+    {
+      "id": "D002",
+      "name": "La Bruja del Volcán",
+      "region": "Colima",
+      "category": "Escenario",
+      "kind": "show",
+      "pile": "deck",
+      "copies": 1,
+      "icon": "🎭",
+      "color": "#793b80",
+      "description": "+3 fama y +1 chisme. +1 fama si tienes 2 looks.",
+      "flavor": "Es cabaret, no brujería administrativa.",
+      "effect": {
+        "fame": 3,
+        "chisme": 1,
+        "condition": "table",
+        "extra": 1
+      }
+    },
+    {
+      "id": "D003",
+      "name": "La Diva del Desierto",
+      "region": "Sonora",
+      "category": "Escenario",
+      "kind": "show",
+      "pile": "deck",
+      "copies": 1,
+      "icon": "🎭",
+      "color": "#793b80",
+      "description": "+3 fama y +2 chisme.",
+      "flavor": "A cuarenta grados y sin perder la pestaña.",
+      "effect": {
+        "fame": 3,
+        "chisme": 2,
+        "condition": "none",
+        "extra": 0
+      }
+    },
+    {
+      "id": "D004",
+      "name": "El Potrancornio Fronterizo",
+      "region": "Baja California",
+      "category": "Escenario",
+      "kind": "show",
+      "pile": "deck",
+      "copies": 1,
+      "icon": "🎭",
+      "color": "#793b80",
+      "description": "+2 fama y +2 chisme. +2 fama si vas detrás.",
+      "flavor": "Cruzó dos pistas y tres filas VIP.",
+      "effect": {
+        "fame": 2,
+        "chisme": 2,
+        "condition": "behind",
+        "extra": 2
+      }
+    },
+    {
+      "id": "D005",
+      "name": "La Reina de la Carnita Asada",
+      "region": "Nuevo León",
+      "category": "Escenario",
+      "kind": "show",
+      "pile": "deck",
+      "copies": 1,
+      "icon": "🎭",
+      "color": "#793b80",
+      "description": "+3 fama y +1 chisme. +1 fama si tienes 3 fichas de chisme.",
+      "flavor": "Trajo abanico, botas y el carbón emocional.",
+      "effect": {
+        "fame": 3,
+        "chisme": 1,
+        "condition": "chisme",
+        "extra": 1
+      }
+    },
+    {
+      "id": "D006",
+      "name": "La Princesa de la Talavera",
+      "region": "Puebla",
+      "category": "Escenario",
+      "kind": "show",
+      "pile": "deck",
+      "copies": 1,
+      "icon": "🎭",
+      "color": "#793b80",
+      "description": "+3 fama y +1 chisme. +1 fama si tienes 2 looks.",
+      "flavor": "Cerámica de lujo, lengua de tianguis.",
+      "effect": {
+        "fame": 3,
+        "chisme": 1,
+        "condition": "table",
+        "extra": 1
+      }
+    },
+    {
+      "id": "D007",
+      "name": "La Cabaretera del Puerto",
+      "region": "Veracruz",
+      "category": "Escenario",
+      "kind": "show",
+      "pile": "deck",
+      "copies": 1,
+      "icon": "🎭",
+      "color": "#793b80",
+      "description": "+3 fama y +2 chisme.",
+      "flavor": "Se cayó el tacón y lo convirtió en coreografía.",
+      "effect": {
+        "fame": 3,
+        "chisme": 2,
+        "condition": "none",
+        "extra": 0
+      }
+    },
+    {
+      "id": "D008",
+      "name": "La Emperatriz del Henequén",
+      "region": "Yucatán",
+      "category": "Escenario",
+      "kind": "show",
+      "pile": "deck",
+      "copies": 1,
+      "icon": "🎭",
+      "color": "#793b80",
+      "description": "+3 fama y +1 chisme. +1 fama si vas detrás.",
+      "flavor": "Hasta el calor pidió permiso para pasar.",
+      "effect": {
+        "fame": 3,
+        "chisme": 1,
+        "condition": "behind",
+        "extra": 1
+      }
+    },
+    {
+      "id": "D009",
+      "name": "La Siri del Istmo",
+      "region": "Oaxaca",
+      "category": "Escenario",
+      "kind": "show",
+      "pile": "deck",
+      "copies": 1,
+      "icon": "🎭",
+      "color": "#793b80",
+      "description": "+2 fama y +2 chisme. +1 fama si tienes 2 looks.",
+      "flavor": "Su cuerno sabe improvisar; la tradición no es disfraz.",
+      "effect": {
+        "fame": 2,
+        "chisme": 2,
+        "condition": "table",
+        "extra": 1
+      }
+    },
+    {
+      "id": "D010",
+      "name": "La Glamourosa del Bajío",
+      "region": "Guanajuato",
+      "category": "Escenario",
+      "kind": "show",
+      "pile": "deck",
+      "copies": 1,
+      "icon": "🎭",
+      "color": "#793b80",
+      "description": "+3 fama y +1 chisme. +1 fama si tienes 3 fichas de chisme.",
+      "flavor": "Brilla más que la lámpara del salón de fiestas.",
+      "effect": {
+        "fame": 3,
+        "chisme": 1,
+        "condition": "chisme",
+        "extra": 1
+      }
+    },
+    {
+      "id": "D011",
+      "name": "La Madrina del Tacón",
+      "region": "Jalisco",
+      "category": "Escenario",
+      "kind": "show",
+      "pile": "deck",
+      "copies": 1,
+      "icon": "🎭",
+      "color": "#793b80",
+      "description": "+3 fama y +1 chisme. +1 fama si tienes 2 looks.",
+      "flavor": "El show se acaba cuando ella apaga el micrófono.",
+      "effect": {
+        "fame": 3,
+        "chisme": 1,
+        "condition": "table",
+        "extra": 1
+      }
+    },
+    {
+      "id": "D012",
+      "name": "La Diva del Cenote",
+      "region": "Quintana Roo",
+      "category": "Escenario",
+      "kind": "show",
+      "pile": "deck",
+      "copies": 1,
+      "icon": "🎭",
+      "color": "#793b80",
+      "description": "+3 fama y +2 chisme.",
+      "flavor": "Editorial tropical de presupuesto sospechoso.",
+      "effect": {
+        "fame": 3,
+        "chisme": 2,
+        "condition": "none",
+        "extra": 0
+      }
+    },
+    {
+      "id": "D013",
+      "name": "Mucho Relleno, Poco Presupuesto",
+      "region": "Nacional",
+      "category": "Venenito",
+      "kind": "shade",
+      "pile": "deck",
+      "copies": 1,
+      "icon": "🪭",
+      "color": "#9e3459",
+      "description": "Elige rival: pierde 2 fama si no paga 2 chisme para defenderse. Tú ganas 1 chisme y 1 fama.",
+      "flavor": "Te leyeron hasta el ticket de la peluca.",
+      "effect": {
+        "loss": 2,
+        "gain": 1
+      }
+    },
+    {
+      "id": "D014",
+      "name": "La Comadre con Recibos",
+      "region": "Nacional",
+      "category": "Venenito",
+      "kind": "shade",
+      "pile": "deck",
+      "copies": 1,
+      "icon": "🪭",
+      "color": "#9e3459",
+      "description": "Elige rival: pierde 3 fama si no paga 2 chisme para defenderse. Tú ganas 0 chisme y 1 fama.",
+      "flavor": "No es chisme si trae fecha, hora y recibo ficticio.",
+      "effect": {
+        "loss": 3,
+        "gain": 0
+      }
+    },
+    {
+      "id": "D015",
+      "name": "La Auditoría de las Pestañas",
+      "region": "CDMX",
+      "category": "Venenito",
+      "kind": "shade",
+      "pile": "deck",
+      "copies": 1,
+      "icon": "🪭",
+      "color": "#9e3459",
+      "description": "Elige rival: pierde 2 fama si no paga 2 chisme para defenderse. Tú ganas 2 chisme y 1 fama.",
+      "flavor": "El jurado fiscal encontró una irregularidad de glitter.",
+      "effect": {
+        "loss": 2,
+        "gain": 2
+      }
+    },
+    {
+      "id": "D016",
+      "name": "Puta, Qué Necesidad",
+      "region": "Nacional",
+      "category": "Venenito",
+      "kind": "shade",
+      "pile": "deck",
+      "copies": 1,
+      "icon": "🪭",
+      "color": "#9e3459",
+      "description": "Elige rival: pierde 3 fama si no paga 2 chisme para defenderse. Tú ganas 0 chisme y 1 fama.",
+      "flavor": "Hasta la tía del chat se desconectó.",
+      "effect": {
+        "loss": 3,
+        "gain": 0
+      }
+    },
+    {
+      "id": "D017",
+      "name": "La Purga del Close Friends",
+      "region": "Digital",
+      "category": "Venenito",
+      "kind": "shade",
+      "pile": "deck",
+      "copies": 1,
+      "icon": "🪭",
+      "color": "#9e3459",
+      "description": "Elige rival: pierde 2 fama si no paga 2 chisme para defenderse. Tú ganas 1 chisme y 1 fama.",
+      "flavor": "Tu historia duró menos que la promesa de amor.",
+      "effect": {
+        "loss": 2,
+        "gain": 1
+      }
+    },
+    {
+      "id": "D018",
+      "name": "La Peluca del Contrato",
+      "region": "Nacional",
+      "category": "Venenito",
+      "kind": "shade",
+      "pile": "deck",
+      "copies": 1,
+      "icon": "🪭",
+      "color": "#9e3459",
+      "description": "Elige rival: pierde 2 fama si no paga 2 chisme para defenderse. Tú ganas 2 chisme y 1 fama.",
+      "flavor": "Legalmente era fibra sintética, emocionalmente era patrimonio.",
+      "effect": {
+        "loss": 2,
+        "gain": 2
+      }
+    },
+    {
+      "id": "D019",
+      "name": "La Leída de Banqueta",
+      "region": "Estado de México",
+      "category": "Venenito",
+      "kind": "shade",
+      "pile": "deck",
+      "copies": 1,
+      "icon": "🪭",
+      "color": "#9e3459",
+      "description": "Elige rival: pierde 3 fama si no paga 2 chisme para defenderse. Tú ganas 0 chisme y 1 fama.",
+      "flavor": "Sin micrófono, sin filtro y con mucho eco.",
+      "effect": {
+        "loss": 3,
+        "gain": 0
+      }
+    },
+    {
+      "id": "D020",
+      "name": "La Funa del Tacón",
+      "region": "Nacional",
+      "category": "Venenito",
+      "kind": "shade",
+      "pile": "deck",
+      "copies": 1,
+      "icon": "🪭",
+      "color": "#9e3459",
+      "description": "Elige rival: pierde 2 fama si no paga 2 chisme para defenderse. Tú ganas 1 chisme y 1 fama.",
+      "flavor": "Cancelaron el look, no la existencia.",
+      "effect": {
+        "loss": 2,
+        "gain": 1
+      }
+    },
+    {
+      "id": "D021",
+      "name": "El Filtro del Terror",
+      "region": "Digital",
+      "category": "Venenito",
+      "kind": "shade",
+      "pile": "deck",
+      "copies": 1,
+      "icon": "🪭",
+      "color": "#9e3459",
+      "description": "Elige rival: pierde 2 fama si no paga 2 chisme para defenderse. Tú ganas 1 chisme y 1 fama.",
+      "flavor": "Se perdió el filtro; quedaron las ganas de pelear.",
+      "effect": {
+        "loss": 2,
+        "gain": 1
+      }
+    },
+    {
+      "id": "D022",
+      "name": "La Favorita de Producción",
+      "region": "Nacional",
+      "category": "Venenito",
+      "kind": "shade",
+      "pile": "deck",
+      "copies": 1,
+      "icon": "🪭",
+      "color": "#9e3459",
+      "description": "Elige rival: pierde 3 fama si no paga 2 chisme para defenderse. Tú ganas 0 chisme y 1 fama.",
+      "flavor": "La edición no te favoreció, hija.",
+      "effect": {
+        "loss": 3,
+        "gain": 0
+      }
+    },
+    {
+      "id": "D023",
+      "name": "La Jota del Cobro Doble",
+      "region": "Nacional",
+      "category": "Venenito",
+      "kind": "shade",
+      "pile": "deck",
+      "copies": 1,
+      "icon": "🪭",
+      "color": "#9e3459",
+      "description": "Elige rival: pierde 2 fama si no paga 2 chisme para defenderse. Tú ganas 1 chisme y 1 fama.",
+      "flavor": "Primero te cobró el cover y luego el favor.",
+      "effect": {
+        "loss": 2,
+        "gain": 1
+      }
+    },
+    {
+      "id": "D024",
+      "name": "El Chisme de la Tía del Norte",
+      "region": "Coahuila",
+      "category": "Venenito",
+      "kind": "shade",
+      "pile": "deck",
+      "copies": 1,
+      "icon": "🪭",
+      "color": "#9e3459",
+      "description": "Elige rival: pierde 2 fama si no paga 2 chisme para defenderse. Tú ganas 2 chisme y 1 fama.",
+      "flavor": "La historia empezó en el asador y acabó en tres chats.",
+      "effect": {
+        "loss": 2,
+        "gain": 2
+      }
+    },
+    {
+      "id": "D025",
+      "name": "El Bugicornio Curioso",
+      "region": "Nacional",
+      "category": "Match",
+      "kind": "match",
+      "pile": "deck",
+      "copies": 1,
+      "icon": "💘",
+      "color": "#b05280",
+      "description": "Propón un match entre personajes: si acepta, tú +3 fama y rival +2. Si declina, tú +1 chisme.",
+      "flavor": "Juraba que solo quería hacer amigos.",
+      "effect": {
+        "own": 3,
+        "other": 2
+      }
+    },
+    {
+      "id": "D026",
+      "name": "La Pasicornia de Alto Mantenimiento",
+      "region": "Nacional",
+      "category": "Match",
+      "kind": "match",
+      "pile": "deck",
+      "copies": 1,
+      "icon": "💘",
+      "color": "#b05280",
+      "description": "Propón un match entre personajes: si acepta, tú +3 fama y rival +2. Si declina, tú +1 chisme.",
+      "flavor": "Requiere atención, aire acondicionado y agenda libre.",
+      "effect": {
+        "own": 3,
+        "other": 2
+      }
+    },
+    {
+      "id": "D027",
+      "name": "El Activicornio de Foto de Paisaje",
+      "region": "Digital",
+      "category": "Match",
+      "kind": "match",
+      "pile": "deck",
+      "copies": 1,
+      "icon": "💘",
+      "color": "#b05280",
+      "description": "Propón un match entre personajes: si acepta, tú +3 fama y rival +1. Si declina, tú +1 chisme.",
+      "flavor": "Cuarenta metros, ninguna foto, demasiada confianza.",
+      "effect": {
+        "own": 3,
+        "other": 1
+      }
+    },
+    {
+      "id": "D028",
+      "name": "Versátil Según el Pronóstico",
+      "region": "Nacional",
+      "category": "Match",
+      "kind": "match",
+      "pile": "deck",
+      "copies": 1,
+      "icon": "💘",
+      "color": "#b05280",
+      "description": "Propón un match entre personajes: si acepta, tú +2 fama y rival +3. Si declina, tú +1 chisme.",
+      "flavor": "Su disponibilidad cambia con la luna y la quincena.",
+      "effect": {
+        "own": 2,
+        "other": 3
+      }
+    },
+    {
+      "id": "D029",
+      "name": "La Mamadicornia de Gimnasio",
+      "region": "Nacional",
+      "category": "Match",
+      "kind": "match",
+      "pile": "deck",
+      "copies": 1,
+      "icon": "💘",
+      "color": "#b05280",
+      "description": "Propón un match entre personajes: si acepta, tú +3 fama y rival +2. Si declina, tú +1 chisme.",
+      "flavor": "El doble sentido pesa más que las mancuernas.",
+      "effect": {
+        "own": 3,
+        "other": 2
+      }
+    },
+    {
+      "id": "D030",
+      "name": "El Osicornio del Brunch",
+      "region": "Nacional",
+      "category": "Match",
+      "kind": "match",
+      "pile": "deck",
+      "copies": 1,
+      "icon": "💘",
+      "color": "#b05280",
+      "description": "Propón un match entre personajes: si acepta, tú +2 fama y rival +3. Si declina, tú +1 chisme.",
+      "flavor": "Tiene abrazo de oso y reservación para dos.",
+      "effect": {
+        "own": 2,
+        "other": 3
+      }
+    },
+    {
+      "id": "D031",
+      "name": "¿Tienes Lugar o Puro Hocico?",
+      "region": "Digital",
+      "category": "Match",
+      "kind": "match",
+      "pile": "deck",
+      "copies": 1,
+      "icon": "💘",
+      "color": "#b05280",
+      "description": "Propón un match entre personajes: si acepta, tú +4 fama y rival +1. Si declina, tú +1 chisme.",
+      "flavor": "La logística es el verdadero villano del deseo.",
+      "effect": {
+        "own": 4,
+        "other": 1
+      }
+    },
+    {
+      "id": "D032",
+      "name": "Dos Pasivas, Un Uber",
+      "region": "Nacional",
+      "category": "Match",
+      "kind": "match",
+      "pile": "deck",
+      "copies": 1,
+      "icon": "💘",
+      "color": "#b05280",
+      "description": "Propón un match entre personajes: si acepta, tú +2 fama y rival +3. Si declina, tú +1 chisme.",
+      "flavor": "No se resolvió nada, pero llegaron preciosas.",
+      "effect": {
+        "own": 2,
+        "other": 3
+      }
+    },
+    {
+      "id": "D033",
+      "name": "El Tap de la Tentación",
+      "region": "Digital",
+      "category": "Match",
+      "kind": "match",
+      "pile": "deck",
+      "copies": 1,
+      "icon": "💘",
+      "color": "#b05280",
+      "description": "Propón un match entre personajes: si acepta, tú +3 fama y rival +2. Si declina, tú +1 chisme.",
+      "flavor": "Primero un tap, luego un silencio de ocho horas.",
+      "effect": {
+        "own": 3,
+        "other": 2
+      }
+    },
+    {
+      "id": "D034",
+      "name": "El Trío de WhatsApp",
+      "region": "Digital",
+      "category": "Match",
+      "kind": "match",
+      "pile": "deck",
+      "copies": 1,
+      "icon": "💘",
+      "color": "#b05280",
+      "description": "Propón un match entre personajes: si acepta, tú +2 fama y rival +3. Si declina, tú +1 chisme.",
+      "flavor": "El grupo se organizó para no decidir nada.",
+      "effect": {
+        "own": 2,
+        "other": 3
+      }
+    },
+    {
+      "id": "D035",
+      "name": "El Chacal del Malecón",
+      "region": "Colima",
+      "category": "Match",
+      "kind": "match",
+      "pile": "deck",
+      "copies": 1,
+      "icon": "💘",
+      "color": "#b05280",
+      "description": "Propón un match entre personajes: si acepta, tú +3 fama y rival +2. Si declina, tú +1 chisme.",
+      "flavor": "La brisa no ayuda a controlar el enamoramiento.",
+      "effect": {
+        "own": 3,
+        "other": 2
+      }
+    },
+    {
+      "id": "D036",
+      "name": "La Cita sin Etiquetas",
+      "region": "Nacional",
+      "category": "Match",
+      "kind": "match",
+      "pile": "deck",
+      "copies": 1,
+      "icon": "💘",
+      "color": "#b05280",
+      "description": "Propón un match entre personajes: si acepta, tú +2 fama y rival +3. Si declina, tú +1 chisme.",
+      "flavor": "Menos interrogatorio, más café y acuerdo.",
+      "effect": {
+        "own": 2,
+        "other": 3
+      }
+    },
+    {
+      "id": "D037",
+      "name": "El Confesionario de la Jota",
+      "region": "Nacional",
+      "category": "Cabaret",
+      "kind": "vote",
+      "pile": "deck",
+      "copies": 1,
+      "icon": "🎤",
+      "color": "#906322",
+      "description": "Reto ficticio opcional. Si la mayoría de votos válidos aprueba, +4 fama; si no, +1 fama. Puedes pasar y ganar +1 chisme.",
+      "flavor": "Inventa una confesión absurda de un unicornio famoso que no existe.",
+      "effect": {
+        "prompt": "Inventa una confesión absurda de un unicornio famoso que no existe."
+      }
+    },
+    {
+      "id": "D038",
+      "name": "El Albur de Oficina",
+      "region": "Nacional",
+      "category": "Cabaret",
+      "kind": "vote",
+      "pile": "deck",
+      "copies": 1,
+      "icon": "🎤",
+      "color": "#906322",
+      "description": "Reto ficticio opcional. Si la mayoría de votos válidos aprueba, +4 fama; si no, +1 fama. Puedes pasar y ganar +1 chisme.",
+      "flavor": "Vende una grapadora con un doble sentido no gráfico.",
+      "effect": {
+        "prompt": "Vende una grapadora con un doble sentido no gráfico."
+      }
+    },
+    {
+      "id": "D039",
+      "name": "La Pasarela de Tianguis",
+      "region": "Estado de México",
+      "category": "Cabaret",
+      "kind": "vote",
+      "pile": "deck",
+      "copies": 1,
+      "icon": "🎤",
+      "color": "#906322",
+      "description": "Reto ficticio opcional. Si la mayoría de votos válidos aprueba, +4 fama; si no, +1 fama. Puedes pasar y ganar +1 chisme.",
+      "flavor": "Describe en diez segundos un look imposible con tres objetos de tianguis.",
+      "effect": {
+        "prompt": "Describe en diez segundos un look imposible con tres objetos de tianguis."
+      }
+    },
+    {
+      "id": "D040",
+      "name": "El casting de la telenovela",
+      "region": "Nacional",
+      "category": "Cabaret",
+      "kind": "vote",
+      "pile": "deck",
+      "copies": 1,
+      "icon": "🎤",
+      "color": "#906322",
+      "description": "Reto ficticio opcional. Si la mayoría de votos válidos aprueba, +4 fama; si no, +1 fama. Puedes pasar y ganar +1 chisme.",
+      "flavor": "Improvisa una línea de diálogo de una reina traicionada por su pestaña.",
+      "effect": {
+        "prompt": "Improvisa una línea de diálogo de una reina traicionada por su pestaña."
+      }
+    },
+    {
+      "id": "D041",
+      "name": "La Reina del Micrófono",
+      "region": "Jalisco",
+      "category": "Cabaret",
+      "kind": "vote",
+      "pile": "deck",
+      "copies": 1,
+      "icon": "🎤",
+      "color": "#906322",
+      "description": "Reto ficticio opcional. Si la mayoría de votos válidos aprueba, +4 fama; si no, +1 fama. Puedes pasar y ganar +1 chisme.",
+      "flavor": "Presenta a una unicornia ficticia que llega tardísimo al show.",
+      "effect": {
+        "prompt": "Presenta a una unicornia ficticia que llega tardísimo al show."
+      }
+    },
+    {
+      "id": "D042",
+      "name": "El Horóscopo Cachondo",
+      "region": "Nacional",
+      "category": "Cabaret",
+      "kind": "vote",
+      "pile": "deck",
+      "copies": 1,
+      "icon": "🎤",
+      "color": "#906322",
+      "description": "Reto ficticio opcional. Si la mayoría de votos válidos aprueba, +4 fama; si no, +1 fama. Puedes pasar y ganar +1 chisme.",
+      "flavor": "Inventa un horóscopo picante para una unicornia adulta que busca cita.",
+      "effect": {
+        "prompt": "Inventa un horóscopo picante para una unicornia adulta que busca cita."
+      }
+    },
+    {
+      "id": "D043",
+      "name": "La Pasarela del Pozole",
+      "region": "Guerrero",
+      "category": "Cabaret",
+      "kind": "vote",
+      "pile": "deck",
+      "copies": 1,
+      "icon": "🎤",
+      "color": "#906322",
+      "description": "Reto ficticio opcional. Si la mayoría de votos válidos aprueba, +4 fama; si no, +1 fama. Puedes pasar y ganar +1 chisme.",
+      "flavor": "Describe verbalmente un vestido inspirado en un plato de pozole.",
+      "effect": {
+        "prompt": "Describe verbalmente un vestido inspirado en un plato de pozole."
+      }
+    },
+    {
+      "id": "D044",
+      "name": "El Comercial de Medianoche",
+      "region": "Nacional",
+      "category": "Cabaret",
+      "kind": "vote",
+      "pile": "deck",
+      "copies": 1,
+      "icon": "🎤",
+      "color": "#906322",
+      "description": "Reto ficticio opcional. Si la mayoría de votos válidos aprueba, +4 fama; si no, +1 fama. Puedes pasar y ganar +1 chisme.",
+      "flavor": "Anuncia un abanico milagroso que espanta puros pretendientes insoportables.",
+      "effect": {
+        "prompt": "Anuncia un abanico milagroso que espanta puros pretendientes insoportables."
+      }
+    },
+    {
+      "id": "D045",
+      "name": "El Vocalista sin Audio",
+      "region": "Nacional",
+      "category": "Cabaret",
+      "kind": "vote",
+      "pile": "deck",
+      "copies": 1,
+      "icon": "🎤",
+      "color": "#906322",
+      "description": "Reto ficticio opcional. Si la mayoría de votos válidos aprueba, +4 fama; si no, +1 fama. Puedes pasar y ganar +1 chisme.",
+      "flavor": "Haz una presentación dramática de una canción INVENTADA, sin música ni letra ajena.",
+      "effect": {
+        "prompt": "Haz una presentación dramática de una canción INVENTADA, sin música ni letra ajena."
+      }
+    },
+    {
+      "id": "D046",
+      "name": "La Piñata del Ego",
+      "region": "Nacional",
+      "category": "Cabaret",
+      "kind": "vote",
+      "pile": "deck",
+      "copies": 1,
+      "icon": "🎤",
+      "color": "#906322",
+      "description": "Reto ficticio opcional. Si la mayoría de votos válidos aprueba, +4 fama; si no, +1 fama. Puedes pasar y ganar +1 chisme.",
+      "flavor": "Inventa tres títulos honoríficos ridículos para tu personaje.",
+      "effect": {
+        "prompt": "Inventa tres títulos honoríficos ridículos para tu personaje."
+      }
+    },
+    {
+      "id": "D047",
+      "name": "La Dramática de la Boda",
+      "region": "Nacional",
+      "category": "Cabaret",
+      "kind": "vote",
+      "pile": "deck",
+      "copies": 1,
+      "icon": "🎤",
+      "color": "#906322",
+      "description": "Reto ficticio opcional. Si la mayoría de votos válidos aprueba, +4 fama; si no, +1 fama. Puedes pasar y ganar +1 chisme.",
+      "flavor": "Da un discurso de cinco segundos porque te dejaron a ti y a tu cuerno plantados.",
+      "effect": {
+        "prompt": "Da un discurso de cinco segundos porque te dejaron a ti y a tu cuerno plantados."
+      }
+    },
+    {
+      "id": "D048",
+      "name": "La Curaduría del Desmadre",
+      "region": "Nacional",
+      "category": "Cabaret",
+      "kind": "vote",
+      "pile": "deck",
+      "copies": 1,
+      "icon": "🎤",
+      "color": "#906322",
+      "description": "Reto ficticio opcional. Si la mayoría de votos válidos aprueba, +4 fama; si no, +1 fama. Puedes pasar y ganar +1 chisme.",
+      "flavor": "Propón un nombre de museo y una obra de arte camp totalmente inventados.",
+      "effect": {
+        "prompt": "Propón un nombre de museo y una obra de arte camp totalmente inventados."
+      }
+    },
+    {
+      "id": "D049",
+      "name": "El Zumbido del Messenger",
+      "region": "Retro",
+      "category": "Archivo digital",
+      "kind": "retro",
+      "pile": "deck",
+      "copies": 1,
+      "icon": "📟",
+      "color": "#385f98",
+      "description": "+2 fama, +2 chisme, roba 1 carta.",
+      "flavor": "Cinco zumbidos y ni te contestó.",
+      "effect": {
+        "fame": 2,
+        "chisme": 2,
+        "draw": 1
+      }
+    },
+    {
+      "id": "D050",
+      "name": "Firma y Te Firmo",
+      "region": "Retro",
+      "category": "Archivo digital",
+      "kind": "retro",
+      "pile": "deck",
+      "copies": 1,
+      "icon": "📟",
+      "color": "#385f98",
+      "description": "+1 fama, +3 chisme, roba 2 cartas.",
+      "flavor": "El intercambio de firmas era diplomacia digital.",
+      "effect": {
+        "fame": 1,
+        "chisme": 3,
+        "draw": 2
+      }
+    },
+    {
+      "id": "D051",
+      "name": "La Foto del Fleco en Metroflog",
+      "region": "Retro",
+      "category": "Archivo digital",
+      "kind": "retro",
+      "pile": "deck",
+      "copies": 1,
+      "icon": "📟",
+      "color": "#385f98",
+      "description": "+2 fama, +2 chisme, roba 1 carta.",
+      "flavor": "El efecto negro y blanco no arregló la decisión.",
+      "effect": {
+        "fame": 2,
+        "chisme": 2,
+        "draw": 1
+      }
+    },
+    {
+      "id": "D052",
+      "name": "El Estado de MSN Bien Ardido",
+      "region": "Retro",
+      "category": "Archivo digital",
+      "kind": "retro",
+      "pile": "deck",
+      "copies": 1,
+      "icon": "📟",
+      "color": "#385f98",
+      "description": "+2 fama, +3 chisme.",
+      "flavor": "Indirectas en colores que nadie pidió.",
+      "effect": {
+        "fame": 2,
+        "chisme": 3,
+        "draw": 0
+      }
+    },
+    {
+      "id": "D053",
+      "name": "La Quién Vio Mi Perfil",
+      "region": "Retro",
+      "category": "Archivo digital",
+      "kind": "retro",
+      "pile": "deck",
+      "copies": 1,
+      "icon": "📟",
+      "color": "#385f98",
+      "description": "+1 fama, +3 chisme, roba 2 cartas.",
+      "flavor": "La curiosidad se quedó en modo invisible.",
+      "effect": {
+        "fame": 1,
+        "chisme": 3,
+        "draw": 2
+      }
+    },
+    {
+      "id": "D054",
+      "name": "La Captura del Chat de Facebook",
+      "region": "Digital",
+      "category": "Archivo digital",
+      "kind": "retro",
+      "pile": "deck",
+      "copies": 1,
+      "icon": "📟",
+      "color": "#385f98",
+      "description": "+2 fama, +2 chisme, roba 1 carta.",
+      "flavor": "En el universo ficticio todo queda registrado.",
+      "effect": {
+        "fame": 2,
+        "chisme": 2,
+        "draw": 1
+      }
+    },
+    {
+      "id": "D055",
+      "name": "La Cadena de la Tía",
+      "region": "Retro",
+      "category": "Archivo digital",
+      "kind": "retro",
+      "pile": "deck",
+      "copies": 1,
+      "icon": "📟",
+      "color": "#385f98",
+      "description": "+2 fama, +3 chisme.",
+      "flavor": "Reenvía el chisme imaginario a tres unicornios.",
+      "effect": {
+        "fame": 2,
+        "chisme": 3,
+        "draw": 0
+      }
+    },
+    {
+      "id": "D056",
+      "name": "El Flogger del Ciber",
+      "region": "Retro",
+      "category": "Archivo digital",
+      "kind": "retro",
+      "pile": "deck",
+      "copies": 1,
+      "icon": "📟",
+      "color": "#385f98",
+      "description": "+1 fama, +3 chisme, roba 2 cartas.",
+      "flavor": "Diez pesitos para una foto y dos horas de drama.",
+      "effect": {
+        "fame": 1,
+        "chisme": 3,
+        "draw": 2
+      }
+    },
+    {
+      "id": "D057",
+      "name": "La Fan de 140 Caracteres",
+      "region": "Digital",
+      "category": "Archivo digital",
+      "kind": "retro",
+      "pile": "deck",
+      "copies": 1,
+      "icon": "📟",
+      "color": "#385f98",
+      "description": "+2 fama, +2 chisme, roba 1 carta.",
+      "flavor": "Tu indirecta fue una tesis con emoticones.",
+      "effect": {
+        "fame": 2,
+        "chisme": 2,
+        "draw": 1
+      }
+    },
+    {
+      "id": "D058",
+      "name": "El Perfil de la Fama Ficticia",
+      "region": "Digital",
+      "category": "Archivo digital",
+      "kind": "retro",
+      "pile": "deck",
+      "copies": 1,
+      "icon": "📟",
+      "color": "#385f98",
+      "description": "+2 fama, +3 chisme.",
+      "flavor": "En el TL todos tienen un alias y una telenovela.",
+      "effect": {
+        "fame": 2,
+        "chisme": 3,
+        "draw": 0
+      }
+    },
+    {
+      "id": "D059",
+      "name": "La Bio de Cinco Banderitas",
+      "region": "Digital",
+      "category": "Archivo digital",
+      "kind": "retro",
+      "pile": "deck",
+      "copies": 1,
+      "icon": "📟",
+      "color": "#385f98",
+      "description": "+2 fama, +2 chisme, roba 1 carta.",
+      "flavor": "La presentación tiene más símbolos que el mapa.",
+      "effect": {
+        "fame": 2,
+        "chisme": 2,
+        "draw": 1
+      }
+    },
+    {
+      "id": "D060",
+      "name": "El Video Vertical sin Contexto",
+      "region": "Digital",
+      "category": "Archivo digital",
+      "kind": "retro",
+      "pile": "deck",
+      "copies": 1,
+      "icon": "📟",
+      "color": "#385f98",
+      "description": "+1 fama, +3 chisme, roba 2 cartas.",
+      "flavor": "Dura quince segundos; el debate, tres días.",
+      "effect": {
+        "fame": 1,
+        "chisme": 3,
+        "draw": 2
+      }
+    },
+    {
+      "id": "D061",
+      "name": "La Noche en el Cerro",
+      "region": "Bajío",
+      "category": "Desmadre",
+      "kind": "chaos",
+      "pile": "deck",
+      "copies": 1,
+      "icon": "⚡",
+      "color": "#57428e",
+      "description": "Todos +2 chisme. Tú +1 fama.",
+      "flavor": "GPS descompuesto, amistad intacta.",
+      "effect": {
+        "event": "allChisme",
+        "amount": 2
+      }
+    },
+    {
+      "id": "D062",
+      "name": "Se Cayó la Peluca en la Pista",
+      "region": "Nacional",
+      "category": "Desmadre",
+      "kind": "chaos",
+      "pile": "deck",
+      "copies": 1,
+      "icon": "⚡",
+      "color": "#57428e",
+      "description": "El jugador con menos fama (desempate por orden) gana 3 fama. Tú +1 chisme.",
+      "flavor": "Pero no se cayó el espectáculo.",
+      "effect": {
+        "event": "comeback",
+        "amount": 3
+      }
+    },
+    {
+      "id": "D063",
+      "name": "El Tupper del After",
+      "region": "Nacional",
+      "category": "Desmadre",
+      "kind": "chaos",
+      "pile": "deck",
+      "copies": 1,
+      "icon": "⚡",
+      "color": "#57428e",
+      "description": "Todos los jugadores +1 fama. Tú +2 chisme.",
+      "flavor": "Reparte botana y vuelve a conspirar.",
+      "effect": {
+        "event": "giftAll",
+        "amount": 1
+      }
+    },
+    {
+      "id": "D064",
+      "name": "La Marcha de las Casas",
+      "region": "Nacional",
+      "category": "Desmadre",
+      "kind": "chaos",
+      "pile": "deck",
+      "copies": 1,
+      "icon": "⚡",
+      "color": "#57428e",
+      "description": "Todos +2 chisme. Tú +1 fama.",
+      "flavor": "Cada unicornio trae un brillo distinto.",
+      "effect": {
+        "event": "allChisme",
+        "amount": 2
+      }
+    },
+    {
+      "id": "D065",
+      "name": "El Carnaval del Malecón",
+      "region": "Veracruz",
+      "category": "Desmadre",
+      "kind": "chaos",
+      "pile": "deck",
+      "copies": 1,
+      "icon": "⚡",
+      "color": "#57428e",
+      "description": "Todos los jugadores +1 fama. Tú +2 chisme.",
+      "flavor": "La música se imagina; el escándalo se queda.",
+      "effect": {
+        "event": "giftAll",
+        "amount": 1
+      }
+    },
+    {
+      "id": "D066",
+      "name": "La Quincena en Tijuana",
+      "region": "Baja California",
+      "category": "Desmadre",
+      "kind": "chaos",
+      "pile": "deck",
+      "copies": 1,
+      "icon": "⚡",
+      "color": "#57428e",
+      "description": "Intercambia tus fichas de chisme con quien tenga más (sin contarte) y gana +1 fama.",
+      "flavor": "La cartera suspiró antes que el cuerno.",
+      "effect": {
+        "event": "swapChisme",
+        "amount": 0
+      }
+    },
+    {
+      "id": "D067",
+      "name": "El Brunch de las Comadres",
+      "region": "Nacional",
+      "category": "Desmadre",
+      "kind": "chaos",
+      "pile": "deck",
+      "copies": 1,
+      "icon": "⚡",
+      "color": "#57428e",
+      "description": "El jugador con menos fama (desempate por orden) gana 3 fama. Tú +1 chisme.",
+      "flavor": "Quien perdió anoche se recupera hoy.",
+      "effect": {
+        "event": "comeback",
+        "amount": 3
+      }
+    },
+    {
+      "id": "D068",
+      "name": "Cambio de Zapato en la Pista",
+      "region": "Nacional",
+      "category": "Desmadre",
+      "kind": "chaos",
+      "pile": "deck",
+      "copies": 1,
+      "icon": "⚡",
+      "color": "#57428e",
+      "description": "Intercambia tus fichas de chisme con quien tenga más (sin contarte) y gana +1 fama.",
+      "flavor": "Un desastre de vestuario, cero tragedia.",
+      "effect": {
+        "event": "swapChisme",
+        "amount": 0
+      }
+    },
+    {
+      "id": "D069",
+      "name": "La Cena de las Dragas",
+      "region": "Nacional",
+      "category": "Desmadre",
+      "kind": "chaos",
+      "pile": "deck",
+      "copies": 1,
+      "icon": "⚡",
+      "color": "#57428e",
+      "description": "Todos +2 chisme. Tú +1 fama.",
+      "flavor": "Una mesa compartida, ocho versiones del chisme.",
+      "effect": {
+        "event": "allChisme",
+        "amount": 2
+      }
+    },
+    {
+      "id": "D070",
+      "name": "La Unicornea del Poppers",
+      "region": "Nacional",
+      "category": "Desmadre",
+      "kind": "chaos",
+      "pile": "deck",
+      "copies": 1,
+      "icon": "⚡",
+      "color": "#57428e",
+      "description": "El jugador con menos fama (desempate por orden) gana 2 fama. Tú +1 chisme.",
+      "flavor": "El frasquito es utilería de una caricatura, no un reto real.",
+      "effect": {
+        "event": "comeback",
+        "amount": 2
+      }
+    },
+    {
+      "id": "D071",
+      "name": "La Cruzada del Glitter",
+      "region": "México",
+      "category": "Desmadre",
+      "kind": "chaos",
+      "pile": "deck",
+      "copies": 1,
+      "icon": "⚡",
+      "color": "#57428e",
+      "description": "Todos los jugadores +1 fama. Tú +2 chisme.",
+      "flavor": "No hay estado al que no le llegue la brillantina.",
+      "effect": {
+        "event": "giftAll",
+        "amount": 1
+      }
+    },
+    {
+      "id": "D072",
+      "name": "¡A la Verga, Qué Noche!",
+      "region": "Nacional",
+      "category": "Desmadre",
+      "kind": "chaos",
+      "pile": "deck",
+      "copies": 1,
+      "icon": "⚡",
+      "color": "#57428e",
+      "description": "El jugador con menos fama (desempate por orden) gana 3 fama. Tú +1 chisme.",
+      "flavor": "Coronación improvisada, dignidad negociable.",
+      "effect": {
+        "event": "comeback",
+        "amount": 3
+      }
+    }
+  ]
+}

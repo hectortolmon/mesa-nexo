@@ -1,0 +1,258 @@
+[
+  {
+    "id": "P01",
+    "state": "Aguascalientes",
+    "name": "Pabellón del Encaje",
+    "rule": "welcome",
+    "description": "Al comenzar esta ronda, todos ganan 1 chisme.",
+    "fictional": true
+  },
+  {
+    "id": "P02",
+    "state": "Baja California",
+    "name": "Pasarela de la Frontera",
+    "rule": "spotlight",
+    "description": "Cada carta nueva de tipo Escenario (también After) otorga 1 fama adicional.",
+    "fictional": true
+  },
+  {
+    "id": "P03",
+    "state": "Baja California Sur",
+    "name": "Malecón Estelar",
+    "rule": "match",
+    "description": "Si aceptan un match, ambas partes ganan también 1 chisme.",
+    "fictional": true
+  },
+  {
+    "id": "P04",
+    "state": "Campeche",
+    "name": "Baluarte de Brillo",
+    "rule": "shield",
+    "description": "Defenderse de una leída nueva cuesta solo 1 chisme.",
+    "fictional": true
+  },
+  {
+    "id": "P05",
+    "state": "Chiapas",
+    "name": "Cabaret del Café",
+    "rule": "cabaret",
+    "description": "Un reto de cabaret aprobado otorga 1 fama adicional.",
+    "fictional": true
+  },
+  {
+    "id": "P06",
+    "state": "Chihuahua",
+    "name": "Tacón en el Desierto",
+    "rule": "retro",
+    "description": "Al jugar una carta de tipo Archivo digital (también After), roba una carta adicional.",
+    "fictional": true
+  },
+  {
+    "id": "P07",
+    "state": "Ciudad de México",
+    "name": "Foro del Desmadre Capitalino",
+    "rule": "comeback",
+    "description": "Al comenzar la ronda, quien tiene menos fama gana 1 fama (desempate por orden).",
+    "fictional": true
+  },
+  {
+    "id": "P08",
+    "state": "Coahuila",
+    "name": "Club del Sarape de Lentejuelas",
+    "rule": "after",
+    "description": "Cada carta nueva de tipo Desmadre (también After) que juegues te da 1 chisme adicional.",
+    "fictional": true
+  },
+  {
+    "id": "P09",
+    "state": "Colima",
+    "name": "Salón del Volcán",
+    "rule": "spotlight",
+    "description": "Cada carta nueva de tipo Escenario (también After) otorga 1 fama adicional.",
+    "fictional": true
+  },
+  {
+    "id": "P10",
+    "state": "Durango",
+    "name": "Set de la Vaquera Cósmica",
+    "rule": "match",
+    "description": "Si aceptan un match, ambas partes ganan también 1 chisme.",
+    "fictional": true
+  },
+  {
+    "id": "P11",
+    "state": "Estado de México",
+    "name": "Pista de la Comadre Metropolitana",
+    "rule": "shield",
+    "description": "Defenderse de una leída nueva cuesta solo 1 chisme.",
+    "fictional": true
+  },
+  {
+    "id": "P12",
+    "state": "Guanajuato",
+    "name": "Callejón de las Comadres",
+    "rule": "cabaret",
+    "description": "Un reto de cabaret aprobado otorga 1 fama adicional.",
+    "fictional": true
+  },
+  {
+    "id": "P13",
+    "state": "Guerrero",
+    "name": "Bahía de las Divas",
+    "rule": "retro",
+    "description": "Al jugar una carta de tipo Archivo digital (también After), roba una carta adicional.",
+    "fictional": true
+  },
+  {
+    "id": "P14",
+    "state": "Hidalgo",
+    "name": "Pista del Pastelito de Gala",
+    "rule": "welcome",
+    "description": "Al comenzar esta ronda, todos ganan 1 chisme.",
+    "fictional": true
+  },
+  {
+    "id": "P15",
+    "state": "Jalisco",
+    "name": "Salón de la Madrina de Occidente",
+    "rule": "after",
+    "description": "Cada carta nueva de tipo Desmadre (también After) que juegues te da 1 chisme adicional.",
+    "fictional": true
+  },
+  {
+    "id": "P16",
+    "state": "Michoacán",
+    "name": "Foro de la Mariposa",
+    "rule": "comeback",
+    "description": "Al comenzar la ronda, quien tiene menos fama gana 1 fama (desempate por orden).",
+    "fictional": true
+  },
+  {
+    "id": "P17",
+    "state": "Morelos",
+    "name": "Jardín de las Reinas",
+    "rule": "match",
+    "description": "Si aceptan un match, ambas partes ganan también 1 chisme.",
+    "fictional": true
+  },
+  {
+    "id": "P18",
+    "state": "Nayarit",
+    "name": "Costa de la Lentejuela",
+    "rule": "spotlight",
+    "description": "Cada carta nueva de tipo Escenario (también After) otorga 1 fama adicional.",
+    "fictional": true
+  },
+  {
+    "id": "P19",
+    "state": "Nuevo León",
+    "name": "Asador del Glamour",
+    "rule": "shield",
+    "description": "Defenderse de una leída nueva cuesta solo 1 chisme.",
+    "fictional": true
+  },
+  {
+    "id": "P20",
+    "state": "Oaxaca",
+    "name": "Teatro de los Colores",
+    "rule": "cabaret",
+    "description": "Un reto de cabaret aprobado otorga 1 fama adicional.",
+    "fictional": true
+  },
+  {
+    "id": "P21",
+    "state": "Puebla",
+    "name": "Galería de la Talavera",
+    "rule": "welcome",
+    "description": "Al comenzar esta ronda, todos ganan 1 chisme.",
+    "fictional": true
+  },
+  {
+    "id": "P22",
+    "state": "Querétaro",
+    "name": "Arcos de Neón",
+    "rule": "retro",
+    "description": "Al jugar una carta de tipo Archivo digital (también After), roba una carta adicional.",
+    "fictional": true
+  },
+  {
+    "id": "P23",
+    "state": "Quintana Roo",
+    "name": "Cenote de las Estrellas",
+    "rule": "comeback",
+    "description": "Al comenzar la ronda, quien tiene menos fama gana 1 fama (desempate por orden).",
+    "fictional": true
+  },
+  {
+    "id": "P24",
+    "state": "San Luis Potosí",
+    "name": "Pista de las Huastecas de Fantasía",
+    "rule": "after",
+    "description": "Cada carta nueva de tipo Desmadre (también After) que juegues te da 1 chisme adicional.",
+    "fictional": true
+  },
+  {
+    "id": "P25",
+    "state": "Sinaloa",
+    "name": "Salón de la Estrella del Pacífico",
+    "rule": "spotlight",
+    "description": "Cada carta nueva de tipo Escenario (también After) otorga 1 fama adicional.",
+    "fictional": true
+  },
+  {
+    "id": "P26",
+    "state": "Sonora",
+    "name": "Pista del Sol y el Glitter",
+    "rule": "match",
+    "description": "Si aceptan un match, ambas partes ganan también 1 chisme.",
+    "fictional": true
+  },
+  {
+    "id": "P27",
+    "state": "Tabasco",
+    "name": "Cabaret de la Lluvia",
+    "rule": "shield",
+    "description": "Defenderse de una leída nueva cuesta solo 1 chisme.",
+    "fictional": true
+  },
+  {
+    "id": "P28",
+    "state": "Tamaulipas",
+    "name": "Foro de la Franja de Brillo",
+    "rule": "retro",
+    "description": "Al jugar una carta de tipo Archivo digital (también After), roba una carta adicional.",
+    "fictional": true
+  },
+  {
+    "id": "P29",
+    "state": "Tlaxcala",
+    "name": "Pasarela de la Luciérnaga",
+    "rule": "cabaret",
+    "description": "Un reto de cabaret aprobado otorga 1 fama adicional.",
+    "fictional": true
+  },
+  {
+    "id": "P30",
+    "state": "Veracruz",
+    "name": "Malecón de los Abanicos",
+    "rule": "after",
+    "description": "Cada carta nueva de tipo Desmadre (también After) que juegues te da 1 chisme adicional.",
+    "fictional": true
+  },
+  {
+    "id": "P31",
+    "state": "Yucatán",
+    "name": "Palacio del Henequén Cósmico",
+    "rule": "comeback",
+    "description": "Al comenzar la ronda, quien tiene menos fama gana 1 fama (desempate por orden).",
+    "fictional": true
+  },
+  {
+    "id": "P32",
+    "state": "Zacatecas",
+    "name": "Mina de Diamantina",
+    "rule": "welcome",
+    "description": "Al comenzar esta ronda, todos ganan 1 chisme.",
+    "fictional": true
+  }
+]
