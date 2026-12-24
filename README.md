@@ -1,4 +1,11 @@
-# Mesa Nexo — v0.6 · Jotacornia + Lotería Jotera
+# Mesa Nexo — v0.7 · Lotería Jotera en vivo
+
+## Jugar en vivo
+
+**[Lotería Jotera en vivo](https://mesa-nexo-fiesta-jotera.strollingtrillium3.chatgpt.site/)** — alojamiento alternativo con servidor y salas por QR. 2–8 jugadores, 1–4 tablas por persona, mazo combinado de 162 cartas, seis patrones y cantado manual o automático. Cada invitado confirma y recibe tablas distintas; el servidor determina empates. No requiere cuentas, usa apodos y un código por sala. Las salas caducan tras seis horas sin actividad; limpieza al crear nuevas salas. El portal estático y los juegos locales se conservan. La aplicación está pensada para fiestas privadas entre amigos, no servicio masivo.
+
+El nuevo motor y el mazo se conservan en `live-site/`. La publicación se administra en el alojamiento alternativo. Las 162 cartas usan dieciséis motivos gráficos originales provisionales; las ilustraciones individuales aún son una mejora pendiente.
+
 
 Mesa virtual genérica para 2–8 amigos. Código original y mazo abstracto de demostración y dos juegos mexicanos originales, sin cartas comerciales, reglas específicas de terceros ni material extraído de archivos de juegos.
 

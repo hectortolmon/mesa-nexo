@@ -1,0 +1,1460 @@
+[
+  {
+    "id": "L001",
+    "name": "La Jota de la Cuadra",
+    "icon": "🌈",
+    "pregon": "La banqueta es su pasarela y la colonia su jurado.",
+    "edition": "Clásica",
+    "category": "Clásica",
+    "art": 0
+  },
+  {
+    "id": "L002",
+    "name": "El Heterocurioso",
+    "icon": "🕶️",
+    "pregon": "Nomás está viendo, comadre; lleva años haciendo investigación de campo.",
+    "edition": "Clásica",
+    "category": "Clásica",
+    "art": 4
+  },
+  {
+    "id": "L003",
+    "name": "La Pasiva en Negación",
+    "icon": "💼",
+    "pregon": "Dice que es versátil, pero la agenda trae otros planes.",
+    "edition": "Clásica",
+    "category": "Clásica",
+    "art": 4
+  },
+  {
+    "id": "L004",
+    "name": "El Versátil del Antro",
+    "icon": "🔄",
+    "pregon": "Cambia de actitud según el DJ y según quién le sonría.",
+    "edition": "Clásica",
+    "category": "Clásica",
+    "art": 1
+  },
+  {
+    "id": "L005",
+    "name": "La Tía del Ambiente",
+    "icon": "🫂",
+    "pregon": "Conoce tres generaciones de jotitas y todos sus exnovios.",
+    "edition": "Clásica",
+    "category": "Clásica",
+    "art": 10
+  },
+  {
+    "id": "L006",
+    "name": "El Abanico Venenoso",
+    "icon": "🪭",
+    "pregon": "Ábrelo despacito, que el chisme viene caliente.",
+    "edition": "Clásica",
+    "category": "Clásica",
+    "art": 8
+  },
+  {
+    "id": "L007",
+    "name": "La Peluca Criminal",
+    "icon": "💇",
+    "pregon": "Se levantó con el viento y reveló toda la verdad.",
+    "edition": "Clásica",
+    "category": "Clásica",
+    "art": 6
+  },
+  {
+    "id": "L008",
+    "name": "La Manolo Blahnik del Tianguis",
+    "icon": "👠",
+    "pregon": "De doce pesos el tacón, de doce millones la actitud.",
+    "edition": "Clásica",
+    "category": "Clásica",
+    "art": 6
+  },
+  {
+    "id": "L009",
+    "name": "La Más Producida",
+    "icon": "✨",
+    "pregon": "Llegó al Oxxo como quien acaba de salir de una final.",
+    "edition": "Clásica",
+    "category": "Clásica",
+    "art": 0
+  },
+  {
+    "id": "L010",
+    "name": "El Beso de Labial",
+    "icon": "💄",
+    "pregon": "La noche terminó, la evidencia no se quiere borrar.",
+    "edition": "Clásica",
+    "category": "Clásica",
+    "art": 11
+  },
+  {
+    "id": "L011",
+    "name": "La Besucona del Baño",
+    "icon": "🪞",
+    "pregon": "Fue a retocarse el labial y salió con nuevo crush.",
+    "edition": "Clásica",
+    "category": "Clásica",
+    "art": 9
+  },
+  {
+    "id": "L012",
+    "name": "El Oso de la Terraza",
+    "icon": "🐻",
+    "pregon": "Abrazo de oso y mirada de quien sabe lo que quiere.",
+    "edition": "Clásica",
+    "category": "Clásica",
+    "art": 2
+  },
+  {
+    "id": "L013",
+    "name": "El Gymbro de la Selfie",
+    "icon": "🏋️",
+    "pregon": "Una sentadilla, seis fotos y ninguna sin luz perfecta.",
+    "edition": "Clásica",
+    "category": "Clásica",
+    "art": 3
+  },
+  {
+    "id": "L014",
+    "name": "La Discreta del Perfil",
+    "icon": "👤",
+    "pregon": "Sin foto de cara, con ubicación de precisión militar.",
+    "edition": "Clásica",
+    "category": "Clásica",
+    "art": 4
+  },
+  {
+    "id": "L015",
+    "name": "La Cuadrícula del Pecado",
+    "icon": "📱",
+    "pregon": "Abrió la aplicación por curiosidad y perdió media tarde.",
+    "edition": "Clásica",
+    "category": "Clásica",
+    "art": 4
+  },
+  {
+    "id": "L016",
+    "name": "El Tap de la Esperanza",
+    "icon": "👆",
+    "pregon": "Un dedito en la pantalla y ella ya planeó la boda.",
+    "edition": "Clásica",
+    "category": "Clásica",
+    "art": 4
+  },
+  {
+    "id": "L017",
+    "name": "El Liguedoscientosmetros",
+    "icon": "📍",
+    "pregon": "Tan cerca que la comadre ya se arregló las pestañas.",
+    "edition": "Clásica",
+    "category": "Clásica",
+    "art": 4
+  },
+  {
+    "id": "L018",
+    "name": "El Último Visto",
+    "icon": "👀",
+    "pregon": "Si el silencio fuera una corona, ya sería la reina.",
+    "edition": "Clásica",
+    "category": "Clásica",
+    "art": 4
+  },
+  {
+    "id": "L019",
+    "name": "La Foto sin Contexto",
+    "icon": "📸",
+    "pregon": "Mandó la imagen al grupo equivocado; ahora vive en otro chat.",
+    "edition": "Clásica",
+    "category": "Clásica",
+    "art": 4
+  },
+  {
+    "id": "L020",
+    "name": "El Audio Eterno",
+    "icon": "🎙️",
+    "pregon": "Dijo que era rapidísimo y se aventó un podcast.",
+    "edition": "Clásica",
+    "category": "Clásica",
+    "art": 10
+  },
+  {
+    "id": "L021",
+    "name": "La Lista de las Íntimas",
+    "icon": "🟢",
+    "pregon": "En close friends entran pocas; todas quieren el chisme.",
+    "edition": "Clásica",
+    "category": "Clásica",
+    "art": 10
+  },
+  {
+    "id": "L022",
+    "name": "La Captura del Delito",
+    "icon": "🧾",
+    "pregon": "Borró el mensaje, pero la comadre guardó el expediente.",
+    "edition": "Clásica",
+    "category": "Clásica",
+    "art": 4
+  },
+  {
+    "id": "L023",
+    "name": "El Casi Algo",
+    "icon": "💔",
+    "pregon": "No fueron novios, pero la ruptura duró dos temporadas.",
+    "edition": "Clásica",
+    "category": "Clásica",
+    "art": 11
+  },
+  {
+    "id": "L024",
+    "name": "La Amiga del Ex",
+    "icon": "🔁",
+    "pregon": "Desayunó con el ex y pidió actualización del drama.",
+    "edition": "Clásica",
+    "category": "Clásica",
+    "art": 10
+  },
+  {
+    "id": "L025",
+    "name": "La Plantada de la Noche",
+    "icon": "👻",
+    "pregon": "Se puso perfume caro para acabar cenando sola.",
+    "edition": "Clásica",
+    "category": "Clásica",
+    "art": 5
+  },
+  {
+    "id": "L026",
+    "name": "La Bandera Roja",
+    "icon": "🚩",
+    "pregon": "Le dijeron peligro y ella entendió decoración.",
+    "edition": "Clásica",
+    "category": "Clásica",
+    "art": 11
+  },
+  {
+    "id": "L027",
+    "name": "El Corazón de Telenovela",
+    "icon": "💘",
+    "pregon": "Tres mensajes y ya pidió una canción para la boda.",
+    "edition": "Clásica",
+    "category": "Clásica",
+    "art": 11
+  },
+  {
+    "id": "L028",
+    "name": "El Condón de la Comadre",
+    "icon": "🛡️",
+    "pregon": "Más vale traerlo y no usarlo que armar una novela.",
+    "edition": "Clásica",
+    "category": "Clásica",
+    "art": 11
+  },
+  {
+    "id": "L029",
+    "name": "El Lubri del Bolso",
+    "icon": "💧",
+    "pregon": "En el neceser de la diva nunca faltan los esenciales.",
+    "edition": "Clásica",
+    "category": "Clásica",
+    "art": 2
+  },
+  {
+    "id": "L030",
+    "name": "El Frasquito Misterioso",
+    "icon": "🫙",
+    "pregon": "Lo dejó en la mesa y todas levantaron la ceja.",
+    "edition": "Clásica",
+    "category": "Clásica",
+    "art": 5
+  },
+  {
+    "id": "L031",
+    "name": "El Arnés de Domingo",
+    "icon": "🖤",
+    "pregon": "No había dress code, pero llegó a dar cátedra.",
+    "edition": "Clásica",
+    "category": "Clásica",
+    "art": 2
+  },
+  {
+    "id": "L032",
+    "name": "La Tanga de la Suerte",
+    "icon": "🎀",
+    "pregon": "No ganó la rifa, pero levantó más miradas que premios.",
+    "edition": "Clásica",
+    "category": "Clásica",
+    "art": 2
+  },
+  {
+    "id": "L033",
+    "name": "El Jacuzzi del Mitote",
+    "icon": "🫧",
+    "pregon": "Entraron a descansar y salieron con siete versiones.",
+    "edition": "Clásica",
+    "category": "Clásica",
+    "art": 9
+  },
+  {
+    "id": "L034",
+    "name": "La Marcha de las Madres",
+    "icon": "🏳️‍🌈",
+    "pregon": "Con tacón, bandera y alegría, la calle es de todas.",
+    "edition": "Clásica",
+    "category": "Clásica",
+    "art": 8
+  },
+  {
+    "id": "L035",
+    "name": "La Familia Elegida",
+    "icon": "🏡",
+    "pregon": "No comparten apellido, pero sí la llave y el corazón.",
+    "edition": "Clásica",
+    "category": "Clásica",
+    "art": 9
+  },
+  {
+    "id": "L036",
+    "name": "La Calle de los Chismes",
+    "icon": "🌃",
+    "pregon": "Camina dos cuadras y te enteras de tres temporadas.",
+    "edition": "Clásica",
+    "category": "Clásica",
+    "art": 10
+  },
+  {
+    "id": "L037",
+    "name": "El Vaquero de la Noche",
+    "icon": "🤠",
+    "pregon": "Botón desabrochado, sombrero bien puesto y sonrisita peligrosa.",
+    "edition": "Clásica",
+    "category": "Clásica",
+    "art": 1
+  },
+  {
+    "id": "L038",
+    "name": "La Sirena de Mantamar",
+    "icon": "🏖️",
+    "pregon": "Del mar salió brillando; la alberca quedó en shock.",
+    "edition": "Clásica",
+    "category": "Clásica",
+    "art": 9
+  },
+  {
+    "id": "L039",
+    "name": "La Bugambilia de Barrio",
+    "icon": "🌺",
+    "pregon": "Le llovieron flores y se fue más bella que cuando llegó.",
+    "edition": "Clásica",
+    "category": "Clásica",
+    "art": 12
+  },
+  {
+    "id": "L040",
+    "name": "El Taco del After",
+    "icon": "🌮",
+    "pregon": "A las seis de la mañana, la salsa es la verdadera estrella.",
+    "edition": "Clásica",
+    "category": "Clásica",
+    "art": 15
+  },
+  {
+    "id": "L041",
+    "name": "La Torta Ahogada del Crush",
+    "icon": "🥖",
+    "pregon": "Mucho chile, mucha actitud y ninguna servilleta.",
+    "edition": "Clásica",
+    "category": "Clásica",
+    "art": 15
+  },
+  {
+    "id": "L042",
+    "name": "El Electrolito de la Resucitada",
+    "icon": "🥤",
+    "pregon": "Despertó en sábado, revivió en domingo.",
+    "edition": "Clásica",
+    "category": "Clásica",
+    "art": 5
+  },
+  {
+    "id": "L043",
+    "name": "La Cumbia del Descontrol",
+    "icon": "🎶",
+    "pregon": "Juró que se iba temprano y se quedó a bailar otra.",
+    "edition": "Clásica",
+    "category": "Clásica",
+    "art": 7
+  },
+  {
+    "id": "L044",
+    "name": "La Que Puede, Puede",
+    "icon": "🪩",
+    "pregon": "Llegó sin pedir permiso y se quedó con el escenario.",
+    "edition": "Clásica",
+    "category": "Clásica",
+    "art": 0
+  },
+  {
+    "id": "L045",
+    "name": "La Pulsera VIP",
+    "icon": "🎟️",
+    "pregon": "La dejaron pasar por divina; el resto que haga fila.",
+    "edition": "Clásica",
+    "category": "Clásica",
+    "art": 5
+  },
+  {
+    "id": "L046",
+    "name": "La Perdida del After",
+    "icon": "🌙",
+    "pregon": "Llegó cuando estaban trapeando y preguntó dónde era el after.",
+    "edition": "Clásica",
+    "category": "Clásica",
+    "art": 7
+  },
+  {
+    "id": "L047",
+    "name": "La Venenosa de la Leída",
+    "icon": "📚",
+    "pregon": "La miró de arriba abajo y le recitó el expediente.",
+    "edition": "Clásica",
+    "category": "Clásica",
+    "art": 10
+  },
+  {
+    "id": "L048",
+    "name": "La Jueza de las Pestañas",
+    "icon": "⚖️",
+    "pregon": "No necesitó hablar, la ceja dio el veredicto.",
+    "edition": "Clásica",
+    "category": "Clásica",
+    "art": 14
+  },
+  {
+    "id": "L049",
+    "name": "La Coronada de la Noche",
+    "icon": "👑",
+    "pregon": "No necesitó jurado, se coronó ella solita.",
+    "edition": "Clásica",
+    "category": "Clásica",
+    "art": 14
+  },
+  {
+    "id": "L050",
+    "name": "La Reina del Cabaret",
+    "icon": "🎭",
+    "pregon": "Apagaron la luz y ella todavía brillaba.",
+    "edition": "Clásica",
+    "category": "Clásica",
+    "art": 0
+  },
+  {
+    "id": "L051",
+    "name": "La Comadre de la Veladora",
+    "icon": "🌟",
+    "pregon": "Por los amores imposibles, prende otra veladora rosa.",
+    "edition": "Clásica",
+    "category": "Clásica",
+    "art": 12
+  },
+  {
+    "id": "L052",
+    "name": "La Inventada",
+    "icon": "🏆",
+    "pregon": "Se siente influencer y todavía le da like su tía.",
+    "edition": "Clásica",
+    "category": "Clásica",
+    "art": 4
+  },
+  {
+    "id": "L053",
+    "name": "La Madre de Todas",
+    "icon": "💖",
+    "pregon": "No ocupa corona; las hijas saben quién manda.",
+    "edition": "Clásica",
+    "category": "Clásica",
+    "art": 14
+  },
+  {
+    "id": "L054",
+    "name": "La Que Juró No Tomar",
+    "icon": "🥂",
+    "pregon": "Dijo una sola copa y acabó siendo la última en salir.",
+    "edition": "Clásica",
+    "category": "Clásica",
+    "art": 5
+  },
+  {
+    "id": "L055",
+    "name": "La Jotita del Fleco",
+    "icon": "📟",
+    "pregon": "Con su fleco de lado y su estado ardido, firma mi Metroflog, no seas malparido.",
+    "edition": "Desmadre Nacional",
+    "category": "Internet retro",
+    "art": 0
+  },
+  {
+    "id": "L056",
+    "name": "El Zumbido",
+    "icon": "🔔",
+    "pregon": "Zumba que zumba la ventanita, contesta cabrón, no me dejes solita.",
+    "edition": "Desmadre Nacional",
+    "category": "Internet retro",
+    "art": 4
+  },
+  {
+    "id": "L057",
+    "name": "El Flog de la Diva",
+    "icon": "💾",
+    "pregon": "Con diez firmas y un corazón, se creyó reina de la conexión.",
+    "edition": "Desmadre Nacional",
+    "category": "Internet retro",
+    "art": 4
+  },
+  {
+    "id": "L058",
+    "name": "La Indirecta de MSN",
+    "icon": "💬",
+    "pregon": "Con letras de colores y mucho rencor, hasta el módem supo que acabó el amor.",
+    "edition": "Desmadre Nacional",
+    "category": "Internet retro",
+    "art": 4
+  },
+  {
+    "id": "L059",
+    "name": "La Comadre del Ciber",
+    "icon": "🖥️",
+    "pregon": "Con cinco pesos y mucho descaro, stalkeó al ex y le salió caro.",
+    "edition": "Desmadre Nacional",
+    "category": "Internet retro",
+    "art": 14
+  },
+  {
+    "id": "L060",
+    "name": "La Foto con Filtro Sepia",
+    "icon": "📷",
+    "pregon": "La cara en sepia, el ego en neón: veinte comentarios y ninguna razón.",
+    "edition": "Desmadre Nacional",
+    "category": "Internet retro",
+    "art": 4
+  },
+  {
+    "id": "L061",
+    "name": "El Machito del Tap",
+    "icon": "🕴️",
+    "pregon": "Muy buga de día, muy galán al dormir; tanto misterio y tanto por definir.",
+    "edition": "Desmadre Nacional",
+    "category": "Ligue",
+    "art": 4
+  },
+  {
+    "id": "L062",
+    "name": "El Chacal del Malecón",
+    "icon": "🌴",
+    "pregon": "Con su porte de galán y su cuerno de anuncio, me dejó en visto y pidió otro brunch.",
+    "edition": "Desmadre Nacional",
+    "category": "Ligue",
+    "art": 1
+  },
+  {
+    "id": "L063",
+    "name": "La Pasiva de Alto Mantenimiento",
+    "icon": "💅",
+    "pregon": "Ni calor ni esperas, ni mucho regateo; primero el aire, después el coqueteo.",
+    "edition": "Desmadre Nacional",
+    "category": "Ligue",
+    "art": 9
+  },
+  {
+    "id": "L064",
+    "name": "La Activa de Alto Pedestal",
+    "icon": "👢",
+    "pregon": "Con su tacón de aguja y su ego criminal, le faltó una cita y le sobró el pedestal.",
+    "edition": "Desmadre Nacional",
+    "category": "Ligue",
+    "art": 9
+  },
+  {
+    "id": "L065",
+    "name": "La Versátil del Semáforo",
+    "icon": "🚦",
+    "pregon": "Verde si quiere, rojo si no: sin consentimiento no se armó el show.",
+    "edition": "Desmadre Nacional",
+    "category": "Ligue",
+    "art": 9
+  },
+  {
+    "id": "L066",
+    "name": "El Hetero de los Sábados",
+    "icon": "🕶️",
+    "pregon": "De lunes a viernes, discreción y misterio; el sábado aparece con su mejor imperio.",
+    "edition": "Desmadre Nacional",
+    "category": "Ligue",
+    "art": 7
+  },
+  {
+    "id": "L067",
+    "name": "El “Tienes Lugar”",
+    "icon": "🏠",
+    "pregon": "Mucho fuego y poca logística; la ubicación era la parte artística.",
+    "edition": "Desmadre Nacional",
+    "category": "Ligue",
+    "art": 0
+  },
+  {
+    "id": "L068",
+    "name": "La Cita de Cuarenta Metros",
+    "icon": "📍",
+    "pregon": "Tan cerquita que se oye el rumor, y ni un hola te mandó el supuesto amor.",
+    "edition": "Desmadre Nacional",
+    "category": "Ligue",
+    "art": 4
+  },
+  {
+    "id": "L069",
+    "name": "El Match del After",
+    "icon": "💘",
+    "pregon": "Se juntaron dos cuernos y un solo patrón: mucho coqueteo, cero reservación.",
+    "edition": "Desmadre Nacional",
+    "category": "Ligue",
+    "art": 4
+  },
+  {
+    "id": "L070",
+    "name": "El Sextuitero de Fantasía",
+    "icon": "📱",
+    "pregon": "Su biografía era misterio total, puro doble sentido en su perfil virtual.",
+    "edition": "Desmadre Nacional",
+    "category": "Ligue",
+    "art": 4
+  },
+  {
+    "id": "L071",
+    "name": "La Cucharita de Lujo",
+    "icon": "🥄",
+    "pregon": "Pa’ tanto ego y tanta jotería, al final solo quería compañía.",
+    "edition": "Desmadre Nacional",
+    "category": "After",
+    "art": 9
+  },
+  {
+    "id": "L072",
+    "name": "El 69 del Bingo",
+    "icon": "🎲",
+    "pregon": "No es la carta que estás pensando, comadre; es un número que te anda tentando.",
+    "edition": "Desmadre Nacional",
+    "category": "After",
+    "art": 7
+  },
+  {
+    "id": "L073",
+    "name": "La Misionera del Glitter",
+    "icon": "✨",
+    "pregon": "Predica templanza y mucha virtud; se le pierde el sermón en el club.",
+    "edition": "Desmadre Nacional",
+    "category": "After",
+    "art": 9
+  },
+  {
+    "id": "L074",
+    "name": "El Cuerno de Medianoche",
+    "icon": "🦄",
+    "pregon": "Le brilló el cuerno y el celular, toda la noche quiso coquetear.",
+    "edition": "Desmadre Nacional",
+    "category": "After",
+    "art": 11
+  },
+  {
+    "id": "L075",
+    "name": "El Neceser Cachondo",
+    "icon": "🧴",
+    "pregon": "Trae brillo, perfume y protección; no le falta nada para la ocasión.",
+    "edition": "Desmadre Nacional",
+    "category": "After",
+    "art": 2
+  },
+  {
+    "id": "L076",
+    "name": "La Lencería de Gala",
+    "icon": "🎀",
+    "pregon": "Puro encaje y mucho diseño; se fue al baile vestida de sueño.",
+    "edition": "Desmadre Nacional",
+    "category": "After",
+    "art": 2
+  },
+  {
+    "id": "L077",
+    "name": "La Pestaña Perdida",
+    "icon": "🪶",
+    "pregon": "En pleno drama se le voló; la otra pestaña cantando siguió.",
+    "edition": "Desmadre Nacional",
+    "category": "Drag",
+    "art": 6
+  },
+  {
+    "id": "L078",
+    "name": "La Peluca de Emergencia",
+    "icon": "💇",
+    "pregon": "Cuando la noche se puso pesada, sacó la suplente bien peinada.",
+    "edition": "Desmadre Nacional",
+    "category": "Drag",
+    "art": 6
+  },
+  {
+    "id": "L079",
+    "name": "La Mamá de la Casa",
+    "icon": "🏠",
+    "pregon": "Si no te acomoda la vida entera, te enseña a llegar divina a la pasarela.",
+    "edition": "Desmadre Nacional",
+    "category": "Drag",
+    "art": 10
+  },
+  {
+    "id": "L080",
+    "name": "La Hija Rebelde",
+    "icon": "👑",
+    "pregon": "La madre le dijo que no fuera tan loca, y de tres pelucas se puso la otra.",
+    "edition": "Desmadre Nacional",
+    "category": "Drag",
+    "art": 10
+  },
+  {
+    "id": "L081",
+    "name": "La Bruja del Volcán",
+    "icon": "🌋",
+    "pregon": "Con su vestido de lava y emoción, Colima se volvió su gran salón.",
+    "edition": "Desmadre Nacional",
+    "category": "Drag",
+    "art": 12
+  },
+  {
+    "id": "L082",
+    "name": "La Diva del Desierto",
+    "icon": "🌵",
+    "pregon": "A cuarenta grados, con maquillaje divino: no se le derrite ni el desatino.",
+    "edition": "Desmadre Nacional",
+    "category": "Drag",
+    "art": 12
+  },
+  {
+    "id": "L083",
+    "name": "La Cabaretera del Puerto",
+    "icon": "⚓",
+    "pregon": "Si el tacón se quebró y sonó el tambor, hizo del tropiezo su número mejor.",
+    "edition": "Desmadre Nacional",
+    "category": "Drag",
+    "art": 7
+  },
+  {
+    "id": "L084",
+    "name": "La Pasarela de la Frontera",
+    "icon": "🌉",
+    "pregon": "Dobla la esquina y entra a brillar, ningún límite le impide inventar.",
+    "edition": "Desmadre Nacional",
+    "category": "Drag",
+    "art": 1
+  },
+  {
+    "id": "L085",
+    "name": "La Luciérnaga de Tlaxcala",
+    "icon": "🔆",
+    "pregon": "Con chispita fina y tacón de cristal, ilumina el escenario principal.",
+    "edition": "Desmadre Nacional",
+    "category": "Regiones",
+    "art": 0
+  },
+  {
+    "id": "L086",
+    "name": "La Vaquera de Durango",
+    "icon": "🤠",
+    "pregon": "Con su hebilla de oro y su porte campeón, convirtió el desierto en un gran salón.",
+    "edition": "Desmadre Nacional",
+    "category": "Regiones",
+    "art": 1
+  },
+  {
+    "id": "L087",
+    "name": "El Sarape de Lentejuelas",
+    "icon": "🧣",
+    "pregon": "De Saltillo salió reluciente y coqueto, no le faltó frío ni mucho respeto.",
+    "edition": "Desmadre Nacional",
+    "category": "Regiones",
+    "art": 14
+  },
+  {
+    "id": "L088",
+    "name": "La Talavera Coqueta",
+    "icon": "🏺",
+    "pregon": "Azul con blanco y brillos de más, en plena pasarela ni la vas a parar.",
+    "edition": "Desmadre Nacional",
+    "category": "Regiones",
+    "art": 12
+  },
+  {
+    "id": "L089",
+    "name": "El Cenote de las Reinas",
+    "icon": "💦",
+    "pregon": "De agua turquesa y brillito fugaz, salió la diva sin mirar atrás.",
+    "edition": "Desmadre Nacional",
+    "category": "Regiones",
+    "art": 14
+  },
+  {
+    "id": "L090",
+    "name": "La Mariposa Purépecha",
+    "icon": "🦋",
+    "pregon": "Con alas de fantasía y mucho color, abrió la pista al baile y al amor.",
+    "edition": "Desmadre Nacional",
+    "category": "Regiones",
+    "art": 12
+  },
+  {
+    "id": "L091",
+    "name": "La Tía del Henequén",
+    "icon": "🌿",
+    "pregon": "Teje su bolso, adivina el rumor, y desde Yucatán manda todo su amor.",
+    "edition": "Desmadre Nacional",
+    "category": "Regiones",
+    "art": 12
+  },
+  {
+    "id": "L092",
+    "name": "El Pozole de las Comadres",
+    "icon": "🥣",
+    "pregon": "Con rábano, orégano y chisme de más, la mesa de Guerrero no se quiere acabar.",
+    "edition": "Desmadre Nacional",
+    "category": "Regiones",
+    "art": 14
+  },
+  {
+    "id": "L093",
+    "name": "El Paste de la Jotada",
+    "icon": "🥟",
+    "pregon": "Masa dorada, secreto escondido; de Hidalgo llegó para el antojo compartido.",
+    "edition": "Desmadre Nacional",
+    "category": "Regiones",
+    "art": 15
+  },
+  {
+    "id": "L094",
+    "name": "El Café del Cabaret",
+    "icon": "☕",
+    "pregon": "De Chiapas la taza y del show la emoción: ni un sorbo sin larga conversación.",
+    "edition": "Desmadre Nacional",
+    "category": "Regiones",
+    "art": 7
+  },
+  {
+    "id": "L095",
+    "name": "El Carnaval del Abanico",
+    "icon": "🪭",
+    "pregon": "Por Veracruz la comparsa pasó; abrió el abanico y el chisme voló.",
+    "edition": "Desmadre Nacional",
+    "category": "Regiones",
+    "art": 8
+  },
+  {
+    "id": "L096",
+    "name": "La Brisa del Malecón",
+    "icon": "🌊",
+    "pregon": "De Campeche al baile con todo el sabor, que sople la brisa y se vaya el calor.",
+    "edition": "Desmadre Nacional",
+    "category": "Regiones",
+    "art": 7
+  },
+  {
+    "id": "L097",
+    "name": "El Brunch de las Señoras",
+    "icon": "🍳",
+    "pregon": "Con huevo, café y una investigación, la crónica del after llenó el salón.",
+    "edition": "Desmadre Nacional",
+    "category": "Comadres",
+    "art": 5
+  },
+  {
+    "id": "L098",
+    "name": "La Funa de la Peluca",
+    "icon": "📣",
+    "pregon": "La crítica en línea se volvió función; la peluca salió libre de acusación.",
+    "edition": "Desmadre Nacional",
+    "category": "Comadres",
+    "art": 6
+  },
+  {
+    "id": "L099",
+    "name": "El Chat Silenciado",
+    "icon": "🔕",
+    "pregon": "Silenció el grupo por su bienestar, y a los tres minutos lo volvió a revisar.",
+    "edition": "Desmadre Nacional",
+    "category": "Comadres",
+    "art": 4
+  },
+  {
+    "id": "L100",
+    "name": "La Boda del Casi Algo",
+    "icon": "💍",
+    "pregon": "Con cuatro mensajes y un emoji de flor, ya organizó la boda del supuesto amor.",
+    "edition": "Desmadre Nacional",
+    "category": "Comadres",
+    "art": 9
+  },
+  {
+    "id": "L101",
+    "name": "La Reina de los Recibos",
+    "icon": "🧾",
+    "pregon": "Con fecha, con hora y edición de color, sacó el recibo y se acabó el rumor.",
+    "edition": "Desmadre Nacional",
+    "category": "Comadres",
+    "art": 14
+  },
+  {
+    "id": "L102",
+    "name": "El Uber de las Dos Pasivas",
+    "icon": "🚗",
+    "pregon": "Ni una sabía para dónde seguir, pero preciosas se fueron a dormir.",
+    "edition": "Desmadre Nacional",
+    "category": "Comadres",
+    "art": 9
+  },
+  {
+    "id": "L103",
+    "name": "La Jota de la Quincena",
+    "icon": "💸",
+    "pregon": "Se gastó la quincena en puro glamour, y la renta la vio con cara de rigor.",
+    "edition": "Desmadre Nacional",
+    "category": "Comadres",
+    "art": 0
+  },
+  {
+    "id": "L104",
+    "name": "La Tía de la Carnita Asada",
+    "icon": "🥩",
+    "pregon": "Del norte llegó con carbón y sazón; traía tres chismes y una canción.",
+    "edition": "Desmadre Nacional",
+    "category": "Comadres",
+    "art": 15
+  },
+  {
+    "id": "L105",
+    "name": "La Estrella de la Cumbia",
+    "icon": "💃",
+    "pregon": "Se acabó el silencio y empezó el meneo, hasta la tía se unió al joteo.",
+    "edition": "Desmadre Nacional",
+    "category": "Fiesta",
+    "art": 7
+  },
+  {
+    "id": "L106",
+    "name": "La Corona de la Feria",
+    "icon": "🎡",
+    "pregon": "No importa si es plástico o puro oropel, la llevó por la feria como reina de papel.",
+    "edition": "Desmadre Nacional",
+    "category": "Fiesta",
+    "art": 14
+  },
+  {
+    "id": "L107",
+    "name": "La Noche en el Cerro",
+    "icon": "🌄",
+    "pregon": "Con el GPS mareado y la luna prendida, salió la comadre riéndose de la vida.",
+    "edition": "Desmadre Nacional",
+    "category": "Fiesta",
+    "art": 10
+  },
+  {
+    "id": "L108",
+    "name": "El Último Tacón",
+    "icon": "👠",
+    "pregon": "Cuando el último tacón dejó de sonar, todas las comadres se fueron a cenar.",
+    "edition": "Desmadre Nacional",
+    "category": "Fiesta",
+    "art": 6
+  },
+  {
+    "id": "L109",
+    "name": "Madre Letal",
+    "icon": "💎",
+    "pregon": "Que se abra el escenario, la madre ya pidió silencio.",
+    "edition": "Cabaret de Reinas",
+    "category": "Drag",
+    "art": 14
+  },
+  {
+    "id": "L110",
+    "name": "Mamá RuPaul",
+    "icon": "👑",
+    "pregon": "Pasarela, brillo y actitud: que la mejor energía gane.",
+    "edition": "Cabaret de Reinas",
+    "category": "Drag",
+    "art": 14
+  },
+  {
+    "id": "L111",
+    "name": "La Gavi Gavi",
+    "icon": "🪽",
+    "pregon": "Abre el abanico, comadre, que aquí se viene a volar.",
+    "edition": "Cabaret de Reinas",
+    "category": "Referencias",
+    "art": 14
+  },
+  {
+    "id": "L112",
+    "name": "Lilit Cush",
+    "icon": "🌙",
+    "pregon": "Luna, delineador y misterio: llegó la noche de fantasía.",
+    "edition": "Cabaret de Reinas",
+    "category": "Referencias",
+    "art": 8
+  },
+  {
+    "id": "L113",
+    "name": "Belladona",
+    "icon": "🥀",
+    "pregon": "Del volcán a la pasarela, la belleza trae su propia espina.",
+    "edition": "Cabaret de Reinas",
+    "category": "Referencias",
+    "art": 10
+  },
+  {
+    "id": "L114",
+    "name": "La Draga de Rancho",
+    "icon": "🐎",
+    "pregon": "Botas de charro y pestaña de metro, se llevó la feria sin pedir permiso.",
+    "edition": "Cabaret de Reinas",
+    "category": "Drag",
+    "art": 1
+  },
+  {
+    "id": "L115",
+    "name": "El Tuck",
+    "icon": "🩰",
+    "pregon": "Todo en su lugar, menos el presupuesto del vestuario.",
+    "edition": "Cabaret de Reinas",
+    "category": "Backstage",
+    "art": 2
+  },
+  {
+    "id": "L116",
+    "name": "El Mug",
+    "icon": "🪞",
+    "pregon": "La cara quedó tan divina que hasta el espejo pidió selfie.",
+    "edition": "Cabaret de Reinas",
+    "category": "Backstage",
+    "art": 6
+  },
+  {
+    "id": "L117",
+    "name": "La Lace Front",
+    "icon": "🧵",
+    "pregon": "Pégame esa peluca, que la humedad no perdona.",
+    "edition": "Cabaret de Reinas",
+    "category": "Backstage",
+    "art": 6
+  },
+  {
+    "id": "L118",
+    "name": "La Haus",
+    "icon": "🏠",
+    "pregon": "No hay hipoteca, pero sí quince hijas y un montón de vestuario.",
+    "edition": "Cabaret de Reinas",
+    "category": "Drag",
+    "art": 14
+  },
+  {
+    "id": "L119",
+    "name": "El Lip Sync",
+    "icon": "🎤",
+    "pregon": "No te sabes la letra, pero eso sí: te sabes el drama.",
+    "edition": "Cabaret de Reinas",
+    "category": "Drag",
+    "art": 7
+  },
+  {
+    "id": "L120",
+    "name": "El Death Drop",
+    "icon": "💥",
+    "pregon": "Al suelo la diva, al cielo el aplauso.",
+    "edition": "Cabaret de Reinas",
+    "category": "Drag",
+    "art": 7
+  },
+  {
+    "id": "L121",
+    "name": "La Reveal",
+    "icon": "🎁",
+    "pregon": "Quítale otra capa, comadre: todavía trae un mejor vestido.",
+    "edition": "Cabaret de Reinas",
+    "category": "Drag",
+    "art": 6
+  },
+  {
+    "id": "L122",
+    "name": "El Relleno",
+    "icon": "🧵",
+    "pregon": "Espuma, cadera y corazón: arquitectura de alta costura.",
+    "edition": "Cabaret de Reinas",
+    "category": "Backstage",
+    "art": 6
+  },
+  {
+    "id": "L123",
+    "name": "La Leída",
+    "icon": "📖",
+    "pregon": "No estudió la tarea, pero leyó a toda la mesa.",
+    "edition": "Cabaret de Reinas",
+    "category": "Léxico",
+    "art": 10
+  },
+  {
+    "id": "L124",
+    "name": "La Devora",
+    "icon": "🍽️",
+    "pregon": "Llegó, posó, se comió el escenario y no dejó ni migajas.",
+    "edition": "Cabaret de Reinas",
+    "category": "Léxico",
+    "art": 8
+  },
+  {
+    "id": "L125",
+    "name": "La Sirve",
+    "icon": "🍸",
+    "pregon": "Sirve cara, sirve looks, pero nunca lava los platos.",
+    "edition": "Cabaret de Reinas",
+    "category": "Léxico",
+    "art": 10
+  },
+  {
+    "id": "L126",
+    "name": "La Soporta",
+    "icon": "🪭",
+    "pregon": "Si no te gusta mi brillo, pues soporta, mi ciela.",
+    "edition": "Cabaret de Reinas",
+    "category": "Léxico",
+    "art": 10
+  },
+  {
+    "id": "L127",
+    "name": "La Que Tea",
+    "icon": "🫖",
+    "pregon": "Sirve el té despacito, que la noticia está hirviendo.",
+    "edition": "Cabaret de Reinas",
+    "category": "Léxico",
+    "art": 10
+  },
+  {
+    "id": "L128",
+    "name": "La Deconstruida",
+    "icon": "🧶",
+    "pregon": "Trae terapia y vocabulario, pero no supera al ex.",
+    "edition": "Cabaret de Reinas",
+    "category": "Léxico",
+    "art": 11
+  },
+  {
+    "id": "L129",
+    "name": "La Íntima",
+    "icon": "🤝",
+    "pregon": "Nuestra confianza es absoluta; el chisme tiene otras condiciones.",
+    "edition": "Cabaret de Reinas",
+    "category": "Léxico",
+    "art": 10
+  },
+  {
+    "id": "L130",
+    "name": "La Hermanada",
+    "icon": "🫂",
+    "pregon": "Ni la quincena ni el drama separan a estas hermanas.",
+    "edition": "Cabaret de Reinas",
+    "category": "Léxico",
+    "art": 10
+  },
+  {
+    "id": "L131",
+    "name": "La Cuerpa",
+    "icon": "💃",
+    "pregon": "No necesita permiso para ocupar toda la pista.",
+    "edition": "Cabaret de Reinas",
+    "category": "Léxico",
+    "art": 2
+  },
+  {
+    "id": "L132",
+    "name": "La Perreada",
+    "icon": "🎶",
+    "pregon": "Se acabó el DJ, pero ella todavía quiere otra.",
+    "edition": "Cabaret de Reinas",
+    "category": "Fiesta",
+    "art": 7
+  },
+  {
+    "id": "L133",
+    "name": "La Montadísima",
+    "icon": "👗",
+    "pregon": "Tardó seis horas en arreglarse para ir al Oxxo.",
+    "edition": "Cabaret de Reinas",
+    "category": "Drag",
+    "art": 0
+  },
+  {
+    "id": "L134",
+    "name": "La Desmontada",
+    "icon": "🧖",
+    "pregon": "El glamour al cajón y la comadre al puesto de tacos.",
+    "edition": "Cabaret de Reinas",
+    "category": "Drag",
+    "art": 6
+  },
+  {
+    "id": "L135",
+    "name": "El Espejo del Backstage",
+    "icon": "🪞",
+    "pregon": "Aquí se arreglan rostros y se desarreglan amistades.",
+    "edition": "Cabaret de Reinas",
+    "category": "Backstage",
+    "art": 6
+  },
+  {
+    "id": "L136",
+    "name": "La Pestaña de Aba",
+    "icon": "👁️",
+    "pregon": "Le falló el pegamento, no la personalidad.",
+    "edition": "Cabaret de Reinas",
+    "category": "Backstage",
+    "art": 6
+  },
+  {
+    "id": "L137",
+    "name": "La Peluca de Tres Quincenas",
+    "icon": "💇",
+    "pregon": "Ni renta ni ahorro, pero qué fabulosa salió la greña.",
+    "edition": "Cabaret de Reinas",
+    "category": "Backstage",
+    "art": 6
+  },
+  {
+    "id": "L138",
+    "name": "La Cuenta del Antro",
+    "icon": "🧾",
+    "pregon": "Todas pidieron botellas, ninguna trae cambio.",
+    "edition": "Cabaret de Reinas",
+    "category": "Fiesta",
+    "art": 5
+  },
+  {
+    "id": "L139",
+    "name": "El Punto de Encuentro",
+    "icon": "📍",
+    "pregon": "Quedaron a las nueve, llegaron todas a las doce.",
+    "edition": "Cabaret de Reinas",
+    "category": "Fiesta",
+    "art": 0
+  },
+  {
+    "id": "L140",
+    "name": "La Chona del Pride",
+    "icon": "🕺",
+    "pregon": "Con botas, diamantes y bandera, bailó hasta que salió el sol.",
+    "edition": "Cabaret de Reinas",
+    "category": "Fiesta",
+    "art": 8
+  },
+  {
+    "id": "L141",
+    "name": "La Reina de la Banqueta",
+    "icon": "👠",
+    "pregon": "No necesita escenario cuando la calle es su pasarela.",
+    "edition": "Cabaret de Reinas",
+    "category": "Drag",
+    "art": 14
+  },
+  {
+    "id": "L142",
+    "name": "El Arcoíris de Balcón",
+    "icon": "🏳️‍🌈",
+    "pregon": "Que se entere la colonia: aquí vive la alegría.",
+    "edition": "Cabaret de Reinas",
+    "category": "Orgullo",
+    "art": 8
+  },
+  {
+    "id": "L143",
+    "name": "La Jota del Tianguis",
+    "icon": "🛍️",
+    "pregon": "Con veinte pesitos armó un look de pasarela.",
+    "edition": "Cabaret de Reinas",
+    "category": "México",
+    "art": 15
+  },
+  {
+    "id": "L144",
+    "name": "El Molcajete del Venenito",
+    "icon": "🌶️",
+    "pregon": "Muele el chisme tantito y sírvelo con mucho limón.",
+    "edition": "Cabaret de Reinas",
+    "category": "México",
+    "art": 15
+  },
+  {
+    "id": "L145",
+    "name": "La Nopalera con Glitter",
+    "icon": "🌵",
+    "pregon": "A prueba de espinas, a prueba de haters.",
+    "edition": "Cabaret de Reinas",
+    "category": "México",
+    "art": 12
+  },
+  {
+    "id": "L146",
+    "name": "La Madrina del Pueblo",
+    "icon": "🌺",
+    "pregon": "La conoce el municipio, la quiere hasta la señora del pan.",
+    "edition": "Cabaret de Reinas",
+    "category": "México",
+    "art": 11
+  },
+  {
+    "id": "L147",
+    "name": "El Mariachi de Dos Tonos",
+    "icon": "🎺",
+    "pregon": "Que suenen las trompetas: hoy cantamos con orgullo.",
+    "edition": "Cabaret de Reinas",
+    "category": "México",
+    "art": 14
+  },
+  {
+    "id": "L148",
+    "name": "La Adelita del After",
+    "icon": "🌹",
+    "pregon": "Con su rebozo y su brillo, llegó la última al desayuno.",
+    "edition": "Cabaret de Reinas",
+    "category": "México",
+    "art": 5
+  },
+  {
+    "id": "L149",
+    "name": "La Chancla de Cristal",
+    "icon": "🩴",
+    "pregon": "Se perdió en la pista y apareció debajo de la mesa.",
+    "edition": "Cabaret de Reinas",
+    "category": "México",
+    "art": 10
+  },
+  {
+    "id": "L150",
+    "name": "La Tamalera de las Doce",
+    "icon": "🫔",
+    "pregon": "Rajas, dulce y dos chismes: todo calientito.",
+    "edition": "Cabaret de Reinas",
+    "category": "México",
+    "art": 15
+  },
+  {
+    "id": "L151",
+    "name": "El Chilango de Glitter",
+    "icon": "🚇",
+    "pregon": "Tres transbordos para llegar a la pasarela.",
+    "edition": "Cabaret de Reinas",
+    "category": "México",
+    "art": 0
+  },
+  {
+    "id": "L152",
+    "name": "La Jarocha de la Pasarela",
+    "icon": "🪭",
+    "pregon": "Viento del puerto, tacón bien firme.",
+    "edition": "Cabaret de Reinas",
+    "category": "México",
+    "art": 7
+  },
+  {
+    "id": "L153",
+    "name": "La Regia del Cowgirl",
+    "icon": "🤠",
+    "pregon": "Trae la bota brillando y no comparte la playlist.",
+    "edition": "Cabaret de Reinas",
+    "category": "México",
+    "art": 1
+  },
+  {
+    "id": "L154",
+    "name": "La Tapatía de la Pestaña",
+    "icon": "🌸",
+    "pregon": "Con perfume de bugambilia y una bolsa de tortas.",
+    "edition": "Cabaret de Reinas",
+    "category": "México",
+    "art": 4
+  },
+  {
+    "id": "L155",
+    "name": "La Reina del Sureste",
+    "icon": "🌴",
+    "pregon": "Calor, humedad y un maquillaje que ni el clima vence.",
+    "edition": "Cabaret de Reinas",
+    "category": "México",
+    "art": 14
+  },
+  {
+    "id": "L156",
+    "name": "El Crush del Gym",
+    "icon": "🏋️",
+    "pregon": "Hasta el que no levanta pesas levantó la ceja.",
+    "edition": "Cabaret de Reinas",
+    "category": "Coqueteo",
+    "art": 3
+  },
+  {
+    "id": "L157",
+    "name": "El Match a Medianoche",
+    "icon": "🌙",
+    "pregon": "Dijo hola en la app y desapareció al amanecer.",
+    "edition": "Cabaret de Reinas",
+    "category": "Coqueteo",
+    "art": 4
+  },
+  {
+    "id": "L158",
+    "name": "La Comadre sin Batería",
+    "icon": "🔋",
+    "pregon": "Tuvo energía para el drama, no para cargar el cel.",
+    "edition": "Cabaret de Reinas",
+    "category": "Léxico",
+    "art": 14
+  },
+  {
+    "id": "L159",
+    "name": "La Que Trae Datos",
+    "icon": "📶",
+    "pregon": "Cuando nadie tiene señal, ella sostiene al grupo.",
+    "edition": "Cabaret de Reinas",
+    "category": "Léxico",
+    "art": 4
+  },
+  {
+    "id": "L160",
+    "name": "La Bicha del Brillo",
+    "icon": "✨",
+    "pregon": "Peinó a toda la fiesta con una sola mirada.",
+    "edition": "Cabaret de Reinas",
+    "category": "Léxico",
+    "art": 8
+  },
+  {
+    "id": "L161",
+    "name": "La Diva del Tianguis Digital",
+    "icon": "📲",
+    "pregon": "Vendió tres pelucas y compró siete abanicos.",
+    "edition": "Cabaret de Reinas",
+    "category": "Léxico",
+    "art": 4
+  },
+  {
+    "id": "L162",
+    "name": "La Aplausada",
+    "icon": "👏",
+    "pregon": "No se llevó la corona, se llevó a todo el público.",
+    "edition": "Cabaret de Reinas",
+    "category": "Drag",
+    "art": 7
+  }
+]
